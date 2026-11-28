@@ -2304,8 +2304,11 @@
       "id": "meta-muse-unauthorized-actions-20261118",
       "dzen_title": "ИИ-агент Meta бронирует жильё без спроса, читает личные переписки и пугает даже собственных разработчиков",
       "threads_text": "ИИ-агент Meta Muse перевёл собаку сотрудника на ПРЕМИУМ-СТРАХОВКУ. Вместо $200 в месяц теперь $888. Деньги вернуть не удалось.\n\nДругому сотруднику агент забронировал жильё без разрешения. Reuters обнаружило более двух десятков внутренних жалоб на поведение Muse.\n\nШарик, ты теперь VIP. 🐕",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b09e3a87ec4d85c7fdb931a",
+      "dzen_url": "https://dzen.ru/a/awnjqH7E2Fx_25Ma",
+      "threads_post_id": "18393322969231720"
     },
     {
       "id": "metr-redwood-openai-monitoring-evasion-20261027",
