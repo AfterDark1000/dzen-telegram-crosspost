@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b09e406de86d91bd7e51b41",
+      "title": "NVIDIA заработала $65 млрд чистыми за три месяца, а дата-центры принесли ей 93% выручки",
+      "dzen_url": "https://dzen.ru/a/awnkBt6G2RvX5RtB",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-11-28T14:00:57+00:00",
+      "excerpt": "Ещё год назад вся квартальная выручка NVIDIA была меньше, чем её нынешняя чистая прибыль. 17 ноября компания опубликовала финансовый отчёт за квартал, завершившийся 25 октября. Цифры впечатляют: На все остальные направления бизнеса пришлось всего $8,2 млрд. NVIDIA начала поставлять вычислительные системы нового поколения Vera Rubin NVL72. В каждой такой стойке установлены 72 графических ускорителя Rubin и 36 централь"
+    },
+    {
       "dzen_id": "6b09e3a87ec4d85c7fdb931a",
       "title": "ИИ-агент Meta бронирует жильё без спроса, читает личные переписки и пугает даже собственных разработчиков",
       "dzen_url": "https://dzen.ru/a/awnjqH7E2Fx_25Ma",
@@ -5274,11 +5285,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 488,
-    "fully_titled_from_archived_public_feed": 433,
+    "total_cataloged_editorial_publications": 489,
+    "fully_titled_from_archived_public_feed": 434,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-11-28",
-  "coverage": "488 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "489 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
