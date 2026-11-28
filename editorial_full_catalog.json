@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b09e47029cb6b4e304c4f17",
+      "title": "ИИ-гиганты США проигнорировали климатическое соглашение ООН",
+      "dzen_url": "https://dzen.ru/a/awnkcCnLa04wTE8X",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-11-28T16:02:18+00:00",
+      "excerpt": "Из крупнейших технологических компаний мира под экологическими обязательствами подписалась только китайская Alibaba. 16 ноября на климатическом саммите COP31 в турецкой Анталье представили международное соглашение о сокращении вреда, который искусственный интеллект наносит окружающей среде. К 24 ноября к нему присоединились правительства всего 11 стран, включая Германию, Бразилию, Южную Корею и Турцию. Google, Micros"
+    },
+    {
       "dzen_id": "6b09e4372fb4b34f45aafa7b",
       "title": "Маск пошёл в суд, чтобы не раскрывать, на чём обучали Grok",
       "dzen_url": "https://dzen.ru/a/awnkNy-0s09Fqvp7",
@@ -5296,11 +5307,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 490,
-    "fully_titled_from_archived_public_feed": 435,
+    "total_cataloged_editorial_publications": 491,
+    "fully_titled_from_archived_public_feed": 436,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-11-28",
-  "coverage": "490 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "491 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
