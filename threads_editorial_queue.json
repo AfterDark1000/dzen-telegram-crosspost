@@ -2819,8 +2819,11 @@
       "id": "nvidia-q3-fy2027-earnings-vera-rubin-20261117",
       "dzen_title": "NVIDIA заработала $65 млрд чистыми за три месяца, а дата-центры принесли ей 93% выручки",
       "threads_text": "NVIDIA за три месяца получила $65,3 млрд ЧИСТОЙ ПРИБЫЛИ. Год назад у неё даже вся выручка была меньше — $57 млрд.\n\n93% нынешней выручки принесли дата-центры. И компания уже начала поставлять новое поколение ИИ-суперкомпьютеров Vera Rubin.\n\nЗолотая лихорадка, а лопаты всё дорожают. 💸",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b09e406de86d91bd7e51b41",
+      "dzen_url": "https://dzen.ru/a/awnkBt6G2RvX5RtB",
+      "threads_post_id": "18652347067043105"
     },
     {
       "id": "nvidia-rebellions-sk-telecom-nvlink-fusion-20261109",
