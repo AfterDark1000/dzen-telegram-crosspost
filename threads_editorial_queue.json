@@ -4211,8 +4211,11 @@
       "id": "xai-california-training-data-disclosure-appeal-20261118",
       "dzen_title": "Маск пошёл в суд, чтобы не раскрывать, на чём обучали Grok",
       "threads_text": "У Grok появился СЕКРЕТНЫЙ ИНГРЕДИЕНТ. 🥤\n\nКалифорния потребовала от разработчиков ИИ раскрывать источники обучающих данных, сообщать о наличии персональных данных и материалов, защищённых авторским правом.\n\nКомпания Маска пошла в суд. Её юристы сравнили сведения об обучении нейросети с секретным рецептом Coca-Cola.\n\nРецепт: две щепотки интернета, остальное засекречено.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b09e4372fb4b34f45aafa7b",
+      "dzen_url": "https://dzen.ru/a/awnkNy-0s09Fqvp7",
+      "threads_post_id": "18228417283337374"
     },
     {
       "id": "xania-monet-ai-music-awards-20261113",
