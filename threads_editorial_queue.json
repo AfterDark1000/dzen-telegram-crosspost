@@ -1195,8 +1195,11 @@
       "id": "doj-lawyers-ai-misconduct-20261117",
       "dzen_title": "Два юриста Минюста США рискуют карьерой из-за нейросетей",
       "threads_text": "В Минюсте США поймали двух любителей нейросетей. ⚖️\n\nОдин принёс в суд ВЫДУМАННЫЕ цитаты, а потом попытался списать всё на случайно отправленный черновик.\n\nДругой скормил общедоступному ИИ закрытые судебные документы и медицинские данные коллег.\n\nОбоим грозит дисциплинарное наказание.\n\nНейросеть, напиши объяснительную.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b09e538fbf7b928316a0aa3",
+      "dzen_url": "https://dzen.ru/a/awnlOPv3uSgxagqj",
+      "threads_post_id": "18610980952066119"
     },
     {
       "id": "doj-pangram-ai-detector-defense-attorneys-20261117",
