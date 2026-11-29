@@ -3339,8 +3339,11 @@
       "id": "openai-performance-factory-codex-20261119",
       "dzen_title": "OpenAI поручила нейросетям чинить тормоза ChatGPT",
       "threads_text": "ChatGPT тормозит? OpenAI поручила ИИ ЧИНИТЬ ИИ.\n\nОдин агент Codex ищет причину сбоя, второй проверяет его выводы, затем готовится исправление для программиста.\n\nЗа три с небольшим месяца система провела более 1700 расследований и установила причины свыше 600 проблем.\n\nТехподдержка искусственного интеллекта искусственным интеллектом.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b09e64586374908c7e31150",
+      "dzen_url": "https://dzen.ru/a/awnmRYY3SQjH4xFQ",
+      "threads_post_id": "17994801420119380"
     },
     {
       "id": "openai-php-critical-vulnerabilities-20261022",
