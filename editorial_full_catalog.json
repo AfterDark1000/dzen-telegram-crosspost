@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b09e538fbf7b928316a0aa3",
+      "title": "Два юриста Минюста США рискуют карьерой из-за нейросетей",
+      "dzen_url": "https://dzen.ru/a/awnlOPv3uSgxagqj",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-11-29T05:01:06+00:00",
+      "excerpt": "Один из сотрудников американского Минюста загрузил в общедоступную нейросеть даже медицинские данные своих коллег. 17 ноября Управление профессиональной ответственности Министерства юстиции США опубликовало результаты двух внутренних расследований, связанных с использованием искусственного интеллекта. Помощник федерального прокурора представил суду документ с выдуманными цитатами и искажённым содержанием судебных реш"
+    },
+    {
       "dzen_id": "6b09e5063ffc4c0c791ed02b",
       "title": "В США прокуроры начали ловить адвокатов на использовании ChatGPT",
       "dzen_url": "https://dzen.ru/a/awnlBj_8TAx5HtAr",
@@ -5329,11 +5340,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 493,
-    "fully_titled_from_archived_public_feed": 438,
+    "total_cataloged_editorial_publications": 494,
+    "fully_titled_from_archived_public_feed": 439,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-11-29",
-  "coverage": "493 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "494 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
