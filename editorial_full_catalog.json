@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b09e5063ffc4c0c791ed02b",
+      "title": "В США прокуроры начали ловить адвокатов на использовании ChatGPT",
+      "dzen_url": "https://dzen.ru/a/awnlBj_8TAx5HtAr",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-11-29T04:02:33+00:00",
+      "excerpt": "Американский судья пригрозил адвокатам запретом на юридическую практику в округе после серии ходатайств, написанных с помощью нейросети. 17 ноября издание 404 Media рассказало, как федеральные прокуроры в Техасе взяли на вооружение Pangram, сервис для распознавания текстов, созданных искусственным интеллектом. Адвокаты добивались освобождения своего клиента из-под стражи до вынесения приговора. Прокуратура прогнала и"
+    },
+    {
       "dzen_id": "6b09e4a45012800e34a99d35",
       "title": "Создатель The Sims превратит ваши воспоминания в игру с ИИ",
       "dzen_url": "https://dzen.ru/a/awnkpFASgA40qZ01",
@@ -5318,11 +5329,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 492,
-    "fully_titled_from_archived_public_feed": 437,
+    "total_cataloged_editorial_publications": 493,
+    "fully_titled_from_archived_public_feed": 438,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-11-29",
-  "coverage": "492 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "493 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
