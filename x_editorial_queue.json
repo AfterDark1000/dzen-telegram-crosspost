@@ -3181,6 +3181,13 @@
       "x_text": "Команда @TheInclusionAI (@AntLingAGI) открыла Ming-Image-0.2-Design. Модель для рекламных баннеров, макетов сайтов и интерьеров заняла первое место среди открытых генераторов изображений в Artificial Analysis. Лицензия MIT.",
       "status": "approved",
       "include_dzen_link": false
+    },
+    {
+      "id": "hugging-face-malicious-gguf-models-20261127",
+      "dzen_title": "Хакеры спрятали трояны прямо в файлах нейросетей на Hugging Face",
+      "x_text": "На @huggingface нашли пять опасных нейросетей в формате GGUF. В двух спрятали троян для Windows, способный красть пароли и майнить криптовалюту. К 27 ноября модели скачали 2428 раз. Все пять репозиториев заблокированы.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
