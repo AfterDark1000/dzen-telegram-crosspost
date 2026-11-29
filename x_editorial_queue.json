@@ -1523,6 +1523,13 @@
       "x_delivery_provider": "typefully"
     },
     {
+      "id": "hugging-face-malicious-gguf-models-20261127",
+      "dzen_title": "Хакеры спрятали трояны прямо в файлах нейросетей на Hugging Face",
+      "x_text": "На @huggingface нашли пять опасных нейросетей в формате GGUF. В двух спрятали троян для Windows, способный красть пароли и майнить криптовалюту. К 27 ноября модели скачали 2428 раз. Все пять репозиториев заблокированы.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "ideogram-4-6-image-editing-20261119",
       "dzen_title": "Ideogram обошла Google и OpenAI в редактировании фотографий",
       "x_text": "Новая Ideogram 4.6 от @ideogram_ai возглавила рейтинг Rapidata по сохранению внешности человека после пяти последовательных правок фотографии. GPT Image 2.6 Sunburst заняла 11-е место, Nano Banana Pro — 12-е. Поддерживается нативное 4K.",
@@ -1869,6 +1876,13 @@
       "id": "microsoft-nadella-ai-cyber-infrastructure-20261118",
       "dzen_title": "Глава Microsoft предупредил о сбоях из-за борьбы с ИИ-хакерами",
       "x_text": "Глава Microsoft @satyanadella предупредил: из-за ИИ-хакеров обновления безопасности приходится устанавливать без привычного длительного тестирования. Отсюда риск новых сбоев. А часть оборудования критической инфраструктуры вообще не поддаётся обновлению.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
+      "id": "ming-image-02-design-20261126",
+      "dzen_title": "Китайский ИИ для дизайна обошёл FLUX и Qwen",
+      "x_text": "Команда @TheInclusionAI (@AntLingAGI) открыла Ming-Image-0.2-Design. Модель для рекламных баннеров, макетов сайтов и интерьеров заняла первое место среди открытых генераторов изображений в Artificial Analysis. Лицензия MIT.",
       "status": "approved",
       "include_dzen_link": false
     },
@@ -3174,20 +3188,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "ming-image-02-design-20261126",
-      "dzen_title": "Китайский ИИ для дизайна обошёл FLUX и Qwen",
-      "x_text": "Команда @TheInclusionAI (@AntLingAGI) открыла Ming-Image-0.2-Design. Модель для рекламных баннеров, макетов сайтов и интерьеров заняла первое место среди открытых генераторов изображений в Artificial Analysis. Лицензия MIT.",
-      "status": "approved",
-      "include_dzen_link": false
-    },
-    {
-      "id": "hugging-face-malicious-gguf-models-20261127",
-      "dzen_title": "Хакеры спрятали трояны прямо в файлах нейросетей на Hugging Face",
-      "x_text": "На @huggingface нашли пять опасных нейросетей в формате GGUF. В двух спрятали троян для Windows, способный красть пароли и майнить криптовалюту. К 27 ноября модели скачали 2428 раз. Все пять репозиториев заблокированы.",
-      "status": "approved",
-      "include_dzen_link": false
     }
   ]
 }
