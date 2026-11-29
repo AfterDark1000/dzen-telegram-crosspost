@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b09e64586374908c7e31150",
+      "title": "OpenAI поручила нейросетям чинить тормоза ChatGPT",
+      "dzen_url": "https://dzen.ru/a/awnmRYY3SQjH4xFQ",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-11-29T08:02:38+00:00",
+      "excerpt": "Пока вы ждёте ответа ChatGPT, другой искусственный интеллект уже может разбираться, почему тот так долго думает. 19 ноября OpenAI рассказала о своей внутренней системе Performance Factory, в которой ИИ-агенты на базе Codex занимаются поиском и устранением проблем с производительностью. За три с небольшим месяца система провела более 1700 расследований и установила причины свыше 600 проблем. Как только система монитор"
+    },
+    {
       "dzen_id": "6b09e5d01388550080801771",
       "title": "Китайская MiniMax попалась на хранении секретных данных, которые обещала не сохранять",
       "dzen_url": "https://dzen.ru/a/awnl0BOIVQCAgBdx",
@@ -5362,11 +5373,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 496,
-    "fully_titled_from_archived_public_feed": 441,
+    "total_cataloged_editorial_publications": 497,
+    "fully_titled_from_archived_public_feed": 442,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-11-29",
-  "coverage": "496 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "497 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
