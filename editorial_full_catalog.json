@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b09e5d01388550080801771",
+      "title": "Китайская MiniMax попалась на хранении секретных данных, которые обещала не сохранять",
+      "dzen_url": "https://dzen.ru/a/awnl0BOIVQCAgBdx",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-11-29T07:01:41+00:00",
+      "excerpt": "Секретная ссылка, которую исследователи отправили нейросети MiniMax, спустя несколько недель обнаружилась в корпоративном мессенджере Feishu. Её открывали с устройств в Пекине и Шанхае. 26 ноября руководитель исследовательского подразделения компании Dragos Эйч Ди Мур рассказал Reuters, что именно китайская MiniMax фигурировала в недавнем расследовании утечек данных пользователей нейросетей. По результатам этого расс"
+    },
+    {
       "dzen_id": "6b09e5985afe6d0c9820f6b1",
       "title": "Meta приняла собственный ИИ за хакера, а тот помог подать на неё в суд на 75 тысяч долларов",
       "dzen_url": "https://dzen.ru/a/awnlmFr-bQyYIPax",
@@ -5351,11 +5362,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 495,
-    "fully_titled_from_archived_public_feed": 440,
+    "total_cataloged_editorial_publications": 496,
+    "fully_titled_from_archived_public_feed": 441,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-11-29",
-  "coverage": "495 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "496 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
