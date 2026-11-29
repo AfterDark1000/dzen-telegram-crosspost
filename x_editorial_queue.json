@@ -183,7 +183,7 @@
       "id": "alice-huang-ai-servers-china-270m-20261125",
       "dzen_title": "Семья любовницы Хуанга засветилась в сделках с ИИ-серверами на $270 млн",
       "x_text": "Новый поворот в истории главы @nvidia: @Reuters нашло сведения об ИИ-серверах на $270 млн в финансовых документах компаний, связанных с семьёй Алисы Хуанг. Её бывшая компания Megaspeed попала в чёрный список США. Наличие запрещённых чипов не доказано.",
-      "status": "approved",
+      "status": "queued",
       "include_dzen_link": false,
       "with_image": false,
       "typefully_attempt_at": 1795911464,
@@ -192,7 +192,11 @@
       "typefully_source_dzen_id": "6b08063a548e162bfa705da9",
       "typefully_source_dzen_url": "https://dzen.ru/a/awgGOlSOFiv6cF2p",
       "typefully_draft_id": 12265661,
-      "typefully_state": "draft"
+      "typefully_state": "published",
+      "dzen_id": "6b08063a548e162bfa705da9",
+      "dzen_url": "https://dzen.ru/a/awgGOlSOFiv6cF2p",
+      "typefully_post_url": "https://x.com/iipike_ai/status/2126832972246741180",
+      "x_delivery_provider": "typefully"
     },
     {
       "id": "amazon-autocorrode-isabelle-20261118",
