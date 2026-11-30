@@ -115,7 +115,7 @@ def vk_observations(posts):
 
 def vk_posts(token):
     if not token:
-        raise RuntimeError("VK read token unavailable")
+        raise RuntimeError("VK_SERVICE_KEY not configured; unverified VK images retained")
     result=[]
     for offset in range(0,300,100):
         payload=u.urlencode({"access_token":token,"v":"5.199","owner_id":GROUP,"count":100,"offset":offset,"filter":"owner"}).encode()
@@ -188,7 +188,7 @@ def main():
     vk,dzen={},{}
     errors=[]
     try:
-        vk=vk_observations(vk_posts(os.environ.get("VK_ACCESS_TOKEN","")))
+        vk=vk_observations(vk_posts(os.environ.get("VK_SERVICE_KEY","").strip()))
         print("VK observed site posts with community photos:",len(vk))
     except Exception as e:
         print("VK observation unavailable:",type(e).__name__)

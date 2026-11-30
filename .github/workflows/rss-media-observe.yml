@@ -51,7 +51,7 @@ jobs:
           python3 -m playwright install --with-deps chromium
       - name: Verify publicly observed covers against stored JPEGs
         env:
-          VK_ACCESS_TOKEN: ${{ secrets.VK_ACCESS_TOKEN }}
+          VK_SERVICE_KEY: ${{ secrets.VK_SERVICE_KEY }}
         run: python3 rss_media_observe.py --site site-readonly
       - name: Save only confirmed image observations
         run: |
