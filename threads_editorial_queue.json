@@ -3024,8 +3024,11 @@
       "id": "openai-amd-ai-chip-design-20261118",
       "dzen_title": "AMD отправила в производство чип с доработками от нейросети OpenAI",
       "threads_text": "Нейросеть добралась до производства ЧИПОВ AMD.\n\nИИ OpenAI нашёл, как улучшить схемы флагманского GPU, которые инженеры оптимизировали годами. Улучшение по параметрам энергопотребления, производительности и площади достигло 14%.\n\nЧасть изменений уже вошла в проект, отправленный на изготовление.\n\nИИ теперь помогает делать железо для ИИ.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0d81c14c2dc51eded45811",
+      "dzen_url": "https://dzen.ru/a/aw2BwUwtxR7e1FgR",
+      "threads_post_id": "18145427743625990"
     },
     {
       "id": "openai-anthropic-unreleased-ai-safety-20261124",
