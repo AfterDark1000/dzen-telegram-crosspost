@@ -3216,6 +3216,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "koppar-ai-usb-modem-20261128",
+      "dzen_title": "ИИ создал USB-модем, но инженеры обнаружили подвох",
+      "x_text": "ИИ от @koppar_ai спроектировал плату USB-модема по заданию на одну страницу. После 12 исправлений и ручной доработки разводки устройство заработало: 4G, SMS, звонки через компьютер. Схемы и прошивка открыты.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
