@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0d820346026249a83aa088",
+      "title": "Сотня ИИ-агентов местами превзошла профессиональных аудиторов KPMG",
+      "dzen_url": "https://dzen.ru/a/aw2CA0YCYkmoOqCI",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-11-30T16:31:17+00:00",
+      "excerpt": "Четыре месяца понадобилось одной из крупнейших аудиторских компаний мира, чтобы подготовить команду электронных ревизоров. KPMG поручила более чем 100 ИИ-агентам проверить финансовую отчётность крупной британской компании. Параллельно ту же работу выполняли профессиональные аудиторы. Нейросети самостоятельно обменивались информацией, изучали документы, определяли дальнейшие шаги проверки и готовили предварительные за"
+    },
+    {
       "dzen_id": "6b0d81c14c2dc51eded45811",
       "title": "AMD отправила в производство чип с доработками от нейросети OpenAI",
       "dzen_url": "https://dzen.ru/a/aw2BwUwtxR7e1FgR",
@@ -5395,11 +5406,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 499,
-    "fully_titled_from_archived_public_feed": 444,
+    "total_cataloged_editorial_publications": 500,
+    "fully_titled_from_archived_public_feed": 445,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-11-30",
-  "coverage": "499 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "500 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
