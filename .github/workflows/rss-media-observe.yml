@@ -1,0 +1,63 @@
+name: HPII — observe independent RSS images (READ ONLY PLATFORMS)
+on:
+  schedule:
+    - cron: '18 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'rss_media_observe.py'
+      - '.github/workflows/rss-media-observe.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'rss_media_observe.py'
+      - 'tests/test_rss_media_observe.py'
+      - '.github/workflows/rss-media-observe.yml'
+permissions:
+  contents: read
+concurrency:
+  group: hpii-rss-media-observe
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install pillow
+      - run: python3 -m unittest discover -s tests -p 'test_rss_media_observe.py' -v
+  observe:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: AfterDark1000/iipike-site
+          ref: main
+          path: site-readonly
+          persist-credentials: false
+      - run: |
+          python3 -m pip install pillow playwright pynacl
+          python3 -m playwright install --with-deps chromium
+      - name: Verify publicly observed covers against stored JPEGs
+        env:
+          VK_ACCESS_TOKEN: ${{ secrets.VK_ACCESS_TOKEN }}
+        run: python3 rss_media_observe.py --site site-readonly
+      - name: Save only confirmed image observations
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- rss_media_observations.json; then exit 0; fi
+          git add -- rss_media_observations.json
+          test "$(git diff --cached --name-only)" = rss_media_observations.json
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'chore(media): record verified independent platform images'
+          git push origin HEAD:main
