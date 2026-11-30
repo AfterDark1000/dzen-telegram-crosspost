@@ -718,6 +718,13 @@
       "with_image": true
     },
     {
+      "id": "claude-code-715-painting-20261128",
+      "dzen_title": "Одна картина, 350 попыток и $715. Зачем Claude так мучился?",
+      "x_text": "@elliotbnvl поручил Claude Code (@claudeai) нарисовать картину кодом Python. Десять агентов-художников, 350 итераций за два дня. $715 по тарифам API; сам автор пользовался подпиской и дважды оплатил сброс лимита.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "claude-code-email-user-agent-leak-20261105",
       "dzen_title": "Claude Code сливал email пользователей чужим сайтам!",
       "x_text": "Claude Code от @AnthropicAI иногда подставлял email владельца в User-Agent запросов к сайтам. Адрес был доступен модели в контексте.\n\nВ 2.1.321 изменили защиту для shell-команд, но удаление email из контекста пока не подтверждено.",
@@ -1634,6 +1641,13 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "koppar-ai-usb-modem-20261128",
+      "dzen_title": "ИИ создал USB-модем, но инженеры обнаружили подвох",
+      "x_text": "ИИ от @koppar_ai спроектировал плату USB-модема по заданию на одну страницу. После 12 исправлений и ручной доработки разводки устройство заработало: 4G, SMS, звонки через компьютер. Схемы и прошивка открыты.",
+      "status": "approved",
+      "include_dzen_link": false
     },
     {
       "id": "kora-linux-ai-os-cyanogen-20261110",
@@ -3216,20 +3230,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "koppar-ai-usb-modem-20261128",
-      "dzen_title": "ИИ создал USB-модем, но инженеры обнаружили подвох",
-      "x_text": "ИИ от @koppar_ai спроектировал плату USB-модема по заданию на одну страницу. После 12 исправлений и ручной доработки разводки устройство заработало: 4G, SMS, звонки через компьютер. Схемы и прошивка открыты.",
-      "status": "approved",
-      "include_dzen_link": false
-    },
-    {
-      "id": "claude-code-715-painting-20261128",
-      "dzen_title": "Одна картина, 350 попыток и $715. Зачем Claude так мучился?",
-      "x_text": "@elliotbnvl поручил Claude Code (@claudeai) нарисовать картину кодом Python. Десять агентов-художников, 350 итераций за два дня. $715 по тарифам API; сам автор пользовался подпиской и дважды оплатил сброс лимита.",
-      "status": "approved",
-      "include_dzen_link": false
     }
   ]
 }
