@@ -1557,6 +1557,13 @@
       "include_dzen_link": false
     },
     {
+      "id": "hugging-face-wolf-anthropic-concentration-20261119",
+      "dzen_title": "Что не так с успехом Anthropic и почему он беспокоит одного из главных сторонников открытого ИИ?",
+      "x_text": "@Thom_Wolf, сооснователь @huggingface, назвал IPO @AnthropicAI признаком опасной концентрации власти и капитала в ИИ. Вольф предлагает развивать открытые модели, чтобы компании сохраняли контроль над своими технологиями и данными.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "ideogram-4-6-image-editing-20261119",
       "dzen_title": "Ideogram обошла Google и OpenAI в редактировании фотографий",
       "x_text": "Новая Ideogram 4.6 от @ideogram_ai возглавила рейтинг Rapidata по сохранению внешности человека после пяти последовательных правок фотографии. GPT Image 2.6 Sunburst заняла 11-е место, Nano Banana Pro — 12-е. Поддерживается нативное 4K.",
