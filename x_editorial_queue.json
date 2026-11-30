@@ -3123,9 +3123,12 @@
       "id": "vals-ai-military-targeting-safety-20261117",
       "dzen_title": "Нейросети записали школы и машины скорой помощи в список военных целей",
       "x_text": "Исследователи @ValsAI испытали 14 нейросетей. В симуляциях ИИ обозначал мирных жителей, машины скорой помощи и сдавшихся солдат как военные цели.\n\nАвтоматические фильтры не заблокировали ни одного запроса. Разработчиков уведомили.",
-      "status": "approved",
+      "status": "queued",
       "include_dzen_link": false,
-      "with_image": false
+      "with_image": false,
+      "dzen_id": "6b09e1047d2bc70aba54f961",
+      "dzen_url": "https://dzen.ru/a/awnhBH0rxwq6VPlh",
+      "buffer_post_id": "6b0d69761f2801a7efa18de8"
     },
     {
       "id": "voice-ai-funding-crunchbase-20261118",
