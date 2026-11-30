@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0d8168a014ea4e04a15c98",
+      "title": "Половина молодых людей, ежедневно пользующихся ИИ, уже пробовала с ним дружить",
+      "dzen_url": "https://dzen.ru/a/aw2BaKAU6k4EoVyY",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-11-30T14:01:25+00:00",
+      "excerpt": "В Австралии и Японии половина опрошенной молодёжи уже использовала нейросеть в качестве друга или собеседника. Социологическая компания Gallup и исследовательская лаборатория Digital Wellness Lab опубликовали..."
+    },
+    {
       "dzen_id": "6b09e64586374908c7e31150",
       "title": "OpenAI поручила нейросетям чинить тормоза ChatGPT",
       "dzen_url": "https://dzen.ru/a/awnmRYY3SQjH4xFQ",
@@ -5373,11 +5384,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 497,
-    "fully_titled_from_archived_public_feed": 442,
+    "total_cataloged_editorial_publications": 498,
+    "fully_titled_from_archived_public_feed": 443,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-11-29",
-  "coverage": "497 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-11-30",
+  "coverage": "498 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
