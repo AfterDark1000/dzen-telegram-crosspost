@@ -913,8 +913,11 @@
       "id": "china-telecom-xing4-huawei-20261126",
       "dzen_title": "Китайцы обучили огромную нейросеть без NVIDIA и выложили её в открытый доступ",
       "threads_text": "8192 китайских ускорителя и ни одного NVIDIA при обучении.\n\nChina Telecom открыла веса Xing4.1-Preview на 285 млрд параметров. Обучали модель на Huawei Ascend 910C, специально адаптировав архитектуру под китайское железо.\n\nКонтекст — миллион токенов, лицензия Apache 2.0. Скачать бесплатно, только файлы весят 573 ГБ.\n\nХуангу лучше не читать новости перед сном. 😏",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0d82da4c2dc51eded76ce4",
+      "dzen_url": "https://dzen.ru/a/aw2C2kwtxR7e12zk",
+      "threads_post_id": "18136717285665453"
     },
     {
       "id": "cisco-claude-mythos-ai-defense-20261109",
@@ -3934,8 +3937,11 @@
       "id": "spacex-starmind-million-ai-satellites-fcc-20261125",
       "dzen_title": "Илон Маск запустит миллион спутников для ИИ",
       "threads_text": "Маску разрешили запустить МИЛЛИОН спутников для ИИ! 🛰️\n\nSpaceX получила разрешение США на создание орбитальной сети дата-центров Starmind. К 2035 году должны работать 100 тысяч аппаратов, к 2040-му — вся группировка.\n\nЕсли проект реализуют полностью, спутников на орбите станет примерно в 50 раз больше.\n\nОблачные вычисления вышли за пределы облаков.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0d826c0bebac3c9399b696",
+      "dzen_url": "https://dzen.ru/a/aw2CbAvrrDyTmbaW",
+      "threads_post_id": "18118232126330014"
     },
     {
       "id": "spotify-artist-profile-protection-20261117",
