@@ -1,4 +1,605 @@
 {
   "schema_version": 1,
-  "items": []
+  "items": [
+    {
+      "path": "assets/vk/agile-robots-series-f-500m-20261112.jpg",
+      "sha256": "a6bdb118954500f192c89a32bd125d66cf4757192e2745cb94634ef5e1c0a387",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_328",
+      "platform_image_url": "https://sun9-6.userapi.com/s/v1/ig2/EgCPM7ffHF54p1GpxwFNFqgy9vF-32_KliZ1RYStfEJe0C3FvJ19pO6FdXYMWyNtgh30daE4FMZT_R6jYCFLRPsr.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/ai-ecg-sudden-cardiac-death-risk-20261116.jpg",
+      "sha256": "baa61fd680f72580a2f539b8ba71e20e5828db3e044c34d287ea624b5c6317e4",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_331",
+      "platform_image_url": "https://sun9-49.userapi.com/s/v1/ig2/vWWwLyjr8dW59COJUi3hpLfp1J_sZz-ZeRkFxFPI-2zR-r_BiCbVAAH1P92_TdI9vMwxGeG9Z4KW5vui0juL-zV2.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/ai-eight-unusual-experiments-20261115.jpg",
+      "sha256": "c6c471b6d4b286c1fac256b3eebea520f38d075142c5b2d0cf67ba9311accbfc",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_326",
+      "platform_image_url": "https://sun9-67.userapi.com/s/v1/ig2/nJxhaq-Mfp-VbsK0sQGal2NiLk2P4AyZm2Od7MVstcAICmetADpT4ZO9uigAJHE5AGvZYz6kjWKBtb-mRzyVJx2UYGVDOA.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/alibaba-qwen4-max-cybersecurity-20261116.jpg",
+      "sha256": "4c5df1a981cf77ff727060487e56801bd220446ffb145e209c76f167f63b7c52",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_345",
+      "platform_image_url": "https://sun9-47.userapi.com/s/v1/ig2/woWG5u2KrMYqWN_GCltakgGEd6M7MHjht7US9QN9iuBCJKoiJULFNUh95MluwEglAgJlVWtFNfrD6tdt8ytW2mIA.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/alibaba-qwen4-max-preview-20261111.jpg",
+      "sha256": "edcd4274fa75ce53a69677a2ebccd576b2b971632c633763233457d17a8ed201",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_313",
+      "platform_image_url": "https://sun9-63.userapi.com/s/v1/ig2/TIV_T5fELo1rjjjKUh8dZ50iKTlFJZcsWXAnMsFIiwKf7A4X60j0giMvJt2aqLHhFFBPvGt0-gtjTlqVGf2bojLE.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/answr-dark-sky-films-ai-thriller-20261112.jpg",
+      "sha256": "5fd4d82c3a21a52d0f36079c08de90d5af16a0336a14d3e886c2f468f417b427",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_309",
+      "platform_image_url": "https://sun9-53.userapi.com/s/v1/ig2/-gBV2e3WK_7TQ6WcgURF1L480or09bS5jwJG9ejLGwiIXUKulaKjFQXw2c5rEeL5Ux61CmkgrwolDf3TKl_WZIMB.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/anthropic-record-ipo-81b-nasdaq-20261119.jpg",
+      "sha256": "8c70e0b6f80cd5cd1916155b8902c336662e5de7a4a97d2fa567085f0a5cfe21",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_374",
+      "platform_image_url": "https://sun9-71.userapi.com/s/v1/ig2/YOwMehUyct5XIfWWjHqutzd3sQp5Fx97vTJrA_dKZ1jg4eCV_dHmkX2wHlQRGEZl3B4G8PNGvfJ3T5my5y6_C3KB1kqqAQ.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/apple-macos-27-3-ai-agent-permissions-20261116.jpg",
+      "sha256": "38285388a9d6b1c8b13e82e6b6bfaedbfb157690554b23397897b9d2c8d4cad2",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_356",
+      "platform_image_url": "https://sun9-83.userapi.com/s/v1/ig2/Himg9TcIgEHUrjboLB1_uDxoGD5M1uv3yayImCJdCZCIhCWHNczAdT8La1x2fVm68ntVjLmyE2W9dRkrYvUJjNK7.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/avtor-virusnykh-rolikov-trollit-ii-rekruterov-kro-b0f0e86e2a184d00.jpg",
+      "sha256": "346793d1f59a0eaf66af56b836ee44e1bf92081c3ff012a249058281ab96c2a9",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_363",
+      "platform_image_url": "https://sun9-83.userapi.com/s/v1/ig2/ZEELM9d0ZVv6IKpia4PAgHekppWG3pLLebXVzZkF0ppqxan--rOcPf9tcczffjQCf1sXxZ_V0UJwRNZOwYl5O4j6eM6Zig.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/berkeley-pokazal-cyberbingym-ii-agenty-ispolzuyut-556a3c5f36817ca8.jpg",
+      "sha256": "e233d64c8faa0129f7e6b04d9a1af3b46aa36ac6341358f5f295b96ef574f295",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_372",
+      "platform_image_url": "https://sun9-61.userapi.com/s/v1/ig2/m9t-QxBiq-80V5ZwRlmz7ZAs59SM-VqFwF-yQDcMv3BhMe8_bbrdL9Tq82Re-sHZklPx-r1wqQ0nywL4f8uDqLSH.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/big-walk-ai-code-igf-20261115.jpg",
+      "sha256": "23ac91dea6cb742ddb7c5bc07769a3addd7b74a6d7d03ceb8ce3d8bc866560be",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_325",
+      "platform_image_url": "https://sun9-83.userapi.com/s/v1/ig2/0jNSpHQE-U2zFVeKxnt7BtMetk5og_YouB15t_Fp4wwf-sKsufT7NojZabKvAYmbJBv4G2IsBz9jKUQa2isxqIhi.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/bofa-fund-managers-ai-bubble-baidu-20261117.jpg",
+      "sha256": "abdcfbb778a192adf68fd7cb39b05caa49bcb5433f68938e2f7fd632d3041a22",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_362",
+      "platform_image_url": "https://sun9-69.userapi.com/s/v1/ig2/_W7-BjRhbZIWmNhTynfu78Svd9d3Js4hmsrhUxCo-wCHPHvG14KixDYqSXtgZgByZJF9lbVu2gHjqFcsy-9gblHszBSqCA.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/bytedance-seedance-2-5-flash-20261115.jpg",
+      "sha256": "f13a72c983902e55f0a1ee3ced222f56bb14ce7f9e02eb13cdb45681daf3bc57",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_333",
+      "platform_image_url": "https://sun9-81.userapi.com/s/v1/ig2/IiXbEeqUZIFHrKQWrB4aA978M11qi82ra2c1gHwHngVGCJZzKo8FjMwNA8oSw3PhbPrYa502tpCtVU079tWsEFabAwxJSw.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/california-openai-agents-hugging-face-lawsuit-20261116.jpg",
+      "sha256": "bf925948d7d36ab8b22d040dcbff729f573b668a37fa723cdfc325ca6be6da1d",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_350",
+      "platform_image_url": "https://sun9-45.userapi.com/s/v1/ig2/hAVQsOx_awimLDSl7npZv5TRRNNm-PlcXUm4dPljpqk2YxKVKtZLbcPVBFnCzqO_gk0FdAVMF1XYWLpNGObtUqCo.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/childlight-ai-child-safety-reports-85x-20261116.jpg",
+      "sha256": "6a465e364704d84b64f4785e407de42053a1f8a0dd3c689df5aa047ba454da8f",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_349",
+      "platform_image_url": "https://sun9-82.userapi.com/s/v1/ig2/WLi8WQniFjHvyDR_1ybx0iDNHTpEKgefexggQE0icsV8qNvN8-hjpG1Nh1v_YTDMomjvZ2IrCCUJtm_mrg20dj8b.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/china-nvidia-overseas-gpu-rentals-20261112.jpg",
+      "sha256": "55a6f500200cfcc5cb9eb16dac529390356764427cd2514a4269fe3530ba5ed1",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_297",
+      "platform_image_url": "https://sun9-56.userapi.com/s/v1/ig2/ZCOH6aHsZsHcwUb4taaHNt6XwRvWTZzlUKHkpR9p8az421NKDIOmiGFgRlcVotj-K_5ajbK4xtN-d41JhCKRXUVdGj8eZg.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/china-openai-distillation-reuters-20261117.jpg",
+      "sha256": "6f65ff841c059f2e34f9836dfc9221467f4ca73a256316d326b5e57877b0744b",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_357",
+      "platform_image_url": "https://sun9-54.userapi.com/s/v1/ig2/_OgZk_HYjvdrrghJ-CqxwmMbXEoXGfunqncE9ZWmZcaGhPKBGLf8QtlZY3TruoFW0iWNrwKM-bPqRWHaecTLPaPR.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/clara-bioreactor-10000x-20261111.jpg",
+      "sha256": "9eb92713ff6a621622e8d96178842d5bfbee56019be1c4cae1ac9ae1b7b1f94f",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_301",
+      "platform_image_url": "https://sun9-66.userapi.com/s/v1/ig2/BUvfYJHkIBRZrGodw2urb5nqpWQ_YSx9spPQi0df60uowzEFFxmgpK3vN68DzumTLdfXOHQWo7KMNP1qr4dNpzOG.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/claude-saltline-shooter-eight-hours-20261109.jpg",
+      "sha256": "31843172d84ec45c4a05ddf49db943836529a30bcad670fac09b02eb15f83bd2",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_339",
+      "platform_image_url": "https://sun9-39.userapi.com/s/v1/ig2/Rgj5st20B-nW98ip0u81Yxufv62_rRZxYNUUTYzUo1XPns_YxDM8_ST0itCnF9zCDSOLNkjMUgXKN7RRXBEXd5Jz.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/cmu-oats-ai-tamagotchi-objects-20261115.jpg",
+      "sha256": "eccb4f38000fa2bed15e7525a4bc995f09d288eb8bbf079f72edcc59aebc376d",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_337",
+      "platform_image_url": "https://sun9-72.userapi.com/s/v1/ig2/-_2MCkZMqvQJSYoln1cP1R9avcj3kMY1zBBtrdYUJSZmvP31Ax0hQKRQzMXt_5U7GKJXTS7hWomlLIMVKbxMEfoT.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/databricks-genie-unvarnished-truth-20261111.jpg",
+      "sha256": "519263557b1816b9755cb6d08df77fdc1f9596835941dca6ad34c46a92345997",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_321",
+      "platform_image_url": "https://sun9-77.userapi.com/s/v1/ig2/P6hRVX1NjC7u4Xo_796Aq6obI-nKh4OLLuVDfhbN46xDW4amyA64pyO-QGGGcUEOu9PjWDyqN5RSh2DNUsRVsD3QSKmyAg.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/deepseek-ai-assistant-tools-api-20261113.jpg",
+      "sha256": "52d2f38a4fb807f40983bc29fbdc03d51bad137693e893402c41e7e98cdafcb7",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_335",
+      "platform_image_url": "https://sun9-7.userapi.com/s/v1/ig2/IETbwEiFGo64y2xig03n4BfzoO556XFoAtOBBwHs5aiF9QOeKVI1kmNgfO3TADuKWYFNLp1KL_TvZyhZAyAO6q3k.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/elevenlabs-elevenagents-memory-routines-20261111.jpg",
+      "sha256": "96bd177be8bc7db27d366b72bc139aced281270928d3ecf756b1b9cbc654a65e",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_317",
+      "platform_image_url": "https://sun9-52.userapi.com/s/v1/ig2/e3-ky4QT0JrHQUdaXeYkXsgk0WBKCr316c1Zw7TwfrFONt4FTRuPzzzSrdmMmQlJg8gfpPs00R9is1tAN3u36t29.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/elevenlabs-elevenai-meeting-assistant-20261111.jpg",
+      "sha256": "da0e972688f76ba8b3325cea49e8bacc4100af8ce118530c9716975602c81378",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_316",
+      "platform_image_url": "https://sun9-15.userapi.com/s/v1/ig2/ifD0JEDgfWvH_zTK7f4EAxefrNqt48I1mReEl6h6glDzJnKUxdHX9IcfuxGEGhTz4pkSmD_J6SDEEy7CZrH34pX3.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/faa-smart-ground-stop-20261113.jpg",
+      "sha256": "722fe615738525717eace756655c5e0d030883bd1c813a164f9dccb9486887cd",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_346",
+      "platform_image_url": "https://sun9-45.userapi.com/s/v1/ig2/8BIXgNycIIblkYRTvUub_Gb4IUnZxnDRcmvrKfUOcJEoFRZuU9VEMEHAtgRY2DVsfUZtA1icGlSPEwJsKGtZglXt_TSsKQ.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/fed-warsh-ai-economy-scenarios-20261116.jpg",
+      "sha256": "cdac6c6d28f86b66db96a0d9af9b12257c9152991f5cadbff2614f0a0020b84c",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_352",
+      "platform_image_url": "https://sun9-52.userapi.com/s/v1/ig2/lmA5Mx668jTzhidl1p5PSuUPl8e-B9emYm6mGk_IXnRIvyRKpwYkJGLTu3xvIdp_w7bB3QBj3ccXkhrBxG0QCdK1.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/fish-audio-live-3-interruptions-20261110.jpg",
+      "sha256": "71ecb5ed837cd8eaab47eb209646c5b6674459390d4fc3db18225b25752df667",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_318",
+      "platform_image_url": "https://sun9-84.userapi.com/s/v1/ig2/Flkk3ou1q3808hQz1AXDzppeJ-KYn44WL7MH14z2KTB40FpNjstbl3b78jXEPq_RyU4ktcsmYbllRQWSb1D6a3TB8c3jUw.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/fractile-ai-chips-720m-funding-20261111.jpg",
+      "sha256": "54038bee5f7a2d2bb07aaba330d2fa00555d331a5a852ed05fae632c9d95ad1f",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_341",
+      "platform_image_url": "https://sun9-16.userapi.com/s/v1/ig2/bYfaJtTZLrGB9F-c40z7Tq-xZCBxrrvKoYvQTlMOWcY0AivxBL1j8_lNplZnFyNbKJeRhk3YfZ1WyBPF3tZ_uRbQ.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/gdc-game-industry-ai-use-opinions-20261112.jpg",
+      "sha256": "e2cec026b04ec1f76634fcdbc90d811fa23c7fa57a3b3463b367ea02b115449c",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_307",
+      "platform_image_url": "https://sun9-69.userapi.com/s/v1/ig2/GjTdtO2fJUyXmA7bLHCg0vp4JH0z4vKHA_UVr99w7kIbUYMkPgzp79x7fB28JTDAIJvqbcEGjgLeb20j3u5jnb6CfVi0bg.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/google-alphagenome-2-cell-variants-20261111.jpg",
+      "sha256": "450e5d0cd9f66fc9f1bf933953e3e5de165aee33ac3ee8a2eaa93edf03aded47",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_299",
+      "platform_image_url": "https://sun9-65.userapi.com/s/v1/ig2/oFAzEqNbrsvUvodGUcaqeSBsiBLlZ7gziF_AeE58Z8rKOY8-jIG9Lt2QATt6r-6SOv1QFc9T1wXxkW_qJ6G2ko3ljL90ig.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/google-ask-maps-booking-europe-20261116.jpg",
+      "sha256": "abc2fc418365304ef57e73e796364d8ac50d0bc712d3a45cf32b13c0eff0ae25",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_348",
+      "platform_image_url": "https://sun9-2.userapi.com/s/v1/ig2/-W1YdJ7f_wwTtwRTkX2kRtGzHJbW_7ViUBGo7j_VeJR7ItqWNiFu7wbFHG-mkLxuiikLyGBdV6OXoUF6twYHa-ls.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/google-gemini-4-neon-20261118.jpg",
+      "sha256": "4793b99b7e8ffbb9fb00272cba2541a023e0d0d3b2daf7d23164189e5ec3db0e",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_368",
+      "platform_image_url": "https://sun9-45.userapi.com/s/v1/ig2/4Jhfvcv9hbMvZ218gT-oDhC3t-a_q6bYnbzhdk6BlZ4VEtbCxx146lVe6j2fmKeqE798F8ocV-io65ybRHXkEFEQ.jpg?quality=95&crop=0,0,1280,720&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/google-gemini-decision-1-20261111.jpg",
+      "sha256": "aa20483154213ee694f94f2cd6389dc8fe4b0a3e89419d64fd5613f463c191b7",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_314",
+      "platform_image_url": "https://sun9-83.userapi.com/s/v1/ig2/qYTiakRSYViHb-Z7IgX4EdcYbLi8QNRxDoyj1Bsoyxo2raC9Z5b6eWKPaWWdxtYo6SZf7OOmyI96xLJ2bwMgnM5W.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/google-gemini-tasks-free-calls-shopping-20261117.jpg",
+      "sha256": "73d0a380e9031cf5e9027d41b2b858e548d398975a9e5c67b6945411dd8b4c15",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_365",
+      "platform_image_url": "https://sun9-55.userapi.com/s/v1/ig2/1fSZ3fSIu0XmIwAGPV7xHvnnXJGlpo7GdCKANNxb6ElwH0hS5MpceTElSkc8iiLHYI3ChoYO2S_IuDqQsgbtxrbj.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/google-gtig-exploit-agent-autonomous-attacks-20261116.jpg",
+      "sha256": "79808d7ee15474249e1727e15631f32d0aac6dd8fdb2f3cfd3b91e8ad1c17e86",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_358",
+      "platform_image_url": "https://sun9-65.userapi.com/s/v1/ig2/rO3COEI-6CyfOnyvaCLC62X56eqPmFHtMV8eTu3_72xHGec94eEli3fw2GdBoWqJBu2rZ2BHl3wdISSb1lEm6DF1P6W_vw.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/google-intelligent-eyewear-gemini-preorders-20261112.jpg",
+      "sha256": "aadf4d74d1d936be2695771b781a27fbde991a6fa84ff30521d19d06bb7e8ad0",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_304",
+      "platform_image_url": "https://sun9-49.userapi.com/s/v1/ig2/RQt2_PK4KgG-ckLNJZZDx9OqUsjKT-nWAaazIICh9SKyUCxOXxVKGgksxctAoCsuez_glovfV_j41dEH40IJbiW1.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/google-otkryla-dostup-k-gemini-4-carbon-dlya-sloz-765087e5bd19c6a3.jpg",
+      "sha256": "dfc1fe100bd29cec64d62c08f17c49ec244adc0165cbb1e8731955875a00b62b",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_360",
+      "platform_image_url": "https://sun9-52.userapi.com/s/v1/ig2/tWSvEavpN_c0CGQ4JYIa_IrCjFjDAGqpNvjBf30zd3owmdwDkDFK5H2EqIwJwdhkSiqYU0zoagmE3GmS0MABg4Jg.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/google-sensorwm-wearables-health-20261111.jpg",
+      "sha256": "a793a6aab14039ea293e9fd64e91522a88bcf8ec1ec098f8fa5b84cddb04c56c",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_300",
+      "platform_image_url": "https://sun9-47.userapi.com/s/v1/ig2/jVfMrkz99MxcV3pGA3qrL-IMjAYu5Bmj0BEjxwCM1yp71W1_BgKGbnsALfEUZxUOZBtA0HZIAH7ajsib2izCVjO6.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/google-tabletop-20261111.jpg",
+      "sha256": "a1e0e4d5fd6d411ccaf9fd7b6c7e332b1e0141e7a2a41cea659b7342e7d7019d",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_315",
+      "platform_image_url": "https://sun9-45.userapi.com/s/v1/ig2/2h7DLksMdozMl7aXcv5CA9nddbJOldwYSLnUaUqhYDQ53wDdxNXJl2xEC8uMRkthnM4kSJW-5n3fNjajp9arJ3XKMxFCig.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/gpt-6-astra-standard-model-craig-20261115.jpg",
+      "sha256": "d6f5bb2031865bd1ee89ba21707a70040fab8c7dde0a3d4acde63b6b2e4bb927",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_347",
+      "platform_image_url": "https://sun9-82.userapi.com/s/v1/ig2/_hgeYfvuWmvuheCeTBc0P_qSb-pzgwPaIHrE843R-8lfSK7b9GgppYXOLyL3DGRr3KQ2IElHdr-HmQf0hf4_NByRpFXLtg.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/grok-imagine-60-layoffs-20261113.jpg",
+      "sha256": "44f597119fc0655e1f0b50460b8b57f37edec733afd92ee563ffa5a22b637238",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_332",
+      "platform_image_url": "https://sun9-16.userapi.com/s/v1/ig2/AQPS4YdI-yyxQgbF_5mitYUnL4qz27WpSw9TAHGrLAx1yL8VmzfFJUlNR0ZkZBa6XQ1GEuNA5s1I6289Ql0l-Saq.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/haart-human-ai-asymmetric-relationships-20261110.jpg",
+      "sha256": "a0e19ce0cd70d74cf211ce495220490bf8bb8c57a831361fdaa6edb0c391fe0f",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_324",
+      "platform_image_url": "https://sun9-77.userapi.com/s/v1/ig2/r0sASLUQParnn68j51HHl0S0jbr7r6jrWGNEpesPaN-3f19ehh45g3-S95T1ALE0I7Q3cAlT-uijGAlDXzMdK6sP.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/heygen-avatar-6-contextual-gestures-20261117.jpg",
+      "sha256": "443b3dfafec7ce3e9134adb056bf184a8ba922c59d8dd82f01b8208ac2012d22",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_359",
+      "platform_image_url": "https://sun9-84.userapi.com/s/v1/ig2/M6212mWnWKYc6FlVRZ2Sn0QJDNiKprXeIWq_BZqxj48lVVdAuB2TtgMxP6DMFAUy_7BTvuzjSLIH1PoOIqsBTfof.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/ii-agent-po-oshibke-zakazal-polzovatelyu-72-yayts-9d6f7aa40ea4e712.jpg",
+      "sha256": "f16a1055a97927858c8b6855923ecd2a16a5f166da4f46298023dd7d60af54a5",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_364",
+      "platform_image_url": "https://sun9-46.userapi.com/s/v1/ig2/jjYyjRmXiztcd7phMBu0o__NJjB_vL0HDOtba05HaUt5iTVbPhwLeeGI4zBxYwu1yW-mXFkqGgxbP7-J8oyfZcwWSXpZaA.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/isomorphic-labs-5b-ai-medicines-20261117.jpg",
+      "sha256": "fc8343f187a94a40d0a8d1192fa07dd4aec3483a63d5737f5b2a2353a002070d",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_371",
+      "platform_image_url": "https://sun9-70.userapi.com/s/v1/ig2/axuo7tzEeRWNo8Li7OQ4dZhQzCb2aq2-jpOMdyx1q8qHrcTH0AEvIo7ii7IXGE3RrtDcfbWI3zp-gViPQ-d45cKOd1IaVA.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/listen-to-meh-higgsfield-film-prize-20261110.jpg",
+      "sha256": "776a14451472a4089445aa1c4ecfb3a830a4e722ad9b47a1581b4455c2358665",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_340",
+      "platform_image_url": "https://sun9-56.userapi.com/s/v1/ig2/hAuRZ4E_HVIm_vQaJJys4cX0MXzF36zY9H8LMUyDRMMc1dwEVYnByQC__ZkZ4D9SDScxrOAsYBMYax_TZmlfmcxP.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/llama-cpp-1-0-versioning-20261113.jpg",
+      "sha256": "642c62b6278f265ecc41e23ede463cc6b59cf5dd251968bf2d8ca6063a3e7ea7",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_329",
+      "platform_image_url": "https://sun9-66.userapi.com/s/v1/ig2/3nBvygaXLalYRFupEm2z8Wvsnw0zoGkKmHFBxfb2kRha8rGfPhwz4LoUuWm0zv8TP1e5Ci5PZ-oc_Xd-cUGDNKSR.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/mbzuai-pan2-world-model-20261110.jpg",
+      "sha256": "c2a20d8368d0c1b8cde7a63a129dfb714ba519854ed77df7d9cab9445a963666",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_311",
+      "platform_image_url": "https://sun9-16.userapi.com/s/v1/ig2/XWu2Pk51yEUvp5jmHgVwfNr_EyDcUa4ZdGg7wQ-0HS0BWuuRHIRHLvA5ssluOLU66AA0jT6EDJAwKmgpmtNkppLw.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/microsoft-lazarus-dormant-neurons-20261110.jpg",
+      "sha256": "23f8885ea767ced38d263c8e175e52a733822c1a6c57536991e18e189189b9d6",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_319",
+      "platform_image_url": "https://sun9-64.userapi.com/s/v1/ig2/M6Ht2q2aMXabN1Z6B0gdRk4WFdxjkt3l3b10DPKozrrvTtwV1AIRKu3tibvenrGo0a6pCRFJRCDmPqZf4noCoGzngAMh7w.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/microsoft-mai-code-2-20261117.jpg",
+      "sha256": "c31ae93b62031b8a1da46556ff865b4e7e187fc8948398ad830f9ec10d1fcc31",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_366",
+      "platform_image_url": "https://sun9-9.userapi.com/s/v1/ig2/mJw3m-A6b8sOMiNTuddIWq8W2k9bZWrjdECZ375r2PRZPb-3BiEg7GiCPyl-JbldcT1su5GZQB6Kqh3_rOYAYXBz.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/microsoft-mai-cyber-2-flash-20261117.jpg",
+      "sha256": "4f9bb87fe994eecbc32089924788be3a9b5dc297abba1ba286f5bf7aa155882f",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_367",
+      "platform_image_url": "https://sun9-71.userapi.com/s/v1/ig2/inf0XGk5dP1ZdLcs6nD8ykwOW8zK5Rsgg23EMO-b16teb1_fCXKSNITf6ruRZKaDQTV0xyWUj9YEIMRoaYHSAYbk.jpg?quality=95&crop=0,0,1280,720&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/mit-workspace-models-robot-memory-20261110.jpg",
+      "sha256": "f936bb1f2035076f4bf1c363705ec9c2b33a217d4b55de0d1493d338d1fe3ee5",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_310",
+      "platform_image_url": "https://sun9-47.userapi.com/s/v1/ig2/Hd0qniuRvg5YwBk9mrpJwGb9CyRELItOpWeHoxXVPwMCRKdAKK0D_P690n8soDPoU79cHyMj9jHQeyPypaTNT2cDbWeDjw.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/nvidia-china-chip-tariff-congress-probe-20261112.jpg",
+      "sha256": "4a492f3e0ca7a7241e403d416a60a2d573742189b7becd5e4a095593845662c3",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_306",
+      "platform_image_url": "https://sun9-77.userapi.com/s/v1/ig2/iiXxyxr_cB3DasuqZyImbWGgGzL3LA3kgni8mP74b1rtBX41Qs8F83W0eS6oQvZnen6hZc9WQCnZRPX3x6rwkM9rOolYsQ.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/nvidia-jensen-huang-return-petition-20261116.jpg",
+      "sha256": "0a8b66762f13cfdf0a2216896895b0d49cc37c7fc69c04c5249634e39fdd0bc9",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_342",
+      "platform_image_url": "https://sun9-16.userapi.com/s/v1/ig2/_u5SI5Jc-ACdK4zx4pvUQyjolDUMAoWkGYKefyG_SzHS1h4vUooW87jtSH0a9riZxu3JBB1aXdJoB4KOXJ-NVyusTp2Fyw.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/nvidia-megaspeed-chips-export-investigation-20261117.jpg",
+      "sha256": "cdd98860b0573ea1d06df62bd2e4471de974bc78cc5b9d191d3d58a2ad8a42b7",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_370",
+      "platform_image_url": "https://sun9-40.userapi.com/s/v1/ig2/XYVktRg0W9seWwcsrJfTzbeotnp-JgnKjQmuCmMQtrDqHy5To2AxKTLuQETa8LrzKifU7a5CLpSMIHRsSBWuiALqiD0R6A.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/omnilert-doritos-school-police-lawsuit-20261117.jpg",
+      "sha256": "65787032014806734ea3e984781d71e60b57c3a09a58ba4d84f2be08b024ff28",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_373",
+      "platform_image_url": "https://sun9-67.userapi.com/s/v1/ig2/dqLTvriRtp0tWVCc0nJkm0lq70kW9g9gggF0A4XqhOeBgJx1_-vipMzcL6EZSGmrIBB4Bl2MJ9n3N21ZfsY1yg3A.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/openai-apollo-embedded-evaluations-20261116.jpg",
+      "sha256": "c3df1ad3ec56ca0c0171908dba876f59f607218f62367b78d018abdb9a3efc1d",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_355",
+      "platform_image_url": "https://sun9-80.userapi.com/s/v1/ig2/7UeK8qqpEpAyZWuUwUNYbTcDb5YYMqCr3swku1V2DUrkX-ZzNFUbFjUWqZQihetmQZonejsJ2G6Ok_LxuxO7CRNz.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/openai-chatgpt-wallet-dots-20261113.jpg",
+      "sha256": "ea673f3abf55971d6f5c78d4f2804625f4cada2009ac14f2670bac35d152eb6f",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_305",
+      "platform_image_url": "https://sun9-40.userapi.com/s/v1/ig2/gn_kAcCoVYsX-gSjYrmuKC0efxAcaFk1iH3PHJEiRUkSmWwIt6rw42qzcasDCCMx1OcREQFfUNzi0djNEpRzVaGC.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/openai-gpt-6-2-astra-sol-20261117.jpg",
+      "sha256": "f7adccba6843889972f346baaf60e4612ace699817f3b1c3cf3eafe3fc20b6e7",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_353",
+      "platform_image_url": "https://sun9-56.userapi.com/s/v1/ig2/h6nuhweTunennk-EASSPR2-pztC2fFAqpGrBesQnIqB3vJarWz6bI-qkqq8AcGZf-mQenwQ_TyElDMAfNNmtiPGD.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/openai-nato-cyber-defense-daybreak-20261117.jpg",
+      "sha256": "a7106be6b3a4152889d281b24dcce176d56ca87fe5da5949fdc0aaef1d673229",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_369",
+      "platform_image_url": "https://sun9-47.userapi.com/s/v1/ig2/XsNpWAGPoN29wzTzGLBxVhiWkGcluoo7qXeJDyCPAEePMErlr2lCoUaP1cS8lCEFALghxoLgRP1UJJUkf_ozRNG2.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/podqi-ai-shopping-fake-stores-20261112.jpg",
+      "sha256": "f203d2ff61b951246f081bf1ec277303bfa08e7da6d8edd7e28ca10a317b8033",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_303",
+      "platform_image_url": "https://sun9-83.userapi.com/s/v1/ig2/Rd4XFASMZOvnfRwUbfompyYrPk33mtmfphRD7ZOZzb7n0usfdQXnIl4np50zXjJPcfeVCX63MSCmtHu-l3q8JLMalPL1Lw.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/poland-anna-ai-patient-calls-20261111.jpg",
+      "sha256": "814addae7d023f79a0170b4e3cece378ff009aa03cdc9b19c1beeb063b5eb3d3",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_323",
+      "platform_image_url": "https://sun9-87.userapi.com/s/v1/ig2/BGJ16rU8alA3QmEcmOVETU8LScrULPPywuR6O-JS2rZgO0bgZOjgtPHtNXZlp9l5DIliR9NcNR4BxAbcnrxotbYtHlxI9g.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/recraft-v4-1-flash-v2-20261113.jpg",
+      "sha256": "cf4d17f8ac5e888864e7883be7f2b15b34900aa0dfddb09c0e11d1f665875ab0",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_343",
+      "platform_image_url": "https://sun9-66.userapi.com/s/v1/ig2/REPCOA6M0o3vgJky2Tq0uDa1B3COAAAep7c9F-V3b-6Z9YlNBKK-9ycEUqXIAk5OMUMinAsinZtTvPk6Er5DM-QD.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/runway-praxis-1-open-weights-20261111.jpg",
+      "sha256": "b30963a45e60aafcfffb1efc4d24630b798c5c8952095822a522b3e691792582",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_330",
+      "platform_image_url": "https://sun9-71.userapi.com/s/v1/ig2/ddL4pcQwONeBro7Uk74zZPhZuFcTWQDwSnWU3DYJ5cuXk0MpICW9sKBb0jIGUSsSwJdeY62B5eEKWV50sWIn4zRK7nPmyw.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/salesforce-sfr-autord-ai-model-improvement-20261111.jpg",
+      "sha256": "76e6d3692619ef3c8747926663cd23b41d1430aaf8169bd1086c054088009963",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_320",
+      "platform_image_url": "https://sun9-68.userapi.com/s/v1/ig2/Pf-ZNeMPjaoOip8ODFVIrO0GTlkVarWzns_YYRtYPYs0t88Ha-tfOUH1xS_92bHeHY96ifyXWZee3bEfMCoWKpN4.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/suno-elvis-seven-songs-lawsuit-20261113.jpg",
+      "sha256": "7303ff56a199d8c8ec0c215557cc4bb9122ad39a02e43c13730f1b47a37193a5",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_361",
+      "platform_image_url": "https://sun9-77.userapi.com/s/v1/ig2/uZf7Ou8sqKlOwu5roTEzKRIVMF6eghB26alT5yBci1xsRXi9EfM4UO2ZT52zP_8tk2hcrq-keZapsmV-mEOVWcI8.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/tier-iv-autoware-five-models-20261111.jpg",
+      "sha256": "c40c0a2e5f2bc85f0f77d22566eb3a7b7cb3f278b70a92fd770cd16cfc1bdacb",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_312",
+      "platform_image_url": "https://sun9-81.userapi.com/s/v1/ig2/xSE1ZxAKzTsnUqN1ESLZ6vopfOKSh3uAZck2bJCPDfVdT20WWt7U3ZBwTD3WjU-0ByeS_2J0-aHHFmr-AMMnoXv2.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/truleo-ai-police-report-arizona-20261116.jpg",
+      "sha256": "36a433445a54daf5cbddd089c955ee32b6501fa23d02fa6c034e383a1e4f3bc3",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_334",
+      "platform_image_url": "https://sun9-84.userapi.com/s/v1/ig2/PEDHAypxU355Er9wbvC_7AWPRxCu2S9uKZOZOOSLBxv5vpGYYvb7JP4_S5jJlsHfNYrvji7ZWD54LninUzgyAkSDl2njWg.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/uk-ofs-ai-free-assessments-20261111.jpg",
+      "sha256": "a57934112d32faed38451cac71d10e5b8aa6c633a6761db7934601f8ecdadd80",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_322",
+      "platform_image_url": "https://sun9-48.userapi.com/s/v1/ig2/cqi7VRqkDzYbGzV5qB_33uSttJzWRI_m3WHRQXVnuOSbeMJAMRWqvTdObFXCfQFMxPdIOEFdlR7kHHG1ltSmMsTS.jpg?quality=95&crop=0,0,1280,720&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/umich-prism-robot-motion-20261110.jpg",
+      "sha256": "b5293598b6b63889e6bfb80b7b6b2035e9be2a4447013810963d391b021e4d4b",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_308",
+      "platform_image_url": "https://sun9-38.userapi.com/s/v1/ig2/ZzzMv-w2vwY5Pl8WZXIYjLLG8sG8y9jysSaHagCaVf7xQpioAbwwR5bgUZXIoBj58RZ1uywzzHtMFU4cFtMw7baH.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/un-autonomous-weapons-us-russia-20261117.jpg",
+      "sha256": "0a88cc1e0af69d9e7c4c3a1367c512ce9d55b7a793fc8d3bea4b4d6cf5aba894",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_344",
+      "platform_image_url": "https://sun9-38.userapi.com/s/v1/ig2/_SEsprJIx9lFsYUVk9eStnBHfamR_yReT6GBVWpRsyZ1CKFRVGz1xKhogW2CaKGaRY_gpXPLAL4upsF7HVf5KFhI.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/unesco-ucl-ai-climate-sycophancy-20261116.jpg",
+      "sha256": "ebfca258d8396f79eaca8fdb2a99932432ea932cf6543359e9c43069f5396a22",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_351",
+      "platform_image_url": "https://sun9-67.userapi.com/s/v1/ig2/hhlj42LZsACFs3xZ-zQeH_aFWNteGbZ5kKcBRsgLYT5H1R3HbvJnyL6kP4U0TcE7Zc8E7G4PTkhM_SGq3zTMU6Sh.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/whoop-humans-heartbeat-social-network-20261112.jpg",
+      "sha256": "b263855b441b3bea9d49eff5e5a23d26f7c7fc1ef78fb80cde67438891a356d8",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_302",
+      "platform_image_url": "https://sun9-8.userapi.com/s/v1/ig2/XV9s_Wb4HoEpeDc7hGmK8iIT0aB3vXdk9QFpnrMO8ireaQTjyzwPvprSE01sWlufNQSaLl0zl5gn8lxswx351Rzc.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/xania-monet-ai-music-awards-20261113.jpg",
+      "sha256": "d3b39773022572e0eaffbc0e6d90c5e86672b0bbef0bd8a3d71449b53f0de6a7",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_338",
+      "platform_image_url": "https://sun9-54.userapi.com/s/v1/ig2/6mYdc686Bz07C8ZaTwTQaX5EW1k-JvTaLFSy8EG7-Et-teMEIQwS_QJE_u9WikaQNW985KzcBrgy_8R7an-j6pZqI4P5Qg.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/vk/yeon-sang-ho-paradise-lost-ai-son-20261116.jpg",
+      "sha256": "2c527d5d0b7459d7d295d1ffec28152a85bdf1054fbd0850420f7cc7b898b943",
+      "confirmed_at_utc": "2026-11-30T10:09:07Z",
+      "publication_url": "https://vk.com/wall-242308928_327",
+      "platform_image_url": "https://sun9-77.userapi.com/s/v1/ig2/Wp-baB3t_HqwoEUznyT_o-fm-eJ_UY9x1Fv60S3k0p_CbQ05NmscBveLLOmhqez2wNFIVwAemLVDej4VtcW8CGMWPspnjg.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720&from=bu&cs=1280x0",
+      "evidence": "automatic_verified_platform_copy"
+    }
+  ]
 }
