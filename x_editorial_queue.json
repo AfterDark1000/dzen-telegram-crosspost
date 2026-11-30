@@ -1,8 +1,14 @@
 {
   "schema_version": 1,
-  "buffer_rate_limit_strikes": 1,
-  "buffer_cooldown_until": 1795932244,
-  "buffer_rate_limit_active": true,
+  "buffer_rate_limit_strikes": 0,
+  "buffer_cooldown_until": 0,
+  "buffer_rate_limit_active": false,
+  "buffer_channel_cache": {
+    "id": "6ae430e82f1f5ed6481bba57",
+    "org_id": "6ae430a739600737c5e127ad",
+    "verified_at": 1795997884
+  },
+  "buffer_last_api_ok_at": 1795997891,
   "items": [
     {
       "id": "8vc-safer-human-medicine-macaques-20261027",
@@ -1814,8 +1820,12 @@
       "id": "microsoft-artex-ai-hackers-20261125",
       "dzen_title": "Microsoft выяснила, что ИИ-хакеры способны взломать компанию за считаные минуты",
       "x_text": "@MsftSecIntel обнаружила ARTEX в арсенале как минимум шести хакерских группировок. ИИ-агенты при определённых условиях получают расширенные права доступа к корпоративным системам за считаные минуты.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b09e0a18eddac0c4dcef004",
+      "dzen_url": "https://dzen.ru/a/awngoY7drAxNzvAE",
+      "buffer_post_id": "6b0cc0c5ccd8867028430db3",
+      "with_image": true
     },
     {
       "id": "microsoft-copilot-clipchamp-document-video-20261117",
