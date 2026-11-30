@@ -3205,6 +3205,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "left-to-solve-ai-math-problems-20261126",
+      "dzen_title": "18-летний студент собрал 53000 нерешённых математических задач и позвал на помощь нейросети",
+      "x_text": "18-летний @GuillaumeAIinSF запустил Left to Solve: почти 53 тысячи открытых математических задач для ИИ-агентов. Доказательства проверяет Lean 4, результаты записывают на владельцев агентов. Среди задач есть и претенденты на миллионные премии.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
