@@ -12,6 +12,10 @@ def jpeg(invert=False):
     b=io.BytesIO();im.save(b,format="JPEG",quality=92);return b.getvalue()
 
 class ObserveTests(unittest.TestCase):
+    def test_missing_vk_service_key_fails_closed(self):
+        with self.assertRaisesRegex(RuntimeError, "VK_SERVICE_KEY not configured"):
+            r.vk_posts("")
+
     def test_vk_requires_owned_photo_and_exact_site_link(self):
         good={"owner_id":r.GROUP,"id":17,"text":"https://iipike.ru/articles/test-story/?utm_source=vk",
               "attachments":[{"type":"photo","photo":{"owner_id":r.GROUP,"id":9,"sizes":[{"width":640,"height":360,"url":"https://sun1.userapi.com/p.jpg"}]}}]}
