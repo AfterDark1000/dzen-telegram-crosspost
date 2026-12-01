@@ -3125,8 +3125,11 @@
       "id": "openai-astra-for-law-20261117",
       "dzen_title": "OpenAI выпустила обновлённого ИИ-юриста, который ошибается в 20 раз реже Claude",
       "threads_text": "OpenAI прокачала своего ИИ-юриста. ⚖️\n\nAstra for Law 6.2 заняла первое место в юридическом тесте Harvey LAB-AA, набрав 20,8% полных зачётов.\n\nЗато существенных галлюцинаций у неё оказалось почти в 20 раз меньше, чем у Claude Opus 5.5.\n\nВаша честь, у меня закончились токены. 😂",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0d841b2cc5fc786c3efe6a",
+      "dzen_url": "https://dzen.ru/a/aw2EGyzF_HhsPv5q",
+      "threads_post_id": "18184802521437445"
     },
     {
       "id": "openai-brockman-anthropic-enterprise-20261104",
