@@ -156,6 +156,13 @@
       "with_image": false
     },
     {
+      "id": "ai-scientist-society-agent-swarms-20261121",
+      "dzen_title": "936 ИИ-учёных создали собственное научное сообщество, но с новыми идеями возникли проблемы",
+      "x_text": "У @askalphaxiv 936 ИИ-учёных основали журнал, но уступили людям по новизне идей. У @Replit команда из 32 агентов @ClaudeAI ускорила вычисления NumPy в 18,9 раза, а GPT-6.2 Astra от @OpenAI в команде из 32 агентов уступила одиночке.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "ai-stock-selloff-intel-alphabet-nasdaq-20261030",
       "dzen_title": "ИИ-пузырь трещит по швам: акции Intel рухнули на 29%, Alphabet потеряла $500 млрд",
       "x_text": "С ИИ на бирже стало нервно: Intel 30 октября рухнула на 28,6%, Alphabet днём раньше потеряла около $500 млрд стоимости. И дело даже не в отсутствии роста — инвесторов пугает, сколько денег съедают дата-центры.\n\nNasdaq за пятницу: −2,86%. Счёт за будущее уже принесли. 💸",
@@ -3313,13 +3320,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "ai-scientist-society-agent-swarms-20261121",
-      "dzen_title": "936 ИИ-учёных создали собственное научное сообщество, но с новыми идеями возникли проблемы",
-      "x_text": "У @askalphaxiv 936 ИИ-учёных основали журнал, но уступили людям по новизне идей. У @Replit команда из 32 агентов @ClaudeAI ускорила вычисления NumPy в 18,9 раза, а GPT-6.2 Astra от @OpenAI в команде из 32 агентов уступила одиночке.",
-      "status": "approved",
-      "include_dzen_link": false
     }
   ]
 }
