@@ -3334,6 +3334,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "uk-financial-ai-agents-20261126",
+      "dzen_title": "Нейросети уже распоряжаются деньгами. Что может пойти не так?",
+      "x_text": "@bankofengland предупреждает о рисках автономных ИИ-агентов для финансовых рынков. @TheFCA напоминает о разрешениях на финансовые услуги, а @Meta пока ограничивает банковские функции Muse в Великобритании. @hmtreasury продолжает программу внедрения ИИ.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
