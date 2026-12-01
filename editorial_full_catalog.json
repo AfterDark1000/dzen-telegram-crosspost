@@ -10,6 +10,28 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0e8dfac77e7d324bc2f99b",
+      "title": "Что Сбер показал за три дня AI Journey и чем мы действительно сможем пользоваться",
+      "dzen_url": "https://dzen.ru/a/aw6N-sd-fTJLwvmb",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-01T16:47:25+00:00",
+      "excerpt": "За три дня Сбер представил целую армию нейросетей, трёх новых роботов и даже собственный процессор, который считает при помощи света. С 26 по 28 ноября в Москве проходила международная конференция AI Journey 2026. Одни разработки уже доступны обычным пользователям, другие выложены в открытый доступ для разработчиков, третьи пока проходят испытания. Разберём главные технологические новинки конференции. Главной новинко"
+    },
+    {
+      "dzen_id": "6b0e8df5c77e7d324bc2f97c",
+      "title": "Китайский ИИ для дизайна обошёл FLUX и Qwen",
+      "dzen_url": "https://dzen.ru/a/aw6N9cd-fTJLwvl8",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-01T17:01:04+00:00",
+      "excerpt": "Китайские разработчики выложили в открытый доступ нейросеть, которая уже заняла первое место среди моделей с открытыми весами в рейтинге генераторов изображений Artificial Analysis. 26 ноября команда InclusionAI, подразделение китайской Ant Group, представила Ming-Image-0.2-Design. Она рисует рекламные баннеры для интернет-магазинов, макеты сайтов, оформляет слайды и визуализирует интерьеры. Разработчики улучшили раб"
+    },
+    {
       "dzen_id": "6b0d86e24c2dc51edee27f7b",
       "title": "Нейросети экономят фармацевтам годы исследований",
       "dzen_url": "https://dzen.ru/a/aw2G4kwtxR7e4n97",
@@ -5582,11 +5604,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 516,
-    "fully_titled_from_archived_public_feed": 461,
+    "total_cataloged_editorial_publications": 518,
+    "fully_titled_from_archived_public_feed": 463,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-01",
-  "coverage": "516 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "518 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
