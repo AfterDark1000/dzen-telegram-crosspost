@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0d85804c2dc51edede99db",
+      "title": "Онколог 15 лет шёл к своим выводам, а нейросеть выдала ему те же идеи",
+      "dzen_url": "https://dzen.ru/a/aw2FgEwtxR7e3pnb",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-01T11:03:28+00:00",
+      "excerpt": "Онколог Сид Девараконда обнаружил среди предложенных нейросетью гипотез собственные идеи, к которым шёл годами. Это именно то, что я думаю. А мне понадобилось 15 лет, чтобы прийти к этому. 19 ноября Институт искусственного интеллекта Аллена (Ai2) открыл доступ к научному ИИ-агенту Theorizer. Учёный задаёт вопрос, а нейросеть изучает научные публикации, сопоставляет результаты исследований и предлагает возможные объяс"
+    },
+    {
       "dzen_id": "6b0d853aa014ea4e04abe71d",
       "title": "Microsoft выпустила нейросеть, которая не умеет болтать",
       "dzen_url": "https://dzen.ru/a/aw2FOqAU6k4Eq-cd",
@@ -5527,11 +5538,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 511,
-    "fully_titled_from_archived_public_feed": 456,
+    "total_cataloged_editorial_publications": 512,
+    "fully_titled_from_archived_public_feed": 457,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-01",
-  "coverage": "511 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "512 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
