@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0d853aa014ea4e04abe71d",
+      "title": "Microsoft выпустила нейросеть, которая не умеет болтать",
+      "dzen_url": "https://dzen.ru/a/aw2FOqAU6k4Eq-cd",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-01T10:01:55+00:00",
+      "excerpt": "Попросить эту нейросеть объяснить свой ответ бесполезно: она вообще не умеет писать тексты. 17 ноября Microsoft выпустила Decision-1.1, специализированную модель для принятия быстрых решений. Допустим, в техподдержку поступила жалоба клиента. Нужно определить, кому её отправить, насколько срочно реагировать и стоит ли подключать руководителя. Нейросеть получает список вариантов и оценивает вероятность правильности ка"
+    },
+    {
       "dzen_id": "6b0d84ec41b7ac0e53a2c65b",
       "title": "Глава Microsoft предупредил о сбоях из-за борьбы с ИИ-хакерами",
       "dzen_url": "https://dzen.ru/a/aw2E7EG3rA5TosZb",
@@ -5516,11 +5527,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 510,
-    "fully_titled_from_archived_public_feed": 455,
+    "total_cataloged_editorial_publications": 511,
+    "fully_titled_from_archived_public_feed": 456,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-01",
-  "coverage": "510 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "511 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
