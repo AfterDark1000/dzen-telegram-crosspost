@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0d83d3a7f4e71d458cad43",
+      "title": "OpenAI выпустила бесплатного ИИ-помощника для менеджеров по продажам",
+      "dzen_url": "https://dzen.ru/a/aw2D06f05x1FjK1D",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-01T05:02:20+00:00",
+      "excerpt": "Подготовку к встрече с клиентом теперь можно целиком поручить ChatGPT. 17 ноября OpenAI представила ChatGPT for Sales. В состав новинки вошли собственный плагин Sales и более 30 новых и обновлённых подключений к сторонним сервисам, включая Salesforce и HubSpot. В компании NeoBid уже подсчитали выгоду. Использование ChatGPT и HubSpot позволило сократить объём ручной работы при изучении потенциальных клиентов и подгото"
+    },
+    {
       "dzen_id": "6b0d838441b7ac0e539ece2c",
       "title": "Krea научилась менять актёров прямо в уже снятом видео",
       "dzen_url": "https://dzen.ru/a/aw2DhEG3rA5Tns4s",
@@ -5461,11 +5472,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 505,
-    "fully_titled_from_archived_public_feed": 450,
+    "total_cataloged_editorial_publications": 506,
+    "fully_titled_from_archived_public_feed": 451,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-01",
-  "coverage": "505 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "506 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
