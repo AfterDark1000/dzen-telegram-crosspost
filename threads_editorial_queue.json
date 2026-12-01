@@ -365,8 +365,11 @@
       "id": "anthropic-claude-api-rust-migration-20261125",
       "dzen_title": "Claude переписал собственный API и сократил нагрузку на процессоры на 70%",
       "threads_text": "Claude взялся оптимизировать САМОГО СЕБЯ.\n\nИИ помог Anthropic переписать систему обработки запросов с Python на Rust. Расход ресурсов процессора на запрос упал на 70%, оперативной памяти — более чем на 80%.\n\nПервую версию ядра написали за неделю, а проверяли и исправляли несколько месяцев.\n\nВайбкодинг с последующим вайбремонтом.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0e8df72680b012bd4b14e8",
+      "dzen_url": "https://dzen.ru/a/aw6N9yaAsBK9SxTo",
+      "threads_post_id": "18150258556600221"
     },
     {
       "id": "anthropic-claude-bioweapon-ipo-risks-20261027",
