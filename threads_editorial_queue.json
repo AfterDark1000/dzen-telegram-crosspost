@@ -154,8 +154,11 @@
       "id": "ai-pharma-drug-discovery-20261120",
       "dzen_title": "Нейросети экономят фармацевтам годы исследований",
       "threads_text": "Фармацевты уже экономят ГОДЫ с помощью ИИ.\n\nSanofi сообщила, что сэкономила минимум год при разработке препарата от астмы. Novartis сократила поиск перспективного вещества с трёх лет до полутора–двух. У Novo Nordisk один цикл создания и проверки молекул теперь занимает четыре недели вместо восьми.\n\nИспытания на людях по-прежнему необходимы.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0d86e24c2dc51edee27f7b",
+      "dzen_url": "https://dzen.ru/a/aw2G4kwtxR7e4n97",
+      "threads_post_id": "18101995316412841"
     },
     {
       "id": "ai-scientist-society-agent-swarms-20261121",
