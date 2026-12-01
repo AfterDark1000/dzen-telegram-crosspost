@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0d84b7a014ea4e04aa7e11",
+      "title": "Amazon нашла способ избавить ИИ от выдумок в математике",
+      "dzen_url": "https://dzen.ru/a/aw2Et6AU6k4Eqn4R",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-01T08:02:28+00:00",
+      "excerpt": "В эксперименте Amazon нейросеть обнаружила ошибку в математическом доказательстве, которое ей подсунули сами исследователи. 18 ноября Amazon Web Services открыла доступ к инструментам, позволяющим нейросетям проверять математические доказательства прямо во время их написания. Для этого ИИ подключили к Isabelle, программе, которая проверяет логическую правильность математических рассуждений. Если нейросеть допускает о"
+    },
+    {
       "dzen_id": "6b0d846bb84aa444c94bd63b",
       "title": "В OpenAI готовы променять 40% команды на ИИ",
       "dzen_url": "https://dzen.ru/a/aw2Ea7hKpETJS9Y7",
@@ -5494,11 +5505,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 508,
-    "fully_titled_from_archived_public_feed": 453,
+    "total_cataloged_editorial_publications": 509,
+    "fully_titled_from_archived_public_feed": 454,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-01",
-  "coverage": "508 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "509 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
