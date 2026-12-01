@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1796084273
+    "verified_at": 1796127483
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -999,9 +999,12 @@
       "id": "doj-lawyers-ai-misconduct-20261117",
       "dzen_title": "Два юриста Минюста США рискуют карьерой из-за нейросетей",
       "x_text": "В @TheJusticeDept расследовали два случая неправильного использования ИИ. Один юрист представил суду выдуманные цитаты и солгал об их происхождении. Другой загрузил в общедоступную нейросеть закрытые документы и медицинские данные коллег. Обоим грозят санкции.",
-      "status": "approved",
+      "status": "queued",
       "include_dzen_link": false,
-      "with_image": false
+      "with_image": false,
+      "dzen_id": "6b09e538fbf7b928316a0aa3",
+      "dzen_url": "https://dzen.ru/a/awnlOPv3uSgxagqj",
+      "buffer_post_id": "6b0ebb032379d3e619cb056f"
     },
     {
       "id": "doj-pangram-ai-detector-defense-attorneys-20261117",
