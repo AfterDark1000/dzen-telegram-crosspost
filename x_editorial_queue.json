@@ -305,6 +305,13 @@
       "with_image": true
     },
     {
+      "id": "anthropic-ai-self-improvement-20261130",
+      "dzen_title": "Почему Anthropic притормаживает Claude в самый разгар ИИ-гонки?",
+      "x_text": "@koraykv из @GoogleDeepMind рассказал об ИИ-агентах, работающих над Gemini. В эксперименте @Alibaba_Qwen улучшила собственные веса. @DarioAmodei объявил: @AnthropicAI вводит 14-дневную паузу перед применением новых передовых моделей для улучшения следующих.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "anthropic-claude-agents-os-eight-days-20261109",
       "dzen_title": "Тысяча ИИ-агентов Claude за восемь дней создала операционную систему",
       "x_text": "У @AnthropicAI более тысячи субагентов Claude Fable 5.2 восемь дней разрабатывали ОС с нуля. Получились собственное ядро, драйверы, окна и установщик. Компания показала запуск на ноутбуке. Внутрь системы ещё и Claude встроили.",
@@ -2753,6 +2760,13 @@
       "with_image": false
     },
     {
+      "id": "russia-ai-agent-regulation-20261126",
+      "dzen_title": "В России хотят установить пределы самостоятельности ИИ",
+      "x_text": "Владимир Путин (@KremlinRussia) предложил разработать правила заключения сделок с ИИ, определить границы полномочий агентов и страховать ответственность за их ошибки. Для смартфонов предложено ввести окно выбора нейросети.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "russian-ai-subscriptions-investigation-20261127",
       "dzen_title": "Сбер и Т-Банк торгуют ChatGPT и Claude. Мы проверили 9 приложений и выяснили, кто за этим стоит",
       "x_text": "Сбер и Тинькофф продают ChatGPT и Claude по одинаковым ценам. Даже копейки совпадают!\n\nПроверили 9 российских приложений, сравнили цены и выяснили, кто стоит за продажами.\n\nhttps://iipike.ru/articles/russian-ai-subscriptions-investigation-20261127/",
@@ -3320,20 +3334,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "russia-ai-agent-regulation-20261126",
-      "dzen_title": "В России хотят установить пределы самостоятельности ИИ",
-      "x_text": "Владимир Путин (@KremlinRussia) предложил разработать правила заключения сделок с ИИ, определить границы полномочий агентов и страховать ответственность за их ошибки. Для смартфонов предложено ввести окно выбора нейросети.",
-      "status": "approved",
-      "include_dzen_link": false
-    },
-    {
-      "id": "anthropic-ai-self-improvement-20261130",
-      "dzen_title": "Почему Anthropic притормаживает Claude в самый разгар ИИ-гонки?",
-      "x_text": "@koraykv из @GoogleDeepMind рассказал об ИИ-агентах, работающих над Gemini. В эксперименте @Alibaba_Qwen улучшила собственные веса. @DarioAmodei объявил: @AnthropicAI вводит 14-дневную паузу перед применением новых передовых моделей для улучшения следующих.",
-      "status": "approved",
-      "include_dzen_link": false
     }
   ]
 }
