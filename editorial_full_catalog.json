@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0d85b7f8fee44e31fbc78a",
+      "title": "SethBling трижды обыграл ИИ в Minecraft, но уступил Astra в общем зачёте",
+      "dzen_url": "https://dzen.ru/a/aw2Ft_j-5E4x-8eK",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-01T12:02:03+00:00",
+      "excerpt": "Пять минут на грядке в Minecraft решают, кто уйдёт с алмазами. В каждом матче четыре игрока получают по участку. За пять минут им нужно полить грядку, собрать пшеницу и продать урожай на рынке. Побеждает тот, у кого к концу раунда больше алмазов. SethBling выиграл все три матча. В первом его соперниками были три копии Gemini 3.8 Flash, во втором копии Opus 5.5, в третьем копии GPT-6.1 Sol. Kradle представила тест Kra"
+    },
+    {
       "dzen_id": "6b0d85804c2dc51edede99db",
       "title": "Онколог 15 лет шёл к своим выводам, а нейросеть выдала ему те же идеи",
       "dzen_url": "https://dzen.ru/a/aw2FgEwtxR7e3pnb",
@@ -5538,11 +5549,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 512,
-    "fully_titled_from_archived_public_feed": 457,
+    "total_cataloged_editorial_publications": 513,
+    "fully_titled_from_archived_public_feed": 458,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-01",
-  "coverage": "512 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "513 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
