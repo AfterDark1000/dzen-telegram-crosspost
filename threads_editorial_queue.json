@@ -2654,8 +2654,11 @@
       "id": "ming-image-02-design-20261126",
       "dzen_title": "Китайский ИИ для дизайна обошёл FLUX и Qwen",
       "threads_text": "Китайцы выпустили открытую нейросеть специально для ДИЗАЙНЕРОВ.\n\nMing-Image рисует рекламные баннеры, макеты сайтов и интерьеры. В рейтинге Artificial Analysis она уже обошла открытые модели FLUX и Qwen.\n\nЛицензия MIT, коммерческое использование разрешено. Вот только разработчики проверяли её на видеокарте с 80 ГБ памяти.\n\nНейросеть бесплатная, видеокарта немножко нет.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0e8df5c77e7d324bc2f97c",
+      "dzen_url": "https://dzen.ru/a/aw6N9cd-fTJLwvl8",
+      "threads_post_id": "18123133586471772"
     },
     {
       "id": "minimax-data-retention-leak-20261126",
@@ -3913,8 +3916,11 @@
       "id": "sber-ai-journey-2026-overview-20261128",
       "dzen_title": "Что Сбер показал за три дня AI Journey и чем мы действительно сможем пользоваться",
       "threads_text": "Сбер за три дня AI Journey устроил настоящий парад нейросетей.\n\nGigaChat 4, генерация видео с несколькими героями, ИИ-агенты, которые учатся на ошибках, три робота с общим мозгом, голосовое управление домом без интернета и даже процессор, который считает светом.\n\nСобрали 13 технологических анонсов и разобрались, чем уже можно пользоваться.\n\nА ведь когда-то это был просто банк.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0e8dfac77e7d324bc2f99b",
+      "dzen_url": "https://dzen.ru/a/aw6N-sd-fTJLwvmb",
+      "threads_post_id": "18660887797007904"
     },
     {
       "id": "sber-gigachat-4-20261126",
