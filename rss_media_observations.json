@@ -2,6 +2,14 @@
   "schema_version": 1,
   "items": [
     {
+      "path": "assets/dzen/gallup-youth-ai-friendship-20261117/cover.jpg",
+      "sha256": "1bf741cbc745bc4c00ec627b24cf27c347d04a33387a1475c02b667671760fb9",
+      "confirmed_at_utc": "2026-12-01T02:04:57Z",
+      "publication_url": "https://dzen.ru/a/aw2BaKAU6k4EoVyY",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0d8168a014ea4e04a15c98_6b0d8191260a8e5fbf184daf/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/vk/agile-robots-series-f-500m-20261112.jpg",
       "sha256": "a6bdb118954500f192c89a32bd125d66cf4757192e2745cb94634ef5e1c0a387",
       "confirmed_at_utc": "2026-11-30T10:09:07Z",
