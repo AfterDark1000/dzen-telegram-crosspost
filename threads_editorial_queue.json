@@ -245,8 +245,11 @@
       "id": "amazon-autocorrode-isabelle-20261118",
       "dzen_title": "Amazon нашла способ избавить ИИ от выдумок в математике",
       "threads_text": "Amazon придумала, как ловить ИИ на ВРАНЬЕ прямо во время решения математических задач. 🧐\n\nНейросеть подключили к программе, которая проверяет правильность доказательств. Ошибся? Исправляй и пробуй снова.\n\nClaude даже обнаружил ошибку в доказательстве, которое ему подсунули сами исследователи.\n\nСписать у соседа тоже не получится.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0d84b7a014ea4e04aa7e11",
+      "dzen_url": "https://dzen.ru/a/aw2Et6AU6k4Eqn4R",
+      "threads_post_id": "18133795321695964"
     },
     {
       "id": "amazon-aws-marketplace-agentic-payments-20261119",
