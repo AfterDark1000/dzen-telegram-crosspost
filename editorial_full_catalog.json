@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0d86e24c2dc51edee27f7b",
+      "title": "Нейросети экономят фармацевтам годы исследований",
+      "dzen_url": "https://dzen.ru/a/aw2G4kwtxR7e4n97",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-01T15:01:01+00:00",
+      "excerpt": "Французская фармацевтическая компания Sanofi сэкономила целый год при разработке нового препарата от астмы. 20 ноября руководители научных подразделений семи крупнейших фармацевтических компаний рассказали Reuters о результатах внедрения искусственного интеллекта в разработку лекарств. У Sanofi применение ИИ при анализе ранних исследований препарата lunsekimig позволило обойтись без отдельного исследования по подбору"
+    },
+    {
       "dzen_id": "6b0d86660bebac3c93a4848a",
       "title": "John Deere купила нейросеть, которая пересчитает все яблоки в саду",
       "dzen_url": "https://dzen.ru/a/aw2GZgvrrDyTpISK",
@@ -5571,11 +5582,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 515,
-    "fully_titled_from_archived_public_feed": 460,
+    "total_cataloged_editorial_publications": 516,
+    "fully_titled_from_archived_public_feed": 461,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-01",
-  "coverage": "515 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "516 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
