@@ -2527,8 +2527,11 @@
       "id": "microsoft-decision-1-1-20261117",
       "dzen_title": "Microsoft выпустила нейросеть, которая не умеет болтать",
       "threads_text": "Microsoft выпустила ИИ, который НЕ УМЕЕТ писать тексты. 😁\n\nDecision-1.1 только выбирает между предложенными вариантами. В Copilot ей уже поручили решать, какой нейросети отправить запрос пользователя.\n\nМиллион входных токенов стоит 4,2 цента, выходные бесплатны.\n\nНаконец-то нейросеть, которой не нужно писать «давай без воды».",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0d853aa014ea4e04abe71d",
+      "dzen_url": "https://dzen.ru/a/aw2FOqAU6k4Eq-cd",
+      "threads_post_id": "18173494393481405"
     },
     {
       "id": "microsoft-edge-aion-instruct-local-ai-20261119",
