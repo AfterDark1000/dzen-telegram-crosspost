@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0d8606a014ea4e04ae2da8",
+      "title": "Ubisoft научит игровых персонажей помнить вас",
+      "dzen_url": "https://dzen.ru/a/aw2GBqAU6k4Eri2o",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-01T13:01:28+00:00",
+      "excerpt": "Разработчики Assassin’s Creed взялись за создание игровых персонажей с памятью. 19 ноября Ubisoft объявила о создании отдельной дочерней компании Motherbrain, которая займётся внедрением искусственного интеллекта непосредственно в игровой процесс. Команда уже кое-что умеет. Год назад Ubisoft показала экспериментальный шутер Teammates. В нём игрока сопровождают два напарника, София и Пабло, с которыми можно разговарив"
+    },
+    {
       "dzen_id": "6b0d85b7f8fee44e31fbc78a",
       "title": "SethBling трижды обыграл ИИ в Minecraft, но уступил Astra в общем зачёте",
       "dzen_url": "https://dzen.ru/a/aw2Ft_j-5E4x-8eK",
@@ -5549,11 +5560,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 513,
-    "fully_titled_from_archived_public_feed": 458,
+    "total_cataloged_editorial_publications": 514,
+    "fully_titled_from_archived_public_feed": 459,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-01",
-  "coverage": "513 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "514 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
