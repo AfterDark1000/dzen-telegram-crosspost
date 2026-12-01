@@ -2601,8 +2601,11 @@
       "id": "microsoft-nadella-ai-cyber-infrastructure-20261118",
       "dzen_title": "Глава Microsoft предупредил о сбоях из-за борьбы с ИИ-хакерами",
       "threads_text": "У сисадминов появилась новая головная боль: ИИ-ХАКЕРЫ. 😬\n\nГлава Microsoft рассказал, что обновления безопасности банков раньше могли тестировать неделю. Теперь их приходится устанавливать немедленно, рискуя уронить всю систему.\n\nА часть промышленного и транспортного оборудования вообще невозможно обновить.\n\nАдмины, держитесь.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0d84ec41b7ac0e53a2c65b",
+      "dzen_url": "https://dzen.ru/a/aw2E7EG3rA5TosZb",
+      "threads_post_id": "18109805297641150"
     },
     {
       "id": "microsoft-voluntary-exit-offer-20261027",
