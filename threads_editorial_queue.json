@@ -1040,8 +1040,11 @@
       "id": "claude-code-715-painting-20261128",
       "dzen_title": "Одна картина, 350 попыток и $715. Зачем Claude так мучился?",
       "threads_text": "350 итераций, десять ИИ-художников и $715 по тарифам API за ОДНУ картину.\n\nЭллиот Бонневиль поручил Claude Code рисовать мазки программным кодом. Два дня супруги выбирали варианты и исправляли детали. Сам автор работал по подписке, дважды оплатив сброс лимита.\n\nКогда художники пишут на Python.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0e8e072680b012bd4b1547",
+      "dzen_url": "https://dzen.ru/a/aw6OByaAsBK9SxVH",
+      "threads_post_id": "18027216098719115"
     },
     {
       "id": "claude-code-email-user-agent-leak-20261105",
