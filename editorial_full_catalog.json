@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0e8e0434e0bf79e49d2c31",
+      "title": "Россиянка напугала весь посёлок медведем из ChatGPT, и на этом история не закончилась",
+      "dzen_url": "https://dzen.ru/a/aw6OBDTgv3nknSwx",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-02T10:03:33+00:00",
+      "excerpt": "На проверку сообщения о хищнике отправили охотоведов из Зеи, расположенной примерно в 140 километрах от посёлка. В сентябре жительница Магдагачей Амурской области решила разыграть подругу. Девушка сфотографировала из окна местную улицу и попросила ChatGPT добавить на снимок медведя. Фотография разлетелась по местным чатам, жители начали звонить в полицию, а информация о хищнике дошла до главы округа. Одна из женщин н"
+    },
+    {
       "dzen_id": "6b0e8e022680b012bd4b150f",
       "title": "Google придумала, как снизить расходы на работу ИИ-агентов",
       "dzen_url": "https://dzen.ru/a/aw6OAiaAsBK9SxUP",
@@ -5692,11 +5703,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 526,
-    "fully_titled_from_archived_public_feed": 471,
+    "total_cataloged_editorial_publications": 527,
+    "fully_titled_from_archived_public_feed": 472,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-02",
-  "coverage": "526 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "527 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
