@@ -169,6 +169,13 @@
       "with_image": false
     },
     {
+      "id": "ai-indie-visual-cinema-20261127",
+      "dzen_title": "Фильм ужасов написали кодом, а нейросеть усадили за Blender. Что ещё придумали энтузиасты?",
+      "x_text": "@teddyaisi создал 45-секундный хоррор в @threejs. GPT-6.2 Astra от @OpenAI написала код, модели @GoogleDeepMind и @claudeai помогали с визуальной частью, @ElevenLabs создала звук. 23 этапа доработки, весь трёхмерный мир работает в браузере.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "ai-low-compute-retro-hardware-20261121",
       "dzen_title": "Нейросеть на дискете и Claude на компьютере из 80-х: обязательно ли искусственному интеллекту нужно мощное железо?",
       "x_text": "Один энтузиаст с помощью @claudeai создал нейросеть для DOS размером 435 КБ. Другой подключил Claude к IBM PC XT. А @OVHcloud выпустила современную языковую модель, способную работать без дискретной видеокарты.",
@@ -3403,13 +3410,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "ai-indie-visual-cinema-20261127",
-      "dzen_title": "Фильм ужасов написали кодом, а нейросеть усадили за Blender. Что ещё придумали энтузиасты?",
-      "x_text": "@teddyaisi создал 45-секундный хоррор в @threejs. GPT-6.2 Astra от @OpenAI написала код, модели @GoogleDeepMind и @claudeai помогали с визуальной частью, @ElevenLabs создала звук. 23 этапа доработки, весь трёхмерный мир работает в браузере.",
-      "status": "approved",
-      "include_dzen_link": false
     }
   ]
 }
