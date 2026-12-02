@@ -126,8 +126,11 @@
       "id": "ai-four-free-indie-tools-20261130",
       "dzen_title": "Четыре бесплатных ИИ-инструмента для тех, кто устал платить за подписки",
       "threads_text": "Энтузиасты продолжают выкладывать БЕСПЛАТНЫЕ ИИ-инструменты.\n\nVoxaDub переводит видео с сохранением голоса. OS Studio сочиняет песни и позволяет исполнить их вашим голосом. Chaojifeng монтирует разговорные ролики, а Papercraft помогает создавать игры в стиле объёмных бумажных книжек.\n\nИсходники всех четырёх проектов открыты.",
-      "status": "approved",
-      "include_dzen_link": true
+      "status": "published",
+      "include_dzen_link": true,
+      "dzen_id": "6b0e8e0434e0bf79e49d2c29",
+      "dzen_url": "https://dzen.ru/a/aw6OBDTgv3nknSwp",
+      "threads_post_id": "18175245754409338"
     },
     {
       "id": "ai-four-game-experiments-20261115",
