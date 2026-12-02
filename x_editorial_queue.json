@@ -109,6 +109,13 @@
       "include_dzen_link": false
     },
     {
+      "id": "ai-everyday-task-limits-hfe-shellbench-20261124",
+      "dzen_title": "Что умеет обычный человек, с чем до сих пор не справляются лучшие нейросети?",
+      "x_text": "@GoogleDeepMind проверила нейросети на элементарных вопросах. GPT-6.2 Astra от @OpenAI набрала 97,8% за отдельные ответы и 92,4% за безошибочные серии. В ShellBench от @openclaw 79,5% попыток провалили условие о заборе ребёнка из школы.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "ai-four-created-worlds-20261124",
       "dzen_title": "Четыре необычных мира, которые энтузиасты создали с помощью нейросетей",
       "x_text": "Спортивная лига с 38-летней историей на @ClaudeAI, Атлантида в файле на 96 КБ, гонки за 8 минут без интернета от @CryptoSire369 и анатомический 3D-мир на @GeminiApp от @c_nemri.\n\nЧетыре эксперимента энтузиастов с нейросетями.",
@@ -3396,13 +3403,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "ai-everyday-task-limits-hfe-shellbench-20261124",
-      "dzen_title": "Что умеет обычный человек, с чем до сих пор не справляются лучшие нейросети?",
-      "x_text": "@GoogleDeepMind проверила нейросети на элементарных вопросах. GPT-6.2 Astra от @OpenAI набрала 97,8% за отдельные ответы и 92,4% за безошибочные серии. В ShellBench от @openclaw 79,5% попыток провалили условие о заборе ребёнка из школы.",
-      "status": "approved",
-      "include_dzen_link": false
     }
   ]
 }
