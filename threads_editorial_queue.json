@@ -1838,8 +1838,11 @@
       "id": "google-gemini-tool-retrieval-20261119",
       "dzen_title": "Google придумала, как снизить расходы на работу ИИ-агентов",
       "threads_text": "Оказывается, ИИ-агент тратит ДЕНЬГИ даже на инструменты, которыми не пользуется.\n\nGoogle придумала, как сократить эти расходы. Gemini получает краткий список доступных функций, а подробные инструкции загружает только при необходимости.\n\nПлатить за чтение всей библиотеки ради одной книжки больше не обязательно.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0e8e022680b012bd4b150f",
+      "dzen_url": "https://dzen.ru/a/aw6OAiaAsBK9SxUP",
+      "threads_post_id": "17942062527404382"
     },
     {
       "id": "google-gemini-video-plan-20261020",
