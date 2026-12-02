@@ -54,6 +54,17 @@
       "excerpt": "\"Чтобы судья расплакался и назначил максимально суровое наказание\" - так британский полицейский попросил нейросеть составить заявление. Для этого сотрудник загрузил в Microsoft Copilot расшифровку беседы с женщиной, пострадавшей от домашнего насилия. Подготовленный ИИ документ использовали на судебном заседании. Впоследствии полицейского отстранили от работы на передовой, а его действия стали предметом расследования."
     },
     {
+      "dzen_id": "6b0e8e03da40f44389beb47e",
+      "title": "Не спешите браться за тряпку: даже в генеральной уборке ИИ может оказаться полезным. Четыре способа привлечь нейросети к уборке",
+      "dzen_url": "https://dzen.ru/a/aw6OA9pA9EOJvrR-",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-02T14:01:52+00:00",
+      "excerpt": "Джош Дубовски обнаружил в своём телефоне одиннадцать видеозаписей внутренней стороны собственного кармана. Самая длинная продолжалась 14 минут. Находку сделал Claude, которому владелец поручил разобрать накопившийся за семь лет фотоархив. И это далеко не единственный пример того, как пользователи нейросетей наводят порядок в своём цифровом хозяйстве. 21 ноября Дубовски рассказал, как предоставил Claude Code доступ к"
+    },
+    {
       "dzen_id": "6b0e8e022680b012bd4b150f",
       "title": "Google придумала, как снизить расходы на работу ИИ-агентов",
       "dzen_url": "https://dzen.ru/a/aw6OAiaAsBK9SxUP",
@@ -5736,11 +5747,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 530,
-    "fully_titled_from_archived_public_feed": 475,
+    "total_cataloged_editorial_publications": 531,
+    "fully_titled_from_archived_public_feed": 476,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-02",
-  "coverage": "530 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "531 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
