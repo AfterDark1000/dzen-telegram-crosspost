@@ -120,6 +120,17 @@
       "excerpt": "97% российских компаний, участвовавших в исследовании «Лаборатории Касперского», уже столкнулись с проблемами из-за использования сотрудниками неразрешённых нейросетей. 27 ноября на конференции AI Journey компания представила Kaspersky AI Firewall, специальную систему защиты для работы с искусственным интеллектом. Программа проверяет всё, что сотрудники отправляют подключённым нейросетям, и всё, что получают от них в"
     },
     {
+      "dzen_id": "6b0e8dfc34e0bf79e49d2c28",
+      "title": "Нейросеть на дискете и Claude на компьютере из 80-х: обязательно ли искусственному интеллекту нужно мощное железо?",
+      "dzen_url": "https://dzen.ru/a/aw6N_DTgv3nknSwo",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-02T18:02:05+00:00",
+      "excerpt": "Пока технологические гиганты строят многомиллиардные дата-центры, энтузиасты выясняют, на каком минимальном оборудовании способен работать искусственный интеллект. За вторую половину ноября появились сразу четыре разработки, позволяющие взглянуть на этот вопрос с разных сторон. Языковую модель уместили на дискету, компьютер из 80-х превратили в ИИ-программиста, русскоязычную речевую нейросеть ужали до четырёх мегабай"
+    },
+    {
       "dzen_id": "6b0e8dfc34e0bf79e49d2c25",
       "title": "Оценки стали лучше, а что со знаниями? Как нейросети меняют обучение студентов",
       "dzen_url": "https://dzen.ru/a/aw6N_DTgv3nknSwl",
@@ -5791,11 +5802,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 535,
-    "fully_titled_from_archived_public_feed": 480,
+    "total_cataloged_editorial_publications": 536,
+    "fully_titled_from_archived_public_feed": 481,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-02",
-  "coverage": "535 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "536 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
