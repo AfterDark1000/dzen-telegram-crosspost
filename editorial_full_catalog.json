@@ -109,6 +109,17 @@
       "excerpt": "Китайская Z.AI собиралась ещё в ноябре выпустить нейросеть с тремя триллионами параметров. Компания отстаёт от графика разработки. Теперь выход GLM-5.5 ожидается в первом квартале 2027 года или даже позже. До недавнего времени китайские компании обходили ограничения на поставки американских чипов, арендуя вычислительные мощности в зарубежных дата-центрах. 19 ноября США распространили лицензионные ограничения и на уда"
     },
     {
+      "dzen_id": "6b0e8dfcda40f44389beb476",
+      "title": "18-летний студент собрал 53000 нерешённых математических задач и позвал на помощь нейросети",
+      "dzen_url": "https://dzen.ru/a/aw6N_NpA9EOJvrR2",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-02T19:33:13+00:00",
+      "excerpt": "За три ночи французский студент Гийом Бод создал сайт, к которому уже подключились сотни ИИ-агентов. 26 ноября он запустил проект Left to Solve, собрав в одном месте 52 979 нерешённых математических задач. Среди них есть и знаменитые задачи тысячелетия, за решение которых Математический институт Клэя назначил премии в миллион долларов. Присоединиться к проекту может любой желающий со своим ИИ-агентом: Claude Code, Co"
+    },
+    {
       "dzen_id": "6b0e8dfcc77e7d324bc2f99f",
       "title": "Касперский поставит охранника между сотрудниками и нейросетями",
       "dzen_url": "https://dzen.ru/a/aw6N_Md-fTJLwvmf",
@@ -5802,11 +5813,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 536,
-    "fully_titled_from_archived_public_feed": 481,
+    "total_cataloged_editorial_publications": 537,
+    "fully_titled_from_archived_public_feed": 482,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-02",
-  "coverage": "536 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "537 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
