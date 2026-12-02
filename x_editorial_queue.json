@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1796127483
+    "verified_at": 1796213891
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -2060,8 +2060,12 @@
       "id": "microsoft-nadella-ai-cyber-infrastructure-20261118",
       "dzen_title": "Глава Microsoft предупредил о сбоях из-за борьбы с ИИ-хакерами",
       "x_text": "Глава Microsoft @satyanadella предупредил: из-за ИИ-хакеров обновления безопасности приходится устанавливать без привычного длительного тестирования. Отсюда риск новых сбоев. А часть оборудования критической инфраструктуры вообще не поддаётся обновлению.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b0d84ec41b7ac0e53a2c65b",
+      "dzen_url": "https://dzen.ru/a/aw2E7EG3rA5TosZb",
+      "buffer_post_id": "6b100c8ac8fd4a300f3a8b04",
+      "with_image": false
     },
     {
       "id": "ming-image-02-design-20261126",
