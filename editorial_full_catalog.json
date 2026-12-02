@@ -54,6 +54,17 @@
       "excerpt": "На проверку сообщения о хищнике отправили охотоведов из Зеи, расположенной примерно в 140 километрах от посёлка. В сентябре жительница Магдагачей Амурской области решила разыграть подругу. Девушка сфотографировала из окна местную улицу и попросила ChatGPT добавить на снимок медведя. Фотография разлетелась по местным чатам, жители начали звонить в полицию, а информация о хищнике дошла до главы округа. Одна из женщин н"
     },
     {
+      "dzen_id": "6b0e8e0434e0bf79e49d2c29",
+      "title": "Четыре бесплатных ИИ-инструмента для тех, кто устал платить за подписки",
+      "dzen_url": "https://dzen.ru/a/aw6OBDTgv3nknSwp",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-02T17:01:49+00:00",
+      "excerpt": "Записать песню собственным голосом, даже если вы совершенно не умеете петь, теперь можно на домашнем компьютере. Независимые разработчики продолжают выкладывать в открытый доступ собственные инструменты для работы с искусственным интеллектом. Собрали четыре проекта для создания музыки, монтажа и перевода видео, а также разработки игр. OS Studio позволяет сочинять песни, создавать каверы и записывать композиции с испо"
+    },
+    {
       "dzen_id": "6b0e8e042680b012bd4b151d",
       "title": "Нейросети добрались до британских судов. Юристы ссылаются на выдуманные законы, а полиция генерирует показания",
       "dzen_url": "https://dzen.ru/a/aw6OBCaAsBK9SxUd",
@@ -5780,11 +5791,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 534,
-    "fully_titled_from_archived_public_feed": 479,
+    "total_cataloged_editorial_publications": 535,
+    "fully_titled_from_archived_public_feed": 480,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-02",
-  "coverage": "534 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "535 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
