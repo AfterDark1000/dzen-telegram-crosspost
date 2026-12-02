@@ -21,6 +21,17 @@
       "excerpt": "Для разработки устройства искусственному интеллекту хватило технического задания на одну страницу. В октябре команда Koppar, разрабатывающая ИИ для проектирования электроники, опубликовала проект четырёхслойной печатной платы размером 85 × 65 мм. Нейросеть разработала электрическую схему, подобрала компоненты, разместила их на плате и проложила соединения между ними. В качестве основы использовался готовый модуль сот"
     },
     {
+      "dzen_id": "6b0e8e072680b012bd4b1549",
+      "title": "Почему странам ООН понадобилось ещё два года, чтобы договориться об оружии с ИИ?",
+      "dzen_url": "https://dzen.ru/a/aw6OByaAsBK9SxVJ",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-02T15:02:35+00:00",
+      "excerpt": "Даже через два года международный документ об автономном оружии может оказаться всего лишь набором рекомендаций. 21 ноября в Женеве завершилась конференция участников Конвенции ООН о конкретных видах обычного оружия. Переговоры, рассчитанные на пять дней, пришлось продлить. В ходе конференции США и Россия выступили против разработки юридически обязательного договора, регулирующего применение оружия, способного самост"
+    },
+    {
       "dzen_id": "6b0e8e072680b012bd4b1547",
       "title": "Одна картина, 350 попыток и $715. Зачем Claude так мучился?",
       "dzen_url": "https://dzen.ru/a/aw6OByaAsBK9SxVH",
@@ -85,6 +96,17 @@
       "url_evidence": "recorded_in_editorial_archive",
       "published_at_utc": "2026-12-02T04:02:43+00:00",
       "excerpt": "Китайская Z.AI собиралась ещё в ноябре выпустить нейросеть с тремя триллионами параметров. Компания отстаёт от графика разработки. Теперь выход GLM-5.5 ожидается в первом квартале 2027 года или даже позже. До недавнего времени китайские компании обходили ограничения на поставки американских чипов, арендуя вычислительные мощности в зарубежных дата-центрах. 19 ноября США распространили лицензионные ограничения и на уда"
+    },
+    {
+      "dzen_id": "6b0e8dfcc77e7d324bc2f99f",
+      "title": "Касперский поставит охранника между сотрудниками и нейросетями",
+      "dzen_url": "https://dzen.ru/a/aw6N_Md-fTJLwvmf",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-02T15:02:36+00:00",
+      "excerpt": "97% российских компаний, участвовавших в исследовании «Лаборатории Касперского», уже столкнулись с проблемами из-за использования сотрудниками неразрешённых нейросетей. 27 ноября на конференции AI Journey компания представила Kaspersky AI Firewall, специальную систему защиты для работы с искусственным интеллектом. Программа проверяет всё, что сотрудники отправляют подключённым нейросетям, и всё, что получают от них в"
     },
     {
       "dzen_id": "6b0e8dfac77e7d324bc2f99b",
@@ -5747,11 +5769,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 531,
-    "fully_titled_from_archived_public_feed": 476,
+    "total_cataloged_editorial_publications": 533,
+    "fully_titled_from_archived_public_feed": 478,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-02",
-  "coverage": "531 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "533 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
