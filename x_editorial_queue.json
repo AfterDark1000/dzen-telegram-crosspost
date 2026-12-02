@@ -3389,6 +3389,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "ai-four-unusual-projects-worker755-20261127",
+      "dzen_title": "Появилась игра, в которой нейросеть командует человеком и оценивает его работу",
+      "x_text": "@karpathy поручил @claudeai создать карту США в стиле Civilization. 7 часов, 45 000 строк кода и данные из 31 источника. @nathan_liow продолжил эксперимент: создал экономическую стратегию America Inc. на данных 3109 округов.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
