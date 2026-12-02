@@ -4371,8 +4371,11 @@
       "id": "us-china-ai-chip-distillation-curbs-20261126",
       "dzen_title": "США сбивают темп китайской ИИ-гонки",
       "threads_text": "Китайским нейросетям перекрывают КИСЛОРОД.\n\nСША ограничили удалённый доступ к мощным чипам за пределами Китая, а OpenAI и Anthropic усилили защиту от обучения на ответах своих моделей.\n\nПо данным Reuters, GLM-5.5 теперь рискует задержаться до 2027 года, а интервал между крупными релизами Kimi может увеличиться вдвое.\n\nИ чипы не дают, и списывать мешают. 🙃",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0e8dfdc77e7d324bc2f9a7",
+      "dzen_url": "https://dzen.ru/a/aw6N_cd-fTJLwvmn",
+      "threads_post_id": "17924981133466702"
     },
     {
       "id": "us-chinese-ai-disclosure-proposal-20261118",
