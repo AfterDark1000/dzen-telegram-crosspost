@@ -113,8 +113,11 @@
       "id": "ai-four-digital-housekeeping-20261130",
       "dzen_title": "Не спешите браться за тряпку: даже в генеральной уборке ИИ может оказаться полезным. Четыре способа привлечь нейросети к уборке",
       "threads_text": "Claude поручили разобрать 14 тысяч фотографий.\n\nНейросеть нашла 2418 дубликатов файлов и 11 видеозаписей внутренней стороны кармана. Самая длинная — 14 минут!\n\nХозяин освободил 22 ГБ памяти, но любимую фотографию пришлось отстаивать: ИИ посчитал её неудачной.\n\nКинокритик карманного масштаба. 😂",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0e8e03da40f44389beb47e",
+      "dzen_url": "https://dzen.ru/a/aw6OA9pA9EOJvrR-",
+      "threads_post_id": "18197327542401154"
     },
     {
       "id": "ai-four-free-indie-tools-20261130",
@@ -2307,8 +2310,11 @@
       "id": "kaspersky-ai-firewall-20261127",
       "dzen_title": "Касперский поставит охранника между сотрудниками и нейросетями",
       "threads_text": "Отправляете рабочие документы нейросетям?\n\nКасперский представил AI Firewall, который проверяет запросы сотрудников, скрывает конфиденциальные данные и при необходимости блокирует их отправку.\n\nНачальство теперь поставит охранника даже у входа в нейросеть.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0e8dfcc77e7d324bc2f99f",
+      "dzen_url": "https://dzen.ru/a/aw6N_Md-fTJLwvmf",
+      "threads_post_id": "17916148002591272"
     },
     {
       "id": "kling40-runway-dev-api-30sec-20261028",
@@ -4386,8 +4392,11 @@
       "id": "un-autonomous-weapons-two-year-mandate-20261121",
       "dzen_title": "Почему странам ООН понадобилось ещё два года, чтобы договориться об оружии с ИИ?",
       "threads_text": "Ещё ДВА ГОДА переговоров об автономном оружии.\n\n128 государств договорились разработать международные правила к 2028 году. Будут ли они обязательными, решат потом.\n\nКрасный Крест призывает уже сейчас запретить непредсказуемое автономное оружие и системы, самостоятельно выбирающие людей в качестве целей.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0e8e072680b012bd4b1549",
+      "dzen_url": "https://dzen.ru/a/aw6OByaAsBK9SxVJ",
+      "threads_post_id": "18085420403547172"
     },
     {
       "id": "un-autonomous-weapons-us-russia-20261117",
