@@ -2133,8 +2133,11 @@
       "id": "hugging-face-malicious-gguf-models-20261127",
       "dzen_title": "Хакеры спрятали трояны прямо в файлах нейросетей на Hugging Face",
       "threads_text": "Трояны теперь прячут прямо в НЕЙРОСЕТЯХ.\n\nНа Hugging Face обнаружили пять опасных моделей для локального запуска. Две содержали троян для Windows, ещё три пытались заставить ИИ-агентов выполнить вредоносные команды.\n\n2428 скачиваний к моменту публикации исследования. Все пять репозиториев уже заблокированы.\n\nСкачал себе искусственный интеллект, а заодно и майнера.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0e8dfa2680b012bd4b14f2",
+      "dzen_url": "https://dzen.ru/a/aw6N-iaAsBK9SxTy",
+      "threads_post_id": "17961452061280976"
     },
     {
       "id": "hugging-face-wolf-anthropic-concentration-20261119",
