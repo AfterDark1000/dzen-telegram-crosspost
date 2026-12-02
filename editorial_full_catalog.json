@@ -76,6 +76,17 @@
       "excerpt": "Пользователи скачали опасные нейросети уже 2428 раз. 27 ноября исследователь проекта Malspark опубликовал результаты проверки более 3,27 миллиона публичных репозиториев на Hugging Face, крупнейшей площадке для распространения открытых ИИ-моделей. Обнаружилось пять опасных моделей в формате GGUF, популярном среди любителей запускать нейросети на домашних компьютерах. В двух из них спрятали троян для Windows. Причём пе"
     },
     {
+      "dzen_id": "6b0e8df834e0bf79e49d2c22",
+      "title": "Ideogram обошла Google и OpenAI в редактировании фотографий",
+      "dzen_url": "https://dzen.ru/a/aw6N-DTgv3nknSwi",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-02T09:01:55+00:00",
+      "excerpt": "Попросили нейросеть поменять цвет рубашки, а она заодно переделала вам лицо. Знакомая ситуация? 19 ноября вышла Ideogram 4.6, которая, судя по результатам независимого тестирования, справляется с этой проблемой лучше именитых конкурентов. Можно менять одежду, перекрашивать предметы, исправлять надписи или выделять кистью участок фотографии, который нужно переделать. В компании Rapidata решили проверить, что будет с ф"
+    },
+    {
       "dzen_id": "6b0e8df834e0bf79e49d2c13",
       "title": "В Британии создали ходунки, которые разговаривают с человеком",
       "dzen_url": "https://dzen.ru/a/aw6N-DTgv3nknSwT",
@@ -5681,11 +5692,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 525,
-    "fully_titled_from_archived_public_feed": 470,
+    "total_cataloged_editorial_publications": 526,
+    "fully_titled_from_archived_public_feed": 471,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-02",
-  "coverage": "525 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "526 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
