@@ -21,6 +21,17 @@
       "excerpt": "За три дня Сбер представил целую армию нейросетей, трёх новых роботов и даже собственный процессор, который считает при помощи света. С 26 по 28 ноября в Москве проходила международная конференция AI Journey 2026. Одни разработки уже доступны обычным пользователям, другие выложены в открытый доступ для разработчиков, третьи пока проходят испытания. Разберём главные технологические новинки конференции. Главной новинко"
     },
     {
+      "dzen_id": "6b0e8dfa2680b012bd4b1501",
+      "title": "Четыре необычных мира, которые энтузиасты создали с помощью нейросетей",
+      "dzen_url": "https://dzen.ru/a/aw6N-iaAsBK9SxUB",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-02T03:01:24+00:00",
+      "excerpt": "Пять месяцев понадобилось одному энтузиасту для создания собственной спортивной лиги, а другому хватило восьми минут на разработку автомобильных гонок. Несколько лет назад продуктовый дизайнер под ником MitchThunder записал с приятелем шуточный подкаст о несуществующем виде спорта. Развивать идею оказалось сложно: приходилось придумывать и запоминать имена игроков, результаты матчей и переходы спортсменов между коман"
+    },
+    {
       "dzen_id": "6b0e8df72680b012bd4b14e8",
       "title": "Claude переписал собственный API и сократил нагрузку на процессоры на 70%",
       "dzen_url": "https://dzen.ru/a/aw6N9yaAsBK9SxTo",
@@ -5615,11 +5626,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 519,
-    "fully_titled_from_archived_public_feed": 464,
+    "total_cataloged_editorial_publications": 520,
+    "fully_titled_from_archived_public_feed": 465,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-01",
-  "coverage": "519 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-02",
+  "coverage": "520 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
