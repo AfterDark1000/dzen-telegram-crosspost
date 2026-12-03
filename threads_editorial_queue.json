@@ -628,8 +628,11 @@
       "id": "architect-labs-frostbite-ai-cpu-20261118",
       "dzen_title": "Что получится, если поручить искусственному интеллекту разработку процессора с нуля?",
       "threads_text": "ИИ спроектировал собственный ПРОЦЕССОР.\n\nАгенты Architect Labs разработали с нуля архитектуру Frostbite, систему команд и компилятор. В моделировании получили в 4,59 раза больше производительности на ватт, чем у обычного ядра сопоставимой площади.\n\nСам чип ещё предстоит изготовить.\n\nНейросети взялись проектировать железо, на котором им потом работать.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0f1d5734e0bf79e49ee48a",
+      "dzen_url": "https://dzen.ru/a/aw8dVzTgv3nknuSK",
+      "threads_post_id": "18446617105178248"
     },
     {
       "id": "arenasi-six-claude-agents-loneliness-20261025",
