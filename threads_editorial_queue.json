@@ -2265,8 +2265,11 @@
       "id": "hugging-face-wolf-anthropic-concentration-20261119",
       "dzen_title": "Что не так с успехом Anthropic и почему он беспокоит одного из главных сторонников открытого ИИ?",
       "threads_text": "Anthropic вышла на биржу с размещением на $81 млрд. Сооснователь Hugging Face Томас Вольф увидел в этом опасность: деньги, власть и технологии концентрируются у нескольких корпораций.\n\nОн предлагает развивать открытые модели, которые компании смогут запускать на собственных серверах.\n\nМонополия, только без игрового поля.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0f7c4fc77e7d324bc8c39a",
+      "dzen_url": "https://dzen.ru/a/aw98T8d-fTJLyMOa",
+      "threads_post_id": "18016964477761632"
     },
     {
       "id": "huggingface-carbon-x-20261023",
