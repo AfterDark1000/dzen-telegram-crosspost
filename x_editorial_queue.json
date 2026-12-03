@@ -2071,8 +2071,12 @@
       "id": "ming-image-02-design-20261126",
       "dzen_title": "Китайский ИИ для дизайна обошёл FLUX и Qwen",
       "x_text": "Команда @TheInclusionAI (@AntLingAGI) открыла Ming-Image-0.2-Design. Модель для рекламных баннеров, макетов сайтов и интерьеров заняла первое место среди открытых генераторов изображений в Artificial Analysis. Лицензия MIT.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b0e8df5c77e7d324bc2f97c",
+      "dzen_url": "https://dzen.ru/a/aw6N9cd-fTJLwvl8",
+      "buffer_post_id": "6b10b5378d0b5219d5f090df",
+      "with_image": true
     },
     {
       "id": "minimax-data-retention-leak-20261126",
