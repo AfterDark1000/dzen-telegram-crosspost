@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0f9c5d2680b012bd51b047",
+      "title": "Нейросеть разобрала по кадрам две тысячи фильмов, чтобы разгадать одну загадку кинематографа",
+      "dzen_url": "https://dzen.ru/a/aw-cXSaAsBK9UbBH",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-03T13:02:05+00:00",
+      "excerpt": "Теперь можно выяснить, кто из режиссёров чаще использует крупные планы, в каких фильмах быстрее меняются кадры и сколько экранного времени досталось каждому персонажу. 20 ноября Университет Ричмонда представил DataReel, открытый сервис для изучения кинематографа с помощью искусственного интеллекта. В его базе уже более 2400 фильмов и 156 телесериалов. Нейросети разделили фильмы на отдельные монтажные планы и проанали"
+    },
+    {
       "dzen_id": "6b0f8f88da40f44389c1c565",
       "title": "От детской фантазии до настоящей игрушки: что научился делать искусственный интеллект?",
       "dzen_url": "https://dzen.ru/a/aw-PiNpA9EOJwcVl",
@@ -5934,11 +5945,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 548,
-    "fully_titled_from_archived_public_feed": 493,
+    "total_cataloged_editorial_publications": 549,
+    "fully_titled_from_archived_public_feed": 494,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-03",
-  "coverage": "548 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "549 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
