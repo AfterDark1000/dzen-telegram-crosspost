@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0ef03134e0bf79e49e69ef",
+      "title": "Ubisoft обвиняют в навязывании нейросетей разработчикам игр",
+      "dzen_url": "https://dzen.ru/a/aw7wMTTgv3nknmnv",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-03T07:01:24+00:00",
+      "excerpt": "Сотрудники Ubisoft рассказали журналисту, что руководство компании может завернуть новый игровой проект, если разработчики не объяснят, почему хотят обойтись без нейросетей. 25 ноября Крис Керр из издания Vertical Slice опубликовал материал о новых требованиях к разработчикам игр Ubisoft. По словам сотрудников, теперь при представлении нового проекта команде необходимо объяснить, как она собирается использовать ИИ дл"
+    },
+    {
       "dzen_id": "6b0ede502680b012bd4d32d9",
       "title": "Китайцы выпустили нейросеть в 20 раз дешевле своего флагмана",
       "dzen_url": "https://dzen.ru/a/aw7eUCaAsBK9TTLZ",
@@ -5868,11 +5879,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 542,
-    "fully_titled_from_archived_public_feed": 487,
+    "total_cataloged_editorial_publications": 543,
+    "fully_titled_from_archived_public_feed": 488,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-03",
-  "coverage": "542 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "543 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
