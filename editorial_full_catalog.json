@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0ecd17da40f44389bf8cd0",
+      "title": "Размер имеет значение? Российские учёные проверили это на нейросетях",
+      "dzen_url": "https://dzen.ru/a/aw7NF9pA9EOJv4zQ",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-03T05:02:27+00:00",
+      "excerpt": "Нейросеть всего с 10 миллионами параметров успешно справилась с 93,3% заданий в симуляторе домашних поручений. 28 ноября на конференции AI Journey 2026 исследователи российского Института искусственного интеллекта AIRI представили новый метод обучения компактных нейросетей ZeroHero. Обучение разделили на два этапа. Сначала большая нейросеть демонстрирует маленькой успешные способы решения задач. Затем начинаются само"
+    },
+    {
       "dzen_id": "6b0ebb3934e0bf79e49dc1e4",
       "title": "YouTube лишил монетизации блогера, которому нейросеть помогает говорить",
       "dzen_url": "https://dzen.ru/a/aw67OTTgv3nkncHk",
@@ -5846,11 +5857,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 540,
-    "fully_titled_from_archived_public_feed": 485,
+    "total_cataloged_editorial_publications": 541,
+    "fully_titled_from_archived_public_feed": 486,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-03",
-  "coverage": "540 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "541 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
