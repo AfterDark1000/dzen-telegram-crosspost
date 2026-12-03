@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b10b4622680b012bd58a735",
+      "title": "ИИ разработал молекулы против рака и ожирения. Как далеко до настоящих лекарств?",
+      "dzen_url": "https://dzen.ru/a/axC0YiaAsBK9WKc1",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-03T14:01:02+00:00",
+      "excerpt": "У лабораторных мышей, получивших разработанное искусственным интеллектом вещество, объём опухоли оказался на 94,2% меньше, чем у животных из контрольной группы. 25 ноября в научном журнале Nature опубликованы результаты исследования, проведённого специалистами лаборатории Tencent AI for Life Sciences совместно с китайскими и австралийскими учёными. Исследователи разработали платформу ORIDTP, предназначенную для созда"
+    },
+    {
       "dzen_id": "6b0f9c5d2680b012bd51b047",
       "title": "Нейросеть разобрала по кадрам две тысячи фильмов, чтобы разгадать одну загадку кинематографа",
       "dzen_url": "https://dzen.ru/a/aw-cXSaAsBK9UbBH",
@@ -5945,11 +5956,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 549,
-    "fully_titled_from_archived_public_feed": 494,
+    "total_cataloged_editorial_publications": 550,
+    "fully_titled_from_archived_public_feed": 495,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-03",
-  "coverage": "549 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "550 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
