@@ -4644,8 +4644,11 @@
       "id": "youtube-als-ai-voice-monetization-20261127",
       "dzen_title": "YouTube лишил монетизации блогера, которому нейросеть помогает говорить",
       "threads_text": "Брэдфорд Смит из-за БАС потерял способность говорить. С помощью ElevenLabs он восстановил собственный голос, ведёт интервью и озвучивает видео.\n\n26 ноября YouTube лишил его монетизации. Смит записал обращение, объяснив, зачем ему нейросеть.\n\nПосле огласки монетизацию вернули, а YouTube извинился.\n\nДля некоторых людей синтезированный голос — единственная возможность быть услышанными.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0ebb3934e0bf79e49dc1e4",
+      "dzen_url": "https://dzen.ru/a/aw67OTTgv3nkncHk",
+      "threads_post_id": "17877977856639922"
     },
     {
       "id": "zoom-unified-context-layer-20261023",
