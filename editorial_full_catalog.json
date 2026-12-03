@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0e9b8e2680b012bd4b74e9",
+      "title": "Microsoft превращает документы Word и PDF в полноценные видеоролики",
+      "dzen_url": "https://dzen.ru/a/aw6bjiaAsBK9S3Tp",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-03T02:01:22+00:00",
+      "excerpt": "Вместо того чтобы отправлять коллегам многостраничный отчёт, теперь его содержание можно изложить в двухминутном видеоролике с озвучкой. 17 ноября Microsoft открыла предварительный доступ к обновлённому инструменту создания видео с помощью Copilot в видеоредакторе Clipchamp. Пользователь загружает документ Word, презентацию PowerPoint или PDF-файл, объясняет, для кого предназначен ролик и что в нём нужно рассказать."
+    },
+    {
       "dzen_id": "6b0e8e072680b012bd4b154a",
       "title": "ИИ создал USB-модем, но инженеры обнаружили подвох",
       "dzen_url": "https://dzen.ru/a/aw6OByaAsBK9SxVK",
@@ -5813,11 +5824,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 537,
-    "fully_titled_from_archived_public_feed": 482,
+    "total_cataloged_editorial_publications": 538,
+    "fully_titled_from_archived_public_feed": 483,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-02",
-  "coverage": "537 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-03",
+  "coverage": "538 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
