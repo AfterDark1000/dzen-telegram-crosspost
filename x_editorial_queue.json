@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1796213891
+    "verified_at": 1796300296
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -1852,8 +1852,12 @@
       "id": "koppar-ai-usb-modem-20261128",
       "dzen_title": "ИИ создал USB-модем, но инженеры обнаружили подвох",
       "x_text": "ИИ от @koppar_ai спроектировал плату USB-модема по заданию на одну страницу. После 12 исправлений и ручной доработки разводки устройство заработало: 4G, SMS, звонки через компьютер. Схемы и прошивка открыты.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b0e8e072680b012bd4b154a",
+      "dzen_url": "https://dzen.ru/a/aw6OByaAsBK9SxVK",
+      "buffer_post_id": "6b115e0e29e4b8cede471d07",
+      "with_image": false
     },
     {
       "id": "kora-linux-ai-os-cyanogen-20261110",
