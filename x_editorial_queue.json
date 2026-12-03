@@ -318,6 +318,13 @@
       "with_image": false
     },
     {
+      "id": "amazon-quick-office-ai-agents-20261130",
+      "dzen_title": "Amazon готовит конкурента Microsoft Office, в котором ИИ станет вашим коллегой",
+      "x_text": "У @awscloud появится собственный офисный пакет с ИИ-агентами. Они получат отдельный курсор, смогут редактировать документы вместе с людьми и обновлять данные из корпоративных систем. Quick Docs начнут тестировать в декабре, Sheets и Slides — в январе.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "amazon-ring-drone-rover-cam-20261110",
       "dzen_title": "Amazon отправит дроны патрулировать квартиры",
       "x_text": "Amazon отправляет камеры в самостоятельный патруль: Ring Drone Cam летает по квартире и снимает в 2K, Rover Cam на колёсах объезжает магазины с 4K-камерой и сиреной. Цены в США — $249,99 и $999,99. Дрон ещё ждёт разрешения FCC.",
@@ -3439,13 +3446,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "amazon-quick-office-ai-agents-20261130",
-      "dzen_title": "Amazon готовит конкурента Microsoft Office, в котором ИИ станет вашим коллегой",
-      "x_text": "У @awscloud появится собственный офисный пакет с ИИ-агентами. Они получат отдельный курсор, смогут редактировать документы вместе с людьми и обновлять данные из корпоративных систем. Quick Docs начнут тестировать в декабре, Sheets и Slides — в январе.",
-      "status": "approved",
-      "include_dzen_link": false
     }
   ]
 }
