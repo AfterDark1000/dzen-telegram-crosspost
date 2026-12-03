@@ -3260,8 +3260,11 @@
       "id": "openai-apple-trade-secrets-countersuit-20261127",
       "dzen_title": "OpenAI обвинила Apple в краже секретов своего будущего гаджета",
       "threads_text": "OpenAI и Apple теперь обвиняют друг друга в КРАЖЕ секретов.\n\nПо версии OpenAI, инженер Apple устроился к ним на полгода, переслал себе десятки секретных документов о будущих гаджетах и вернулся в Apple.\n\nА одного из общих поставщиков якобы вынудили перенести производство деталей OpenAI на ночную смену.\n\nApple всё отрицает.\n\nХорошо же начиналось с интеграции ChatGPT в айфон.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0ea9df2680b012bd4bd635",
+      "dzen_url": "https://dzen.ru/a/aw6p3yaAsBK9S9Y1",
+      "threads_post_id": "18131933384483463"
     },
     {
       "id": "openai-astra-for-law-20261117",
