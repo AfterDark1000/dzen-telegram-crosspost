@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0f1d5734e0bf79e49ee48a",
+      "title": "Что получится, если поручить искусственному интеллекту разработку процессора с нуля?",
+      "dzen_url": "https://dzen.ru/a/aw8dVzTgv3nknuSK",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-03T10:05:17+00:00",
+      "excerpt": "Первый проект процессора, подготовленный искусственным интеллектом, занимал 141 страницу, но в итоге отправился в корзину. 18 ноября американский стартап Architect Labs представил Frostbite, новую архитектуру процессора общего назначения, разработанную командой ИИ-агентов. Искусственному интеллекту уже доверяют проектирование отдельных элементов микросхем. Здесь инженеры пошли дальше и поручили агентам разработать са"
+    },
+    {
       "dzen_id": "6b0f0fbcc77e7d324bc64b7e",
       "title": "ИИ будет круглосуточно наблюдать за пациентами реанимации. Зачем врачам такой помощник?",
       "dzen_url": "https://dzen.ru/a/aw8PvMd-fTJLxkt-",
@@ -5901,11 +5912,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 545,
-    "fully_titled_from_archived_public_feed": 490,
+    "total_cataloged_editorial_publications": 546,
+    "fully_titled_from_archived_public_feed": 491,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-03",
-  "coverage": "545 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "546 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
