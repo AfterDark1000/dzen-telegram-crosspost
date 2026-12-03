@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0f0fbcc77e7d324bc64b7e",
+      "title": "ИИ будет круглосуточно наблюдать за пациентами реанимации. Зачем врачам такой помощник?",
+      "dzen_url": "https://dzen.ru/a/aw8PvMd-fTJLxkt-",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-03T09:03:29+00:00",
+      "excerpt": "Примерно у каждого третьего пациента реанимации развивается делирий, причём заметить его бывает особенно трудно, когда больной лежит совершенно спокойно. Делирий представляет собой острое нарушение сознания, которое может сопровождаться дезориентацией, нарушением внимания и снижением двигательной активности. 20 ноября Стэнфордский университет рассказал о разработке TRACER, экспериментальной системы наблюдения за паци"
+    },
+    {
       "dzen_id": "6b0f0166da40f44389c03272",
       "title": "Инвесторы вложили $9,5 млрд в голосовой ИИ. На чём они собираются заработать?",
       "dzen_url": "https://dzen.ru/a/aw8BZtpA9EOJwDJy",
@@ -5890,11 +5901,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 544,
-    "fully_titled_from_archived_public_feed": 489,
+    "total_cataloged_editorial_publications": 545,
+    "fully_titled_from_archived_public_feed": 490,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-03",
-  "coverage": "544 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "545 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
