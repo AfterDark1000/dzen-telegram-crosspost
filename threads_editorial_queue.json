@@ -2623,8 +2623,11 @@
       "id": "microsoft-copilot-clipchamp-document-video-20261117",
       "dzen_title": "Microsoft превращает документы Word и PDF в полноценные видеоролики",
       "threads_text": "Зачем рассылать коллегам длиннющие ОТЧЁТЫ, если нейросеть сделает из них видео?\n\nMicrosoft открыла тестирование нового Copilot в Clipchamp. Загружаешь Word или PDF, получаешь ролик со сценарием, озвучкой и музыкой.\n\nДве минуты видео обойдутся примерно в $2–4,50. Правки оплачиваются отдельно.\n\nТеперь на работе ещё и кино зададут посмотреть.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b0e9b8e2680b012bd4b74e9",
+      "dzen_url": "https://dzen.ru/a/aw6bjiaAsBK9S3Tp",
+      "threads_post_id": "17910313290605826"
     },
     {
       "id": "microsoft-copilot-harness-foundry-20261028",
