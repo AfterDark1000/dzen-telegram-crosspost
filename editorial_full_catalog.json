@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b0f0166da40f44389c03272",
+      "title": "Инвесторы вложили $9,5 млрд в голосовой ИИ. На чём они собираются заработать?",
+      "dzen_url": "https://dzen.ru/a/aw8BZtpA9EOJwDJy",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-03T08:02:44+00:00",
+      "excerpt": "За семь месяцев стоимость компании ElevenLabs выросла с 11 до 22 миллиардов долларов. 18 ноября аналитическая компания Crunchbase опубликовала исследование рынка голосового искусственного интеллекта. К 11 ноября 2026 года разработчики и поставщики голосовых ИИ-технологий привлекли $9,5 млрд, на 67% больше, чем за весь предыдущий год. За это время инвесторы заключили 154 сделки. За весь 2025 год их было 273. В феврале"
+    },
+    {
       "dzen_id": "6b0ef03134e0bf79e49e69ef",
       "title": "Ubisoft обвиняют в навязывании нейросетей разработчикам игр",
       "dzen_url": "https://dzen.ru/a/aw7wMTTgv3nknmnv",
@@ -5879,11 +5890,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 543,
-    "fully_titled_from_archived_public_feed": 488,
+    "total_cataloged_editorial_publications": 544,
+    "fully_titled_from_archived_public_feed": 489,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-03",
-  "coverage": "543 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "544 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
