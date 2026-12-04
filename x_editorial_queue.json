@@ -3608,6 +3608,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "telegram-dictator-mac-ai-agent-20261202",
+      "dzen_title": "Дуров выпустил «Диктатора». Теперь нейросети можно поручить вести ваш Telegram",
+      "x_text": "@durov представил Dictator — ИИ-агента для @telegram. Работа с файлами, перепиской и приложениями, задания по расписанию, облачные и локальные модели. Бета для Mac с Apple Silicon.\n\nПавел Дуров внесён Росфинмониторингом в перечень террористов и экстремистов.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
