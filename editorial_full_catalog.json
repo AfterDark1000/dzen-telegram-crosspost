@@ -21,6 +21,17 @@
       "excerpt": "Целый программный проект теперь можно отправить нейросети на анализ за несколько десятков центов. Начало декабря выдалось насыщенным на релизы. Одни разработчики взялись за снижение стоимости работы искусственного интеллекта, другие научили его лучше ориентироваться в пространстве, работать с сайтами и медицинскими документами. 2 декабря компания Subquadratic открыла доступ к модели с контекстным окном в четыре милли"
     },
     {
+      "dzen_id": "6b123aa1c77e7d324bd9d359",
+      "title": "Учёные выяснили, почему высокие баллы нейросетей в медицинских тестах могут вводить в заблуждение",
+      "dzen_url": "https://dzen.ru/a/axI6ocd-fTJL2dNZ",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-04T12:31:05+00:00",
+      "excerpt": "Нейросети стали лучше сдавать медицинский экзамен, но при этом чаще уверенно давали ответы, способные навредить пациенту. 27 ноября в журнале npj Digital Medicine вышло исследование, в котором учёные испытали 34 языковые модели семи семейств, включая DeepSeek, Qwen, Llama, Gemma и GPT-OSS. Нейросетям предложили 200 вопросов по радиологии. Каждую модель испытывали в шести различных условиях: от ответов на основе собст"
+    },
+    {
       "dzen_id": "6b122983c77e7d324bd96d31",
       "title": "Почему Anthropic притормаживает Claude в самый разгар ИИ-гонки?",
       "dzen_url": "https://dzen.ru/a/axIpg8d-fTJL2W0x",
@@ -6066,11 +6077,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 560,
-    "fully_titled_from_archived_public_feed": 505,
+    "total_cataloged_editorial_publications": 561,
+    "fully_titled_from_archived_public_feed": 506,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-04",
-  "coverage": "560 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "561 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
