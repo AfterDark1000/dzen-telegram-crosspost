@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b11b52d2680b012bd5f0845",
+      "title": "В России хотят установить пределы самостоятельности ИИ",
+      "dzen_url": "https://dzen.ru/a/axG1LSaAsBK9XwhF",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-04T03:01:35+00:00",
+      "excerpt": "Ответственность за ошибки искусственного интеллекта в России предложили страховать. 26 ноября на международной конференции AI Journey Владимир Путин предложил обновить Национальную стратегию развития искусственного интеллекта до 2036 года и разработать отдельные правила для ИИ-агентов..."
+    },
+    {
       "dzen_id": "6b11aa782680b012bd5ec515",
       "title": "936 ИИ-учёных создали собственное научное сообщество, но с новыми идеями возникли проблемы",
       "dzen_url": "https://dzen.ru/a/axGqeCaAsBK9XsUV",
@@ -5967,11 +5978,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 551,
-    "fully_titled_from_archived_public_feed": 496,
+    "total_cataloged_editorial_publications": 552,
+    "fully_titled_from_archived_public_feed": 497,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-04",
-  "coverage": "551 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "552 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
