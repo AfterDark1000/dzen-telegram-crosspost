@@ -21,6 +21,17 @@
       "excerpt": "Целый программный проект теперь можно отправить нейросети на анализ за несколько десятков центов. Начало декабря выдалось насыщенным на релизы. Одни разработчики взялись за снижение стоимости работы искусственного интеллекта, другие научили его лучше ориентироваться в пространстве, работать с сайтами и медицинскими документами. 2 декабря компания Subquadratic открыла доступ к модели с контекстным окном в четыре милли"
     },
     {
+      "dzen_id": "6b126f9e2680b012bd634a43",
+      "title": "Что умеет обычный человек, с чем до сих пор не справляются лучшие нейросети?",
+      "dzen_url": "https://dzen.ru/a/axJvniaAsBK9Y0pD",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-04T16:11:38+00:00",
+      "excerpt": "В 79,5% попыток ИИ-агенты не смогли организовать своевременный забор ребёнка из школы. 24 ноября исследователи OpenClaw Foundation, Parsewave, Hugging Face, Red Hat и нескольких университетов представили ShellBench, новый тест для проверки ИИ-агентов на повседневных поручениях..."
+    },
+    {
       "dzen_id": "6b125db334e0bf79e4a87ef8",
       "title": "Появилась игра, в которой нейросеть командует человеком и оценивает его работу",
       "dzen_url": "https://dzen.ru/a/axJdszTgv3nkqH74",
@@ -6099,11 +6110,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 563,
-    "fully_titled_from_archived_public_feed": 508,
+    "total_cataloged_editorial_publications": 564,
+    "fully_titled_from_archived_public_feed": 509,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-04",
-  "coverage": "563 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "564 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
