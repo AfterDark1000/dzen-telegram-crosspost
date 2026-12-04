@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-04",
+  "scope": "Initial manually reviewed entries only; not a complete official registry.",
+  "groups": [
+    {
+      "id": "meta",
+      "status": "extremist_organization_limited_scope",
+      "source_url": "https://minjust.gov.ru/ru/documents/7822/",
+      "note": "Meta Platforms Inc. признана экстремистской организацией; её деятельность по реализации социальных сетей Facebook и Instagram запрещена в РФ.",
+      "entities": [
+        {
+          "id": "meta",
+          "pattern": "(?<![\\w-])Meta(?: Platforms(?: Inc\\.?)?)?(?![\\w-])"
+        },
+        {
+          "id": "instagram",
+          "pattern": "(?<![\\w-])(?:Instagram|Инстаграм(?:а|е|у|ом)?)(?![\\w-])"
+        },
+        {
+          "id": "facebook",
+          "pattern": "(?<![\\w-])(?:Facebook|Фейсбук(?:а|е|у|ом)?)(?![\\w-])"
+        }
+      ],
+      "footer_note": "Instagram и Threads принадлежат Meta Platforms Inc., признанной экстремистской организацией; её деятельность по реализации Facebook и Instagram запрещена в РФ."
+    },
+    {
+      "id": "threads",
+      "status": "product_affiliation_precaution",
+      "source_url": "https://about.fb.com/news/2023/07/introducing-threads-new-app-text-sharing/",
+      "note": "Threads — социальная сеть компании Meta Platforms Inc., деятельность которой по реализации Facebook и Instagram запрещена в РФ.",
+      "entities": [
+        {
+          "id": "threads",
+          "pattern": "(?<![\\w-])(?<!(?i:Moore)\\s)Threads(?![\\w-])",
+          "context_pattern": "(?i:соцсет|социальн\\w+\\s+сет|\\b(?:Meta|Instagram|Facebook)\\b|микроблог)"
+        }
+      ]
+    },
+    {
+      "id": "durov",
+      "status": "voluntary_note_on_reported_listing",
+      "event_date": "2026-07-30",
+      "source_url": "https://www.interfax.ru/russia/1106589",
+      "registry_url": "https://www.fedsfm.ru/documents/terr-list",
+      "note": "30 июля 2026 года Павел Дуров был включён в перечень террористов и экстремистов Росфинмониторинга.",
+      "entities": [
+        {
+          "id": "durov",
+          "pattern": "(?<![\\w-])(?:Павел|Павла|Павлу|Павлом|Павле)\\s+Дуров(?:а|у|ым|е)?(?![\\w-])|(?<![\\w-])Pavel\\s+Durov(?![\\w-])"
+        }
+      ]
+    }
+  ]
+}

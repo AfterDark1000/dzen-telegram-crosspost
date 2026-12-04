@@ -18,6 +18,7 @@ from telegram_photo import (
     TelegramUploadUncertain,
 )
 from site_utm import load_site_catalog, tagged_site_url
+from social_legal import load_rules, legal_teaser, strip_notes, fallback_rules
 
 CHANNEL = "https://dzen.ru/iipike?tab=articles"
 TELEGRAM_CHAT = "@iipike"
@@ -200,11 +201,16 @@ def short_teaser(raw, limit=230):
     # For a very long first sentence, use a clean word boundary with an ellipsis.
     return text[:limit].rsplit(" ", 1)[0].rstrip(" ,;:") + "…"
 
-def send_article(item, *, site_url=None):
+def send_article(item, *, site_url=None, legal_rules=None):
     title = html.escape(item["title"])
-    desc = html.escape(short_teaser(item["text"]))
+    rules = legal_rules if legal_rules is not None else fallback_rules()
+    teaser = short_teaser(strip_notes(item["text"], rules))
+    marked, notes = legal_teaser(item["title"], teaser, rules)
+    desc = html.escape(marked)
     link = html.escape(item["url"], quote=True)
     caption = f"<b>{title}</b>\n\n{desc}\n\n<a href=\"{link}\">Читать в Дзене →</a>" if desc else f"<b>{title}</b>\n\n<a href=\"{link}\">Читать в Дзене →</a>"
+    if notes:
+        caption += "\n\n" + html.escape("\n\n".join("* " + note for note in notes))
     # Repostbot mirrors this exact message to MAX. The combined source label
     # prevents falsely attributing MAX readers to Telegram.
     if site_url:
@@ -293,13 +299,15 @@ async def main():
                  key=lambda item: (item["date"], item["id"]))
     print(f"New articles: {len(new)}")
     catalog = load_site_catalog() if new else []
+    legal_rules = load_rules() if any(item["id"] not in uncertain for item in new) else ()
     for item in new:
         if item["id"] in uncertain:
             print("TELEGRAM_UNCONFIRMED_HELD:", item["id"],
                   "Manual channel verification required; not retrying.", flush=True)
             continue
         try:
-            send_article(item, site_url=tagged_site_url(item, catalog, "telegram_max"))
+            send_article(item, site_url=tagged_site_url(item, catalog, "telegram_max"),
+                         legal_rules=legal_rules)
         except TelegramDeliveryUncertain as error:
             uncertain.add(item["id"])
             atomic_json(UNCERTAIN, sorted(uncertain))
