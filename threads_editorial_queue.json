@@ -95,8 +95,11 @@
       "id": "ai-employment-hiring-sap-anthropic-20261130",
       "dzen_title": "Боитесь, что нейросеть отберёт вашу работу? Проблемы начинаются гораздо раньше",
       "threads_text": "ИИ мешает найти РАБОТУ.\n\nAnthropic опросила 58 компаний. Только две сообщили об увольнениях вследствие полной автоматизации должности. Зато две трети стали нанимать меньше людей.\n\nА немецкая SAP, по сведениям Bloomberg, рассматривает сокращение не менее 10 тысяч рабочих мест.\n\nОпыт работы: 5 лет. Вакансия: закрыта нейросетью.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b1253a02680b012bd62949a",
+      "dzen_url": "https://dzen.ru/a/axJToCaAsBK9YpSa",
+      "threads_post_id": "18121516045959953"
     },
     {
       "id": "ai-everyday-task-limits-hfe-shellbench-20261124",
