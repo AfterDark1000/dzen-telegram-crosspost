@@ -21,6 +21,17 @@
       "excerpt": "Целый программный проект теперь можно отправить нейросети на анализ за несколько десятков центов. Начало декабря выдалось насыщенным на релизы. Одни разработчики взялись за снижение стоимости работы искусственного интеллекта, другие научили его лучше ориентироваться в пространстве, работать с сайтами и медицинскими документами. 2 декабря компания Subquadratic открыла доступ к модели с контекстным окном в четыре милли"
     },
     {
+      "dzen_id": "6b125db334e0bf79e4a87ef8",
+      "title": "Появилась игра, в которой нейросеть командует человеком и оценивает его работу",
+      "dzen_url": "https://dzen.ru/a/axJdszTgv3nkqH74",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-04T14:33:32+00:00",
+      "excerpt": "И еще три необычных ИИ-проекта В браузерной игре Worker 755 человеку предстоит изображать ИИ-агента. Его руководитель, настоящая языковая модель, выдаёт задания, на выполнение которых отводится 90 секунд. Работать приходится в командной строке. Нейросеть получает отчёт игрока и историю введённых команд, проверяет результат, требует исправлений и составляет оценку работы по итогам смены. Начальника выбирает сам игрок."
+    },
+    {
       "dzen_id": "6b1253a02680b012bd62949a",
       "title": "Боитесь, что нейросеть отберёт вашу работу? Проблемы начинаются гораздо раньше",
       "dzen_url": "https://dzen.ru/a/axJToCaAsBK9YpSa",
@@ -6088,11 +6099,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 562,
-    "fully_titled_from_archived_public_feed": 507,
+    "total_cataloged_editorial_publications": 563,
+    "fully_titled_from_archived_public_feed": 508,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-04",
-  "coverage": "562 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "563 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
