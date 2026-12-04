@@ -10,6 +10,28 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1281602680b012bd63c276",
+      "title": "Нейросети дня, 1–3 декабря 2026 г.: четыре миллиона токенов за 40 центов, карманный медицинский ИИ и ещё четыре новинки",
+      "dzen_url": "https://dzen.ru/a/axKBYCaAsBK9Y8J2",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-04T09:31:28+00:00",
+      "excerpt": "Целый программный проект теперь можно отправить нейросети на анализ за несколько десятков центов. Начало декабря выдалось насыщенным на релизы. Одни разработчики взялись за снижение стоимости работы искусственного интеллекта, другие научили его лучше ориентироваться в пространстве, работать с сайтами и медицинскими документами. 2 декабря компания Subquadratic открыла доступ к модели с контекстным окном в четыре милли"
+    },
+    {
+      "dzen_id": "6b120a27da40f44389c97b30",
+      "title": "ChatGPT обзавёлся личным помощником за $20 в месяц, но сколько работы ему можно поручить?",
+      "dzen_url": "https://dzen.ru/a/axIKJ9pA9EOJyXsw",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-04T09:31:48+00:00",
+      "excerpt": "Теперь искусственному интеллекту в ChatGPT можно поручить работу, закрыть приложение и отправиться спать. 2 декабря OpenAI начала массовое подключение персональных ИИ-помощников Dots для подписчиков ChatGPT Plus. До этого на тарифе за $20 в месяц их тестировали на ограниченной группе пользователей. Одновременно компания открыла доступ к Dots в Евросоюзе, Великобритании и Швейцарии. У помощника есть собственный облачн"
+    },
+    {
       "dzen_id": "6b11fbe92680b012bd609c9e",
       "title": "Квантовый компьютер даже не понадобился? Claude нашёл способ атаковать новое шифрование",
       "dzen_url": "https://dzen.ru/a/axH76SaAsBK9YJye",
@@ -6022,11 +6044,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 556,
-    "fully_titled_from_archived_public_feed": 501,
+    "total_cataloged_editorial_publications": 558,
+    "fully_titled_from_archived_public_feed": 503,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-04",
-  "coverage": "556 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "558 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
