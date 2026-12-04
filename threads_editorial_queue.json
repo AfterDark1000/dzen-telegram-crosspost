@@ -4064,8 +4064,11 @@
       "id": "russia-ai-agent-regulation-20261126",
       "dzen_title": "В России хотят установить пределы самостоятельности ИИ",
       "threads_text": "В России предложили СТРАХОВАТЬ ответственность за ошибки нейросетей.\n\nПутин на AI Journey предложил определить полномочия ИИ-агентов, правила заключения сделок и ответственность разработчиков за действия искусственного интеллекта.\n\nСтраховой случай: нейросеть проявила инициативу. 💸",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b11b52d2680b012bd5f0845",
+      "dzen_url": "https://dzen.ru/a/axG1LSaAsBK9XwhF",
+      "threads_post_id": "18115193633246502"
     },
     {
       "id": "russia-sovereign-ai-models-20261127",
