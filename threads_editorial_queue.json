@@ -162,8 +162,11 @@
       "id": "ai-four-unusual-projects-worker755-20261127",
       "dzen_title": "Появилась игра, в которой нейросеть командует человеком и оценивает его работу",
       "threads_text": "В Worker 755 ваш НАЧАЛЬНИК — настоящая языковая модель. Она выдаёт задания в терминале, даёт 90 секунд на выполнение, проверяет команды, требует исправлений и в конце смены оценивает вашу работу.\n\nИгрок изображает подчинённого ИИ-агента. Начальником может стать Claude, GPT или Gemini.\n\nНаконец-то нейросети нашли способ переложить работу на человека.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b125db334e0bf79e4a87ef8",
+      "dzen_url": "https://dzen.ru/a/axJdszTgv3nkqH74",
+      "threads_post_id": "18092540561342543"
     },
     {
       "id": "ai-four-visual-experiments-20261115",
