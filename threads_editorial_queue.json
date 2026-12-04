@@ -105,8 +105,11 @@
       "id": "ai-everyday-task-limits-hfe-shellbench-20261124",
       "dzen_title": "Что умеет обычный человек, с чем до сих пор не справляются лучшие нейросети?",
       "threads_text": "В 79,5% попыток ИИ-агенты провалили условие БЫТОВОГО задания: организовать, чтобы ребёнка вовремя забрали из школы.\n\nВ новом тесте ShellBench даже GPT-6 Astra успешно выполняла одно и то же поручение три раза подряд лишь в 48,8% случаев. А Google выяснила, что нейросети ошибаются даже при подсчёте кружек на картинке.\n\nВ родительский чат пока не добавляем.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b126f9e2680b012bd634a43",
+      "dzen_url": "https://dzen.ru/a/axJvniaAsBK9Y0pD",
+      "threads_post_id": "18111565814360153"
     },
     {
       "id": "ai-four-created-worlds-20261124",
