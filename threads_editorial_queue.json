@@ -1168,8 +1168,11 @@
       "id": "claude-post-quantum-cryptography-20261130",
       "dzen_title": "Квантовый компьютер даже не понадобился? Claude нашёл способ атаковать новое шифрование",
       "threads_text": "Claude взялся за КРИПТОГРАФИЮ.\n\nAnthropic опубликовала четыре научные работы. Нейросеть нашла новый квантовый алгоритм решения задач, на которых основаны современные постквантовые стандарты защиты данных.\n\nПо оценке Cloudflare, для их взлома этим методом не хватило бы вычислительных ресурсов всей нашей галактики.\n\nОсталось дождаться подписки Claude Galactic. 🌌",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b11fbe92680b012bd609c9e",
+      "dzen_url": "https://dzen.ru/a/axH76SaAsBK9YJye",
+      "threads_post_id": "18346802167286232"
     },
     {
       "id": "claude-research-sabotage-claims-20261128",
