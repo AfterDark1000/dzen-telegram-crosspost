@@ -2,6 +2,22 @@
   "schema_version": 1,
   "items": [
     {
+      "path": "assets/dzen/ai-low-compute-retro-hardware-20261121/cover.jpg",
+      "sha256": "676f45d5e65c47acaecefbd44579620162b22da558313262447cb0c305f3eebd",
+      "confirmed_at_utc": "2026-12-04T07:57:55Z",
+      "publication_url": "https://dzen.ru/a/aw6N_DTgv3nknSwo",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0e8dfc34e0bf79e49d2c28_6b0e8dfc7b92a35b7f30159b/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/airi-zerohero-small-ai-agents-20261128/cover.jpg",
+      "sha256": "3e3141100f73dab50e243406170b8ae67fbcb0cf2d2c5f5c6b14a7741e526d54",
+      "confirmed_at_utc": "2026-12-04T07:57:55Z",
+      "publication_url": "https://dzen.ru/a/aw7NF9pA9EOJv4zQ",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0ecd17da40f44389bf8cd0_6b0ecd18d48ca10b64a2b241/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/apple-cornell-fastframes-20261117/cover.jpg",
       "sha256": "42f7559b6552d1e978070f0f291071e6ee94a15d92e475596bcb84fc5314c265",
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
@@ -42,6 +58,30 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/left-to-solve-ai-math-problems-20261126/cover.jpg",
+      "sha256": "651777dd9538f30c78af04e39ff4b8a5755d8d0c23beb07b5071b78d640a3b14",
+      "confirmed_at_utc": "2026-12-04T07:57:55Z",
+      "publication_url": "https://dzen.ru/a/aw6N_NpA9EOJvrR2",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0e8dfcda40f44389beb476_6b0e8dfc9d327f0eb0475b1c/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/microsoft-copilot-clipchamp-document-video-20261117/cover.jpg",
+      "sha256": "062ff472a03a49eda407a5573c8412e48bacd888b1bb147127b8464b3ccb2ae2",
+      "confirmed_at_utc": "2026-12-04T07:57:55Z",
+      "publication_url": "https://dzen.ru/a/aw6bjiaAsBK9S3Tp",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0e9b8e2680b012bd4b74e9_6b0e9b8ea422dc17e0fb8807/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/openai-apple-trade-secrets-countersuit-20261127/cover.jpg",
+      "sha256": "a29a08e8baf18c17bde4dbe4415d51e8b8fbc76bef1134689f9aac6cb7d61eef",
+      "confirmed_at_utc": "2026-12-04T07:57:55Z",
+      "publication_url": "https://dzen.ru/a/aw6p3yaAsBK9S9Y1",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0ea9df2680b012bd4bd635_6b0ea9dfd48ca10b64a2a69a/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/openai-astra-for-law-20261117/cover.jpg",
       "sha256": "4a5ce776c91dadadf83bb44a5326c40c229710e46f26ad31438f73aba960374e",
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
@@ -66,11 +106,35 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/tencent-hy4-flash-open-weights-20261118/cover.jpg",
+      "sha256": "1c8902c68d1835337594572f25b99e0eec19449ac31c07535fd5d27aa9792b9a",
+      "confirmed_at_utc": "2026-12-04T07:57:55Z",
+      "publication_url": "https://dzen.ru/a/aw7eUCaAsBK9TTLZ",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0ede502680b012bd4d32d9_6b0ede50d48ca10b64a2b773/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/ubisoft-generative-ai-pitch-pressure-20261126/cover.jpg",
+      "sha256": "50d59758c2d790ec0c69361e55a856fab6b2a1ae7dcb0f390db167401a4e810e",
+      "confirmed_at_utc": "2026-12-04T07:57:55Z",
+      "publication_url": "https://dzen.ru/a/aw7wMTTgv3nknmnv",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0ef03134e0bf79e49e69ef_6b0ef031d48ca10b64a2bbc0/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/yandex-pin-ai-secretary-20261124/cover.jpg",
       "sha256": "c7f16793d8826ec9afb5ed33fc10268cd135a101e0a4fc4fe157bcf2b76799d7",
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
       "publication_url": "https://dzen.ru/a/aw2CMux-mh1gQswp",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0d8232ec7e9a1d6042cc29_6b0d823b1ab9aa13bf632454/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/youtube-als-ai-voice-monetization-20261127/cover.jpg",
+      "sha256": "511b59687095664cb532cf15aedeb35297db4076e24bce4c9aecdd1a5a69868b",
+      "confirmed_at_utc": "2026-12-04T07:57:55Z",
+      "publication_url": "https://dzen.ru/a/aw67OTTgv3nkncHk",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0ebb3934e0bf79e49dc1e4_6b0ebb39a422dc17e0fb92ab/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
