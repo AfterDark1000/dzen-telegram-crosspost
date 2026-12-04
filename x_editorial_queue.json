@@ -3566,6 +3566,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "mistral-crashtral-car-crash-prediction-20261203",
+      "dzen_title": "Как будет выглядеть машина после лобового удара? ИИ знает ответ уже через несколько секунд",
+      "x_text": ".@MistralAI представила Crashtral для прогнозирования деформации автомобилей при лобовом ударе. На незнакомом пикапе после дообучения на 10 симуляциях ошибка смещения составила 5,3% против 11,4% при обучении с нуля.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
