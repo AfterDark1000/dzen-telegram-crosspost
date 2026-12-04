@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b11fbe92680b012bd609c9e",
+      "title": "Квантовый компьютер даже не понадобился? Claude нашёл способ атаковать новое шифрование",
+      "dzen_url": "https://dzen.ru/a/axH76SaAsBK9YJye",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-04T08:32:45+00:00",
+      "excerpt": "Нейросеть обнаружила слабое место в математической основе защиты, которую специально разрабатывали против квантовых компьютеров. 30 ноября Anthropic опубликовала четыре научные работы, результаты которых были получены с помощью внутренней исследовательской версии Claude. 25 ноября профессор Техасского университета Скотт Ааронсон написал в своём блоге: Я практически уверен, основываясь на нескольких надёжных источника"
+    },
+    {
       "dzen_id": "6b11eabf2680b012bd603d7b",
       "title": "Claude обвинили в саботаже. Способна ли нейросеть на такое?",
       "dzen_url": "https://dzen.ru/a/axHqvyaAsBK9YD17",
@@ -6011,11 +6022,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 555,
-    "fully_titled_from_archived_public_feed": 500,
+    "total_cataloged_editorial_publications": 556,
+    "fully_titled_from_archived_public_feed": 501,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-04",
-  "coverage": "555 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "556 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
