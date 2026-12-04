@@ -32,6 +32,17 @@
       "excerpt": "Искусственный интеллект уже участвует в разработке собственных преемников. 19 ноября руководитель Google DeepMind Корай Кавукчуоглу рассказал в корпоративном подкасте, что часть вычислительных мощностей, задействованных в разработке следующего поколения Gemini, находится под управлением ИИ-агентов. Нейросети самостоятельно проводят некоторые эксперименты. А в интервью Financial Times, опубликованном 29 ноября, Кавукч"
     },
     {
+      "dzen_id": "6b12158bc77e7d324bd8f736",
+      "title": "Майкл Кейн умер, но его голос ещё может звучать в новых фильмах. Кто теперь будет решать его судьбу?",
+      "dzen_url": "https://dzen.ru/a/axIVi8d-fTJL2Pc2",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-04T11:32:30+00:00",
+      "excerpt": "За год до смерти Майкл Кейн разрешил искусственному интеллекту говорить своим голосом. 1 декабря двукратный обладатель «Оскара», знакомый многим по роли дворецкого Альфреда в трилогии о Бэтмене Кристофера Нолана, скончался в возрасте 93 лет. В ноябре 2025 года актёр заключил соглашение с ElevenLabs и предоставил компании право создать цифровую копию своего голоса. А уже 23 июня 2026 года вышла аудиокнига «Одиссея» Го"
+    },
+    {
       "dzen_id": "6b120a27da40f44389c97b30",
       "title": "ChatGPT обзавёлся личным помощником за $20 в месяц, но сколько работы ему можно поручить?",
       "dzen_url": "https://dzen.ru/a/axIKJ9pA9EOJyXsw",
@@ -6055,11 +6066,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 559,
-    "fully_titled_from_archived_public_feed": 504,
+    "total_cataloged_editorial_publications": 560,
+    "fully_titled_from_archived_public_feed": 505,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-04",
-  "coverage": "559 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "560 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
