@@ -3601,6 +3601,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "nvidia-aerial-sense-cellular-drone-tracking-20261201",
+      "dzen_title": "Беспилотники хотят отслеживать с помощью обычных вышек мобильной связи",
+      "x_text": "@NVIDIA представила Aerial Sense: технология превращает сети 5G в подобие радаров, обнаруживающих людей, автомобили и беспилотники по отражённым радиоволнам. Подключение обнаруженных объектов к мобильной сети не требуется.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
