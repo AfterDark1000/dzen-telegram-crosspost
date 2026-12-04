@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1796300296
+    "verified_at": 1796344343
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -127,8 +127,12 @@
       "id": "ai-four-digital-housekeeping-20261130",
       "dzen_title": "Не спешите браться за тряпку: даже в генеральной уборке ИИ может оказаться полезным. Четыре способа привлечь нейросети к уборке",
       "x_text": "Claude помог разобрать 14 тысяч фотографий, Muse обнаружил собственные заброшенные проекты, а AI Bridge научился по ночам искать повторяющиеся ошибки ИИ-агентов. Четыре примера цифровой уборки с помощью нейросетей.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b0e8e03da40f44389beb47e",
+      "dzen_url": "https://dzen.ru/a/aw6OA9pA9EOJvrR-",
+      "buffer_post_id": "6b120a21714919c4a8511e50",
+      "with_image": true
     },
     {
       "id": "ai-four-free-indie-tools-20261130",
