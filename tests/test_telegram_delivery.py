@@ -30,6 +30,22 @@ def rejection():
 
 
 class TelegramDeliveryTests(unittest.TestCase):
+    def test_telegram_max_caption_marks_only_visible_teaser_and_preserves_photo(self):
+        row = dict(article(), title="Meta и нейросети",
+                   text="Meta* и Instagram проверяются. Meta повторно. Facebook дальше.")
+        with patch.object(crosspost, "api_call", return_value={"ok": True}) as api:
+            crosspost.send_article(row)
+        method, params = api.call_args.args
+        self.assertEqual(method, "sendPhoto")
+        caption = params["caption"]
+        self.assertIn("<b>Meta и нейросети</b>", caption)
+        self.assertIn("Meta* и Instagram* проверяются. Meta повторно.", caption)
+        self.assertEqual(caption.count("* Meta Platforms Inc."), 1)
+        self.assertNotIn("Meta**", caption)
+        self.assertNotIn("Facebook* дальше", caption)
+        self.assertIn("Читать в Дзене", caption)
+        self.assertLessEqual(len(caption), 1024)
+
     def test_url_photo_timeout_holds_without_upload_or_text_fallback(self):
         with patch.object(crosspost, "api_call", side_effect=TimeoutError), \
              patch.object(crosspost, "send_photo_upload") as upload:
@@ -86,6 +102,7 @@ class TelegramDeliveryTests(unittest.TestCase):
                      patch.object(crosspost, "fetch_articles", new_callable=AsyncMock,
                                   return_value=[article()]), \
                      patch.object(crosspost, "load_site_catalog", return_value=[]), \
+                     patch.object(crosspost, "load_rules", return_value=()), \
                      patch.object(crosspost, "send_article",
                                   side_effect=crosspost.TelegramDeliveryUncertain("timeout")) as send:
                     with self.assertRaises(crosspost.TelegramDeliveryUncertain):
@@ -99,6 +116,7 @@ class TelegramDeliveryTests(unittest.TestCase):
                      patch.object(crosspost, "fetch_articles", new_callable=AsyncMock,
                                   return_value=[article()]), \
                      patch.object(crosspost, "load_site_catalog", return_value=[]), \
+                     patch.object(crosspost, "load_rules", return_value=()), \
                      patch.object(crosspost, "send_article") as send:
                     asyncio.run(crosspost.main())
                     send.assert_not_called()
