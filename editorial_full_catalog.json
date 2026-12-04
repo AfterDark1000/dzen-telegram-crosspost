@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b12cb2a2680b012bd65b5b6",
+      "title": "Фильм ужасов написали кодом, а нейросеть усадили за Blender. Что ещё придумали энтузиасты?",
+      "dzen_url": "https://dzen.ru/a/axLLKiaAsBK9ZbW2",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-04T17:12:00+00:00",
+      "excerpt": "Автор фильма ужасов показал, как остановить происходящее на экране и вывести виртуальную камеру за пределы кадра. 27 ноября разработчик под псевдонимом Teddy представил 45-секундную короткометражку Last Train · 01:17 AM в стилистике японских фильмов ужасов. Поезд, сиденья, поручни, затопленная пещера и даже эффекты старой цифровой видеокамеры созданы программным кодом. За написание кода отвечала GPT-6.2 Astra, а Gemi"
+    },
+    {
       "dzen_id": "6b1281602680b012bd63c276",
       "title": "Нейросети дня, 1–3 декабря 2026 г.: четыре миллиона токенов за 40 центов, карманный медицинский ИИ и ещё четыре новинки",
       "dzen_url": "https://dzen.ru/a/axKBYCaAsBK9Y8J2",
@@ -6110,11 +6121,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 564,
-    "fully_titled_from_archived_public_feed": 509,
+    "total_cataloged_editorial_publications": 565,
+    "fully_titled_from_archived_public_feed": 510,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-04",
-  "coverage": "564 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "565 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
