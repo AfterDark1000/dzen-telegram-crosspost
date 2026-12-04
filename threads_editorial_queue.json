@@ -185,8 +185,11 @@
       "id": "ai-indie-visual-cinema-20261127",
       "dzen_title": "Фильм ужасов написали кодом, а нейросеть усадили за Blender. Что ещё придумали энтузиасты?",
       "threads_text": "Фильм ужасов написали КОДОМ.\n\nGPT-6.2 Astra построила трёхмерный мир, Gemini и Claude помогали дорабатывать изображение, ElevenLabs озвучила происходящее.\n\n45 секунд фильма, 23 этапа доработки. Всё работает прямо в браузере, а виртуальную камеру можно перемещать внутри сцены.\n\nВ титрах пора выделять отдельное место для программистов.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b12cb2a2680b012bd65b5b6",
+      "dzen_url": "https://dzen.ru/a/axLLKiaAsBK9ZbW2",
+      "threads_post_id": "18142207589503305"
     },
     {
       "id": "ai-low-compute-retro-hardware-20261121",
