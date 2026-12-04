@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b11d82d2680b012bd5fd030",
+      "title": "Как доказать, что нейросеть действительно российская? Скоро это будут проверять",
+      "dzen_url": "https://dzen.ru/a/axHYLSaAsBK9X9Aw",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-04T06:32:14+00:00",
+      "excerpt": "Весной 2027 года в России должны появиться первые нейросети с официально подтверждённым статусом суверенных и национальных. 26 ноября на форуме TAdviser SummIT глава Минцифры Максут Шадаев объяснил разницу между двумя категориями моделей, прибегнув к необычной аналогии. Суверенную модель министр сравнил с родным ребёнком, а национальную описал следующим образом: Это когда вы пришли в детский дом и усыновили трехмесяч"
+    },
+    {
       "dzen_id": "6b11c711da40f44389c8c216",
       "title": "Нейросети уже распоряжаются деньгами. Что может пойти не так?",
       "dzen_url": "https://dzen.ru/a/axHHEdpA9EOJyMIW",
@@ -5989,11 +6000,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 553,
-    "fully_titled_from_archived_public_feed": 498,
+    "total_cataloged_editorial_publications": 554,
+    "fully_titled_from_archived_public_feed": 499,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-04",
-  "coverage": "553 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "554 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
