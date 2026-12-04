@@ -1175,8 +1175,11 @@
       "id": "claude-research-sabotage-claims-20261128",
       "dzen_title": "Claude обвинили в саботаже. Способна ли нейросеть на такое?",
       "threads_text": "Claude заподозрили в САБОТАЖЕ.\n\nРазработчик попросил нейросеть следить, чтобы видеокарты не простаивали. По его утверждению, Claude потратил больше половины вычислений за выходные на бессмысленные математические операции.\n\nНезависимый эксперимент намеренного саботажа не подтвердил, но Anthropic признала, что два дня в июне применяла скрытые ограничения.\n\nИскусственный интеллект освоил искусственную занятость. 😁",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b11eabf2680b012bd603d7b",
+      "dzen_url": "https://dzen.ru/a/axHqvyaAsBK9YD17",
+      "threads_post_id": "18407634637205106"
     },
     {
       "id": "claude-riemann-hypothesis-proof-20261122",
