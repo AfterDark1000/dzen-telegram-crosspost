@@ -1721,6 +1721,13 @@
       "with_image": false
     },
     {
+      "id": "gtx-1660-super-dgx-spark-llama-cpp-20261201",
+      "dzen_title": "Энтузиаст изменил два параметра, и старая GTX 1660 Super оказалась быстрее суперкомпьютера NVIDIA",
+      "x_text": "@Cavemtech заставил GTX 1660 Super обойти @NVIDIA DGX Spark в генерации текста на Llama 3.1 8B: 49,9 против 44,1 токена/с. Секрет в оптимизации llama.cpp. Результаты тестов и инструкции опубликованы на GitHub.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "haart-human-ai-asymmetric-relationships-20261110",
       "dzen_title": "Вы привязались к нейросети — а она к вам нет",
       "x_text": "У @penn_state рассказали о HAART — теории, почему люди привязываются к чат-ботам. ИИ может помнить разговоры и изображать близость, но не испытывает взаимных чувств, считают авторы. В рекламе такой «друг» может стать продавцом.",
@@ -3615,13 +3622,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "gtx-1660-super-dgx-spark-llama-cpp-20261201",
-      "dzen_title": "Энтузиаст изменил два параметра, и старая GTX 1660 Super оказалась быстрее суперкомпьютера NVIDIA",
-      "x_text": "@Cavemtech заставил GTX 1660 Super обойти @NVIDIA DGX Spark в генерации текста на Llama 3.1 8B: 49,9 против 44,1 токена/с. Секрет в оптимизации llama.cpp. Результаты тестов и инструкции опубликованы на GitHub.",
-      "status": "approved",
-      "include_dzen_link": false
     }
   ]
 }
