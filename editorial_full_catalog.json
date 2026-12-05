@@ -21,6 +21,17 @@
       "excerpt": "У нейросети в новом офисном пакете будет даже собственный курсор. 30 ноября на конференции re:Invent компания Amazon представила три новых приложения в составе AWS Quick: текстовый редактор Quick Docs, электронные таблицы Quick Sheets и редактор презентаций Quick Slides..."
     },
     {
+      "dzen_id": "6b12f94d34e0bf79e4aa646e",
+      "title": "Участник экзамена на налогового консультанта списал у ИИ и набрал 159 из 160",
+      "dzen_url": "https://dzen.ru/a/axL5TTTgv3nkqmRu",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-05T10:01:18+00:00",
+      "excerpt": "По налоговому праву кандидат набрал 100 из 100 при среднем балле 30,18. На первом этапе государственного экзамена в Южной Корее единственная ошибка была в вопросе о государственных финансах. Он прошёл и второй этап, а потом выложил результаты в блоге..."
+    },
+    {
       "dzen_id": "6b12f17fda40f44389cc59eb",
       "title": "Кейт Уинслет и Иэн Маккеллен требуют нового закона против дипфейков. И касается он не только актёров",
       "dzen_url": "https://dzen.ru/a/axLxf9pA9EOJzFnr",
@@ -6154,11 +6165,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 568,
-    "fully_titled_from_archived_public_feed": 513,
+    "total_cataloged_editorial_publications": 569,
+    "fully_titled_from_archived_public_feed": 514,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-05",
-  "coverage": "568 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "569 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
