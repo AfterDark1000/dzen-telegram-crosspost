@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1337cd34e0bf79e4ab1766",
+      "title": "Немое кино зазвучит. В CapCut пришла нейросеть для озвучки целых сцен",
+      "dzen_url": "https://dzen.ru/a/axM3zTTgv3nkqxdm",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-05T12:00:31+00:00",
+      "excerpt": "Из готовой озвучки нейросеть выделяет даже голос одного конкретного персонажа. 30 ноября китайская ByteDance представила Seed Audio 1.5. Модель анализирует видеоряд и определяет, в какой момент должны звучать реплики, музыка и шумы окружающего мира..."
+    },
+    {
       "dzen_id": "6b130a5c2680b012bd674772",
       "title": "Amazon готовит конкурента Microsoft Office, в котором ИИ станет вашим коллегой",
       "dzen_url": "https://dzen.ru/a/axMKXCaAsBK9Z0dy",
@@ -6165,11 +6176,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 569,
-    "fully_titled_from_archived_public_feed": 514,
+    "total_cataloged_editorial_publications": 570,
+    "fully_titled_from_archived_public_feed": 515,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-05",
-  "coverage": "569 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "570 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
