@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b12f17fda40f44389cc59eb",
+      "title": "Кейт Уинслет и Иэн Маккеллен требуют нового закона против дипфейков. И касается он не только актёров",
+      "dzen_url": "https://dzen.ru/a/axLxf9pA9EOJzFnr",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-05T06:01:50+00:00",
+      "excerpt": "Голливудские звёзды хотят сохранить право на собственное лицо и голос даже после смерти. 30 ноября британский профсоюз работников индустрии развлечений Equity опубликовал открытое письмо министру культуры Великобритании Лизе Нэнди с требованием законодательно защитить людей от несанкционированного создания цифровых двойников. Обращение подписали более пяти тысяч членов профсоюза, в том числе Кейт Бланшетт, Кейт Уинсл"
+    },
+    {
       "dzen_id": "6b12e0752680b012bd6644ef",
       "title": "Claude перебрался на наручные часы и готов разговаривать даже без смартфона",
       "dzen_url": "https://dzen.ru/a/axLgdSaAsBK9ZkTv",
@@ -6132,11 +6143,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 566,
-    "fully_titled_from_archived_public_feed": 511,
+    "total_cataloged_editorial_publications": 567,
+    "fully_titled_from_archived_public_feed": 512,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-05",
-  "coverage": "566 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "567 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
