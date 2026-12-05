@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1796344343
+    "verified_at": 1796429920
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -523,8 +523,12 @@
       "id": "architect-labs-frostbite-ai-cpu-20261118",
       "dzen_title": "Что получится, если поручить искусственному интеллекту разработку процессора с нуля?",
       "x_text": "ИИ-агенты @architectlabs с нуля спроектировали архитектуру процессора Frostbite. В расчётных тестах получили в 4,59 раза больше производительности на ватт относительно обычного ядра сопоставимой площади. Физический чип ещё не изготовлен.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b0f1d5734e0bf79e49ee48a",
+      "dzen_url": "https://dzen.ru/a/aw8dVzTgv3nknuSK",
+      "buffer_post_id": "6b135869eaa13026b62322d5",
+      "with_image": true
     },
     {
       "id": "artcraft-photocraft-ai-photoshop-prototype-20261112",
