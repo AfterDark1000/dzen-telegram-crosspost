@@ -4369,8 +4369,11 @@
       "id": "south-korea-tax-exam-ai-cheating-20261203",
       "dzen_title": "Участник экзамена на налогового консультанта списал у ИИ и набрал 159 из 160",
       "threads_text": "159 из 160 на экзамене с ИИ, а дальше СУД\n\nВ Южной Корее кандидат в налоговые консультанты сдал экзамен лучше всех и признался, что на обоих этапах списывал у нейросети. Налоговая начала аннулирование результата. 3 декабря в Сеуле рассматривали ходатайство о его аресте.\n\nПересдача в суде в промпт не входила.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b12f94d34e0bf79e4aa646e",
+      "dzen_url": "https://dzen.ru/a/axL5TTTgv3nkqmRu",
+      "threads_post_id": "18131409502876641"
     },
     {
       "id": "spacex-nvidia-gpu-orbit-financing-20261120",
