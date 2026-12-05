@@ -389,8 +389,11 @@
       "id": "amazon-quick-office-ai-agents-20261130",
       "dzen_title": "Amazon готовит конкурента Microsoft Office, в котором ИИ станет вашим коллегой",
       "threads_text": "У ИИ будет СОБСТВЕННЫЙ КУРСОР в документах Amazon.\n\nКомпания представила конкурентов Word, Excel и PowerPoint. Агенты смогут редактировать файлы вместе с сотрудниками, следить за рабочей перепиской и предлагать изменения при поступлении новых данных.\n\nТекстовый редактор начнут тестировать в декабре, таблицы и презентации — в январе.\n\nСкоро и курсор коллеги, который работает по ночам, перестанет кого-либо удивлять.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b130a5c2680b012bd674772",
+      "dzen_url": "https://dzen.ru/a/axMKXCaAsBK9Z0dy",
+      "threads_post_id": "17914905708304338"
     },
     {
       "id": "amazon-ring-drone-rover-cam-20261110",
