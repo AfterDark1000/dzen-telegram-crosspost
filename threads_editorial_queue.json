@@ -883,8 +883,11 @@
       "id": "bytedance-seed-audio-1-5-capcut-20261130",
       "dzen_title": "Немое кино зазвучит. В CapCut пришла нейросеть для озвучки целых сцен",
       "threads_text": "НЕМОЕ КИНО? Включаем звук.\n\nByteDance научила Seed Audio 1.5 озвучивать видео по картинке: от реплик героев до музыки и шума шагов. До шести минут за одну генерацию, отдельные дорожки для монтажа и дубляж на 30+ языков.\n\nС 2 декабря модель подключают платным пользователям CapCut и Dreamina.\n\nДаже дверь обзавелась своим звукорежиссёром.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b1337cd34e0bf79e4ab1766",
+      "dzen_url": "https://dzen.ru/a/axM3zTTgv3nkqxdm",
+      "threads_post_id": "18120203252025690"
     },
     {
       "id": "bytedance-seedance-2-5-flash-20261115",

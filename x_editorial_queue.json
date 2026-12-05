@@ -212,8 +212,12 @@
       "id": "ai-scientist-society-agent-swarms-20261121",
       "dzen_title": "936 ИИ-учёных создали собственное научное сообщество, но с новыми идеями возникли проблемы",
       "x_text": "У @askalphaxiv 936 ИИ-учёных основали журнал, но уступили людям по новизне идей. У @Replit команда из 32 агентов @ClaudeAI ускорила вычисления NumPy в 18,9 раза, а GPT-6.2 Astra от @OpenAI в команде из 32 агентов уступила одиночке.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b11aa782680b012bd5ec515",
+      "dzen_url": "https://dzen.ru/a/axGqeCaAsBK9XsUV",
+      "buffer_post_id": "6b1401004720f928013a6412",
+      "with_image": false
     },
     {
       "id": "ai-skin-cancer-apps-accuracy-study-20261201",
