@@ -2,6 +2,38 @@
   "schema_version": 1,
   "items": [
     {
+      "path": "assets/dzen/ai-employment-hiring-sap-anthropic-20261130/cover.jpg",
+      "sha256": "8e5b9abef6683d3f1e8404cf0d6d870893aa723d609ce1e039a9356c99a0635d",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axJToCaAsBK9YpSa",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1253a02680b012bd62949a_6b1253a0d48ca10b64a35b41/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/ai-everyday-task-limits-hfe-shellbench-20261124/cover.jpg",
+      "sha256": "dd9c7da8fabbda1550fadd524e36f0aed88bd56d67b26f7729777d13ac745219",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axJvniaAsBK9Y0pD",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b126f9e2680b012bd634a43_6b126f9e20b7d6526f7965cf/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/ai-four-unusual-projects-worker755-20261127/cover.jpg",
+      "sha256": "10cfa8b595a2be992466e2ef5da668a9e24a8f3dae1f13f5022ce566c909321a",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axJdszTgv3nkqH74",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b125db334e0bf79e4a87ef8_6b125db3a0e9c15ea2731c2e/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/ai-indie-visual-cinema-20261127/cover.jpg",
+      "sha256": "c7738fc74d67549f75e34e58fe153ec1c6de8ca8e5e61d28816970207035d627",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axLLKiaAsBK9ZbW2",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b12cb2a2680b012bd65b5b6_6b12cb2ad48ca10b64a37fed/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-low-compute-retro-hardware-20261121/cover.jpg",
       "sha256": "676f45d5e65c47acaecefbd44579620162b22da558313262447cb0c305f3eebd",
       "confirmed_at_utc": "2026-12-04T07:57:55Z",
@@ -10,11 +42,35 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ai-models-of-day-20261201-03/cover.jpg",
+      "sha256": "36734383cd5f15b3369005678a3006fea3a11a9d15f54970c8ca8e41f9c30f4b",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axKBYCaAsBK9Y8J2",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1281602680b012bd63c276_6b128161d48ca10b64a369b1/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/airi-zerohero-small-ai-agents-20261128/cover.jpg",
       "sha256": "3e3141100f73dab50e243406170b8ae67fbcb0cf2d2c5f5c6b14a7741e526d54",
       "confirmed_at_utc": "2026-12-04T07:57:55Z",
       "publication_url": "https://dzen.ru/a/aw7NF9pA9EOJv4zQ",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0ecd17da40f44389bf8cd0_6b0ecd18d48ca10b64a2b241/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/amazon-quick-office-ai-agents-20261130/cover.jpg",
+      "sha256": "1e1d05b9d967add4321b443b5115f834296cc90c85974c7411195e93c9a6d2a4",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axMKXCaAsBK9Z0dy",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b130a5c2680b012bd674772_6b130a5da422dc17e0fc701f/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/anthropic-ai-self-improvement-20261130/cover.jpg",
+      "sha256": "e250b0e9e434de2ee489a1fbb58a5e60b00495e73e7dbf4ac7679793b92bfcc1",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axIpg8d-fTJL2W0x",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b122983c77e7d324bd96d31_6b1229839450671536b3677f/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -31,6 +87,38 @@
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
       "publication_url": "https://dzen.ru/a/aw2C2kwtxR7e12zk",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0d82da4c2dc51eded76ce4_6b0d8300f8fee44e31f3ea1a/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/claude-apple-watch-20261201/cover.jpg",
+      "sha256": "787ea4e5a625cf883922165529461d78f0f11ecaa85e0689b7dd5f50af2ec78a",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axLgdSaAsBK9ZkTv",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b12e0752680b012bd6644ef_6b12e075d48ca10b64a384ff/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/claude-post-quantum-cryptography-20261130/cover.jpg",
+      "sha256": "1f102c33c26fa3aed12e8cdf004bbf93510e9d307bbd60d5aced38695d925881",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axH76SaAsBK9YJye",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b11fbe92680b012bd609c9e_6b11fbe9a0e9c15ea2730f1e/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/claude-research-sabotage-claims-20261128/cover.jpg",
+      "sha256": "9003faee947713cc2636717fa84696242bb23798c867e973d5c261d3dfab85a5",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axHqvyaAsBK9YD17",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b11eabf2680b012bd603d7b_6b11eabfd48ca10b64a350b8/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/equity-ai-digital-replica-rights-20261130/cover.jpg",
+      "sha256": "bdac9038a5fa0cb158af5a80e9a2856b73d57786a4fc6cd6b423e51c8ac732db",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axLxf9pA9EOJzFnr",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b12f17fda40f44389cc59eb_6b12f17f20b7d6526f798af6/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -66,6 +154,22 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/medical-ai-test-reliability-20261127/cover.jpg",
+      "sha256": "f5b454ae3d95032bcbf67ba31bc799dd7b2a9349c905367ba86e5a1f8f74b2bd",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axI6ocd-fTJL2dNZ",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b123aa1c77e7d324bd9d359_6b123aa1a422dc17e0fc38f5/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/michael-caine-ai-voice-digital-legacy-20261201/cover.jpg",
+      "sha256": "b8180fc3d7ef59776a3417e88d48c3e1af1c14c6ec8f2edd261b9ff266d434f9",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axIVi8d-fTJL2Pc2",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b12158bc77e7d324bd8f736_6b12158b9d327f0eb04811dd/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/microsoft-copilot-clipchamp-document-video-20261117/cover.jpg",
       "sha256": "062ff472a03a49eda407a5573c8412e48bacd888b1bb147127b8464b3ccb2ae2",
       "confirmed_at_utc": "2026-12-04T07:57:55Z",
@@ -95,6 +199,30 @@
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
       "publication_url": "https://dzen.ru/a/aw2D06f05x1FjK1D",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0d83d3a7f4e71d458cad43_6b0d83da8f409871e92416e5/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/openai-dots-plus-global-rollout-20261202/cover.jpg",
+      "sha256": "9422385aa8324ce853628646503be3c958752efe3d7f39d22671f91ec36733bd",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axIKJ9pA9EOJyXsw",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b120a27da40f44389c97b30_6b120a2720b7d6526f7953ef/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/russia-sovereign-ai-models-20261127/cover.jpg",
+      "sha256": "c4fcbe52f5928d125267b73276a8bc0e04b087893c5fbc8ddbd8c5202872e77d",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axHYLSaAsBK9X9Aw",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b11d82d2680b012bd5fd030_6b11d82da422dc17e0fc31a0/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/south-korea-tax-exam-ai-cheating-20261203/cover.jpg",
+      "sha256": "9c1961ad7dce0d81891091d3f4a2076316e53b3e2129cd3032e06dc5074afcb8",
+      "confirmed_at_utc": "2026-12-05T20:31:06Z",
+      "publication_url": "https://dzen.ru/a/axL5TTTgv3nkqmRu",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b12f94d34e0bf79e4aa646e_6b12f94e20b7d6526f798ce2/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
