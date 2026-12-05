@@ -1166,8 +1166,11 @@
       "id": "claude-apple-watch-20261201",
       "dzen_title": "Claude перебрался на наручные часы и готов разговаривать даже без смартфона",
       "threads_text": "CLAUDE поселился на запястье! ⌚\n\nAnthropic выпустила приложение для Apple Watch. Можно разговаривать с нейросетью, проверять календарь и напоминания, даже оставив iPhone дома.\n\nРаботает и на бесплатном тарифе.\n\nДжеймс Бонд обзавидовался бы.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b12e0752680b012bd6644ef",
+      "dzen_url": "https://dzen.ru/a/axLgdSaAsBK9ZkTv",
+      "threads_post_id": "18185148796434911"
     },
     {
       "id": "claude-code-715-painting-20261128",
