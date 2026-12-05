@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b130a5c2680b012bd674772",
+      "title": "Amazon готовит конкурента Microsoft Office, в котором ИИ станет вашим коллегой",
+      "dzen_url": "https://dzen.ru/a/axMKXCaAsBK9Z0dy",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-05T08:02:45+00:00",
+      "excerpt": "У нейросети в новом офисном пакете будет даже собственный курсор. 30 ноября на конференции re:Invent компания Amazon представила три новых приложения в составе AWS Quick: текстовый редактор Quick Docs, электронные таблицы Quick Sheets и редактор презентаций Quick Slides..."
+    },
+    {
       "dzen_id": "6b12f17fda40f44389cc59eb",
       "title": "Кейт Уинслет и Иэн Маккеллен требуют нового закона против дипфейков. И касается он не только актёров",
       "dzen_url": "https://dzen.ru/a/axLxf9pA9EOJzFnr",
@@ -6143,11 +6154,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 567,
-    "fully_titled_from_archived_public_feed": 512,
+    "total_cataloged_editorial_publications": 568,
+    "fully_titled_from_archived_public_feed": 513,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-05",
-  "coverage": "567 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "568 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }

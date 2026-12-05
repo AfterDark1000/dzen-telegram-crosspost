@@ -3,6 +3,17 @@
   "scope": "public Dzen feed + prepared Instagram covers; not private Dzen schedule",
   "entries": [
     {
+      "key": "dzen:6b130a5c2680b012bd674772",
+      "dzen_id": "6b130a5c2680b012bd674772",
+      "title": "Amazon готовит конкурента Microsoft Office, в котором ИИ станет вашим коллегой",
+      "title_normalized": "amazon готовит конкурента microsoft office в котором ии станет вашим коллегой",
+      "status": "published",
+      "dzen_url": "https://dzen.ru/a/axMKXCaAsBK9Z0dy",
+      "published_at_utc": "2026-12-05T08:02:45+00:00",
+      "first_recorded_at_utc": "2026-12-05T08:17:54+00:00",
+      "excerpt": "У нейросети в новом офисном пакете будет даже собственный курсор. 30 ноября на конференции re:Invent компания Amazon представила три новых приложения в составе AWS Quick: текстовый редактор Quick Docs, электронные таблицы Quick Sheets и редактор презентаций Quick Slides..."
+    },
+    {
       "key": "dzen:6b12f17fda40f44389cc59eb",
       "dzen_id": "6b12f17fda40f44389cc59eb",
       "title": "Кейт Уинслет и Иэн Маккеллен требуют нового закона против дипфейков. И касается он не только актёров",
@@ -5746,6 +5757,6 @@
       "excerpt": "GitHub объявил о полноценном запуске AI Scan — инструмента, который проверяет изменения программного кода на потенциальные уязвимости. В отличие от традиционного анализатора CodeQL, новая система охватывает дополнительные языки и технологии, включая PHP, Bash, Terraform и Dockerfile. Когда разработчик предлагает изменения в проекте, AI Scan может автоматически проверить их, объяснить обнаруженную проблему и предложит"
     }
   ],
-  "updated_at_utc": "2026-12-05T06:18:12+00:00",
+  "updated_at_utc": "2026-12-05T08:17:54+00:00",
   "legacy_seen_ids_count": 567
 }
