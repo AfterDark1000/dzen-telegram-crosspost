@@ -562,8 +562,11 @@
       "id": "anthropic-metr-report-uk-parliament-20261127",
       "dzen_title": "Anthropic вырезала часть отчёта о своих нейросетях. Теперь в дело вмешался британский парламент",
       "threads_text": "Anthropic вырезала из отчёта НЕЗАВИСИМЫХ экспертов большую часть самых информативных доказательств.\n\nMETR выяснила, что темпы улучшения моделей компании примерно удвоились. Теперь британские депутаты хотят увидеть полную версию исследования и узнать причины сокращений.\n\nОтвет ждут к 4 декабря.\n\nПрозрачность с корпоративными настройками.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b14435234e0bf79e4ae0d41",
+      "dzen_url": "https://dzen.ru/a/axRDUjTgv3nkrg1B",
+      "threads_post_id": "18134985868826868"
     },
     {
       "id": "anthropic-month-long-model-training-pause-20261027",
