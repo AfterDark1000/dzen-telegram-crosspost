@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b13afbc2680b012bd6b29f5",
+      "title": "От ответов на бытовые вопросы до физики элементарных частиц: чему хотят научить GigaChat?",
+      "dzen_url": "https://dzen.ru/a/axOvvCaAsBK9ayn1",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-06T10:00:28+00:00",
+      "excerpt": "Для подготовки искусственного интеллекта использовали около тысячи научных диссертаций. 1 декабря сотрудники Института ядерной физики СО РАН и научного центра СКИФ сообщили об испытаниях ИИ-помощника для управления линейным ускорителем частиц..."
+    },
+    {
       "dzen_id": "6b139dfcda40f44389ce54d0",
       "title": "Можно ли обнаружить рак кожи с помощью смартфона? Врачи проверили десять ИИ-приложений",
       "dzen_url": "https://dzen.ru/a/axOd_NpA9EOJzlTQ",
@@ -6253,11 +6264,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 577,
-    "fully_titled_from_archived_public_feed": 522,
+    "total_cataloged_editorial_publications": 578,
+    "fully_titled_from_archived_public_feed": 523,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-06",
-  "coverage": "577 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "578 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
