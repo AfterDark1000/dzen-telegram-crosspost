@@ -4513,8 +4513,11 @@
       "id": "telegram-dictator-mac-ai-agent-20261202",
       "dzen_title": "Дуров выпустил «Диктатора». Теперь нейросети можно поручить вести ваш Telegram",
       "threads_text": "Дуров завёл собственного ДИКТАТОРА.\n\nTelegram выпустил ИИ-агента для Mac. Он работает с файлами, перепиской и приложениями, выполняет поручения по расписанию.\n\nНейросеть выбираете сами: ChatGPT, Claude или даже локальную модель. Управлять агентом можно со смартфона через собственного бота.\n\nДиктатура с настраиваемыми полномочиями.\n\nПавел Дуров внесён Росфинмониторингом в перечень террористов и экстремистов.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b149b5934e0bf79e4af0854",
+      "dzen_url": "https://dzen.ru/a/axSbWTTgv3nkrwhU",
+      "threads_post_id": "18498718498104636"
     },
     {
       "id": "telus-elevenlabs-voice-agent-outbound-calls-20261030",
