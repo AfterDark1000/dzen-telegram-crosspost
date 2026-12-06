@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b149b5934e0bf79e4af0854",
+      "title": "Дуров выпустил «Диктатора». Теперь нейросети можно поручить вести ваш Telegram",
+      "dzen_url": "https://dzen.ru/a/axSbWTTgv3nkrwhU",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-06T12:22:59+00:00",
+      "excerpt": "Искусственный интеллект поселится прямо в компьютере пользователя и получит собственный чат в мессенджере. 2 декабря на конференции Blockchain Life в Дубае Павел Дуров* представил Dictator, ИИ-помощника для компьютеров Mac. Программа ищет информацию, работает с файлами, составляет напоминания, читает переписку и отправляет сообщения. Ей разрешено управлять и другими приложениями на компьютере, если пользователь предо"
+    },
+    {
       "dzen_id": "6b13afbc2680b012bd6b29f5",
       "title": "От ответов на бытовые вопросы до физики элементарных частиц: чему хотят научить GigaChat?",
       "dzen_url": "https://dzen.ru/a/axOvvCaAsBK9ayn1",
@@ -6264,11 +6275,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 578,
-    "fully_titled_from_archived_public_feed": 523,
+    "total_cataloged_editorial_publications": 579,
+    "fully_titled_from_archived_public_feed": 524,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-06",
-  "coverage": "578 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "579 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
