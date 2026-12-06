@@ -17,6 +17,7 @@ from pathlib import Path
 from state_checkpoint import atomic_json
 
 from crosspost import fetch_articles
+from threads_selection import apply_policy
 from threads_editorial_queue import (
     compose_delivery_text, eligible_matches, load_queue, mark_published, save_queue
 )
@@ -156,10 +157,11 @@ async def main(check_only=False, intro=False):
     if not check_only and not intro:
         articles = await fetch_articles()
         matches = eligible_matches(articles, queue, seen)
+        matches = apply_policy(matches)
         print("Threads: "+str(len(articles))+" Dzen feed items; "+
               str(len(matches))+" uniquely matched approved posts.", flush=True)
         if not matches:
-            print("Unmatched editorial posts wait for the exact Dzen headline; no auto-teasers.", flush=True)
+            print("No eligible approved Threads posts for the current publication policy.", flush=True)
             return
 
     profile = api("GET", "me", {"fields": "id,username"})
