@@ -990,8 +990,11 @@
       "id": "cerence-elevenlabs-voice-patent-lawsuit-20261119",
       "dzen_title": "Голосовой ИИ тянет время перед ответом. При чём тут иск к ElevenLabs?",
       "threads_text": "ПЯТЬ голосовых патентов довели ElevenLabs до суда\n\nCerence считает, что ElevenLabs нарушила её патенты в голосовых агентах, сервисе озвучки и API. В списке есть и синтез голоса, и короткая реплика, которой помощник заполняет паузу перед ответом. Суд ещё не решил, было ли нарушение.\n\nПока бот говорит «секунду», юристы уже открыли дело.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b138c40c77e7d324be22cc3",
+      "dzen_url": "https://dzen.ru/a/axOMQMd-fTJL4izD",
+      "threads_post_id": "18292340284295865"
     },
     {
       "id": "cert-in-crafty-falcon-ai-attacks-20261104",
