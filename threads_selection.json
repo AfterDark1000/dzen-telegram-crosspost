@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "mode": "normal",
+  "mode": "selective",
   "resume_after": null,
   "plan": null
 }
