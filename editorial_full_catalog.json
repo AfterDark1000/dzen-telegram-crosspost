@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b137e162680b012bd6a0892",
+      "title": "Microsoft начала показывать сотрудникам, сколько они тратят на ИИ",
+      "dzen_url": "https://dzen.ru/a/axN-FiaAsBK9agiS",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-06T04:00:28+00:00",
+      "excerpt": "Сотрудник, который постоянно запускает ИИ-агентов, порой тратит в сто раз больше токенов, чем коллега, который изредка пишет в чат. Расходы на ИИ в Microsoft теперь видят и подрядчики. Им, как и штатным сотрудникам, приходят уведомления о расходе..."
+    },
+    {
       "dzen_id": "6b136d102680b012bd69a083",
       "title": "Программист собрал шахматный движок с помощью ИИ. Тот семь раз поставил мат Stockfish",
       "dzen_url": "https://dzen.ru/a/axNtECaAsBK9aaCD",
@@ -6220,11 +6231,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 574,
-    "fully_titled_from_archived_public_feed": 519,
+    "total_cataloged_editorial_publications": 575,
+    "fully_titled_from_archived_public_feed": 520,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-06",
-  "coverage": "574 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "575 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
