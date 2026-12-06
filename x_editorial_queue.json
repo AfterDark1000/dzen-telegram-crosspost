@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1796516272
+    "verified_at": 1796559493
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -383,8 +383,12 @@
       "id": "anthropic-ai-self-improvement-20261130",
       "dzen_title": "Почему Anthropic притормаживает Claude в самый разгар ИИ-гонки?",
       "x_text": "@koraykv из @GoogleDeepMind рассказал об ИИ-агентах, работающих над Gemini. В эксперименте @Alibaba_Qwen улучшила собственные веса. @DarioAmodei объявил: @AnthropicAI вводит 14-дневную паузу перед применением новых передовых моделей для улучшения следующих.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b122983c77e7d324bd96d31",
+      "dzen_url": "https://dzen.ru/a/axIpg8d-fTJL2W0x",
+      "buffer_post_id": "6b15528b1c202fc1dc856994",
+      "with_image": false
     },
     {
       "id": "anthropic-claude-agents-os-eight-days-20261109",
