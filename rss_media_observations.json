@@ -82,6 +82,30 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/bytedance-seed-audio-1-5-capcut-20261130/cover.jpg",
+      "sha256": "b4a3ba2b7e4d66cc123a8d9428e4868ea265ad6bf625dd49371af291ce9245f2",
+      "confirmed_at_utc": "2026-12-06T07:34:56Z",
+      "publication_url": "https://dzen.ru/a/axM3zTTgv3nkqxdm",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1337cd34e0bf79e4ab1766_6b1337cd7b92a35b7f310a5a/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/canada-government-ai-cyberattack-20261130/cover.jpg",
+      "sha256": "4d8004d1951052bfd0773ddf3a3f58d34cb4fc7ea322d5345c353bafe6787e4b",
+      "confirmed_at_utc": "2026-12-06T07:34:56Z",
+      "publication_url": "https://dzen.ru/a/axNI2DTgv3nkq0so",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1348d834e0bf79e4ab4b28_6b1348d887851a5c7de33e40/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/chatarunga-ai-chess-engine-20261127/cover.jpg",
+      "sha256": "ed73bc26322a086132bb0beb27ca3ac45968798d4f9e67f66e6e66115ab4b756",
+      "confirmed_at_utc": "2026-12-06T07:34:56Z",
+      "publication_url": "https://dzen.ru/a/axNtECaAsBK9aaCD",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b136d102680b012bd69a083_6b136d11670c6f3420c8e6a5/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/china-telecom-xing4-huawei-20261126/cover.jpg",
       "sha256": "54dfe90ae06de8a63f19baaa776cb8461fa57f745d7a2a68f4fc216d18b0a25d",
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
@@ -114,6 +138,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/claude-secret-dating-recordings-hinge-20261129/cover.jpg",
+      "sha256": "343a3bdf2220c5591e894cc7f0887ed5ea8fdc429e7a765ad62e8dc390d1a72b",
+      "confirmed_at_utc": "2026-12-06T07:34:56Z",
+      "publication_url": "https://dzen.ru/a/axNbVMd-fTJL4REM",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b135b54c77e7d324be1110c_6b135b547b92a35b7f310c12/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/equity-ai-digital-replica-rights-20261130/cover.jpg",
       "sha256": "bdac9038a5fa0cb158af5a80e9a2856b73d57786a4fc6cd6b423e51c8ac732db",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -127,6 +159,14 @@
       "confirmed_at_utc": "2026-12-01T02:04:57Z",
       "publication_url": "https://dzen.ru/a/aw2BaKAU6k4EoVyY",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0d8168a014ea4e04a15c98_6b0d8191260a8e5fbf184daf/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/google-search-ai-training-controls-20261130/cover.jpg",
+      "sha256": "41a3b5c48b7ee626681fe12a3273836c4104ef90203476468aec03682ad46b8c",
+      "confirmed_at_utc": "2026-12-06T07:34:56Z",
+      "publication_url": "https://dzen.ru/a/axMYizTgv3nkqsAK",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b13188b34e0bf79e4aac00a_6b13188b670c6f3420c8e1d0/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
