@@ -1027,8 +1027,11 @@
       "id": "chatarunga-ai-chess-engine-20261127",
       "dzen_title": "Программист собрал шахматный движок с помощью ИИ. Тот семь раз поставил мат Stockfish",
       "threads_text": "Самодельный движок семь раз поставил МАТ Stockfish\n\nДиди Дас собрал Chatarunga с помощью ИИ. В серии из 60 партий новичок выиграл семь, ещё 28 свёл вничью. У Chatarunga было четыре потока против одного у Stockfish 18, по 150 мс на ход.\n\nПешка апнулась и ваншотнула босса.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b136d102680b012bd69a083",
+      "dzen_url": "https://dzen.ru/a/axNtECaAsBK9aaCD",
+      "threads_post_id": "18240230794322010"
     },
     {
       "id": "chatgpt-ads-89-countries-20261022",
