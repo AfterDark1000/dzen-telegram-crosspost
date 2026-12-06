@@ -2882,8 +2882,11 @@
       "id": "microsoft-employee-ai-token-spend-20261119",
       "dzen_title": "Microsoft начала показывать сотрудникам, сколько они тратят на ИИ",
       "threads_text": "Microsoft показала сотрудникам РАСХОДЫ на ИИ\n\nПо данным компании, у тех, кто постоянно гоняет ИИ-агентов, токенов уходит до ста раз больше, чем у любителей обычного чата. Если один агент занят задачами всей команды, Microsoft советует назначить ему ответственного и дать свой бюджет.\n\nУ нейросети появился табель, только без обеда.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b137e162680b012bd6a0892",
+      "dzen_url": "https://dzen.ru/a/axN-FiaAsBK9agiS",
+      "threads_post_id": "17920075389500438"
     },
     {
       "id": "microsoft-foundry-autopilot-ai-employees-20261119",
