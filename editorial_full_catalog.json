@@ -21,6 +21,17 @@
       "excerpt": "Искусственный интеллект поселится прямо в компьютере пользователя и получит собственный чат в мессенджере. 2 декабря на конференции Blockchain Life в Дубае Павел Дуров* представил Dictator, ИИ-помощника для компьютеров Mac. Программа ищет информацию, работает с файлами, составляет напоминания, читает переписку и отправляет сообщения. Ей разрешено управлять и другими приложениями на компьютере, если пользователь предо"
     },
     {
+      "dzen_id": "6b13c0c52680b012bd6b8fdb",
+      "title": "Пока вы спите, он учится. Американцы придумали компьютер с персональной нейросетью",
+      "dzen_url": "https://dzen.ru/a/axPAxSaAsBK9a4_b",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-06T13:31:58+00:00",
+      "excerpt": "За $2000 покупателю предлагают искусственный интеллект, который будет каждую ночь изучать события его дня. 30 ноября американский стартап Deepshard открыл приём заказов на Truffle¹, компактный домашний компьютер со встроенным ИИ-помощником. Устройство подключается к аккаунтам пользователя, работает с перепиской и документами, напоминает о делах и самостоятельно предлагает помощь. Но главная его особенность заключаетс"
+    },
+    {
       "dzen_id": "6b13afbc2680b012bd6b29f5",
       "title": "От ответов на бытовые вопросы до физики элементарных частиц: чему хотят научить GigaChat?",
       "dzen_url": "https://dzen.ru/a/axOvvCaAsBK9ayn1",
@@ -6275,11 +6286,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 579,
-    "fully_titled_from_archived_public_feed": 524,
+    "total_cataloged_editorial_publications": 580,
+    "fully_titled_from_archived_public_feed": 525,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-06",
-  "coverage": "579 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "580 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
