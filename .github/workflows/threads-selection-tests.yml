@@ -1,0 +1,21 @@
+name: Threads selection tests
+on:
+  pull_request:
+    paths:
+      - 'threads_selection.py'
+      - 'threads_selection.json'
+      - 'threads_crosspost.py'
+      - 'test_threads_selection.py'
+      - '.github/workflows/threads-selection-tests.yml'
+permissions:
+  contents: read
+jobs:
+  selection:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest -v test_threads_selection
+      - run: python -m py_compile threads_crosspost.py threads_selection.py
