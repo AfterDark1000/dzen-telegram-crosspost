@@ -270,7 +270,7 @@ class RequiredImageTests(NormalPolicyRuntimeCase):
                  patch.object(bot, "load_queue", side_effect=lambda: ed.load_queue(queuepath)), \
                  patch.object(bot, "save_queue", side_effect=lambda q: ed.save_queue(q, queuepath)), \
                  patch.object(bot, "fetch_articles", new_callable=AsyncMock, return_value=[ARTICLE]), \
-                 patch.object(bot, "api", side_effect=fake_api), \
+                 patch.object(bot, "api", side_effect=fake_api) as api, \
                  patch.object(bot, "publish") as publish:
                 await bot.main()
                 self.policy_mock.assert_called_once()
