@@ -3670,6 +3670,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": true
+    },
+    {
+      "id": "ai-models-of-day-20261204-06",
+      "dzen_title": "Нейросети дня, 4–6 декабря 2026 г.: час аудио за шесть секунд, модель на 2,74 триллиона параметров и ещё 15 новинок",
+      "x_text": "17 новинок ИИ: MiniMax M4 на 2,74 трлн параметров, открытая Qwen4, FLUX 3.1 Image, модели Microsoft для управления Android и расшифровки речи, индийская EKA-1, европейская Prelude и другие. Большой обзор релизов начала декабря.",
+      "status": "approved",
+      "include_dzen_link": true,
+      "with_image": true
     }
   ]
 }
