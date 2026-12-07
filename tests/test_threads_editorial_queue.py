@@ -6,6 +6,8 @@ import unittest
 from unittest.mock import patch, AsyncMock
 import threads_editorial_queue as ed
 import threads_crosspost as bot
+from threads_selection import select_matches
+from datetime import datetime, timezone
 
 ARTICLE = {"id": "dzen-1001", "title": "OpenAI: модель X — вышла!", "text": "This text must NEVER be reposted as a teaser.",
            "url": "https://dzen.ru/a/test1001", "image": "", "date": 1792500000}
@@ -125,7 +127,18 @@ class EditorialQueueTests(unittest.TestCase):
             self.assertEqual(ed.load_queue(target), json.loads(original))
         self.assertEqual(source.read_bytes(), original)
 
-class RuntimeTests(unittest.IsolatedAsyncioTestCase):
+class NormalPolicyRuntimeCase(unittest.IsolatedAsyncioTestCase):
+    """Delivery tests use explicit normal policy, independent of live config/time."""
+    def setUp(self):
+        super().setUp()
+        policy = {"schema_version": 1, "mode": "normal",
+                  "resume_after": None, "plan": None}
+        now = datetime(2026, 12, 7, 3, 15, tzinfo=timezone.utc)
+        self.policy_mock = self.enterContext(patch.object(
+            bot, "apply_policy", side_effect=lambda matches: select_matches(matches, policy, now)))
+
+
+class RuntimeTests(NormalPolicyRuntimeCase):
     async def test_without_approval_no_threads_or_dzen_calls(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder)/"seen.json"
@@ -221,7 +234,7 @@ class RuntimeTests(unittest.IsolatedAsyncioTestCase):
                     await bot.main()
                 publish.assert_not_called()
 
-class RequiredImageTests(unittest.IsolatedAsyncioTestCase):
+class RequiredImageTests(NormalPolicyRuntimeCase):
     def test_require_image_flag_must_be_boolean(self):
         ed.validate_queue({"schema_version": 1, "items": [
             {**QUEUE["items"][0], "require_image": True}]})
@@ -260,6 +273,8 @@ class RequiredImageTests(unittest.IsolatedAsyncioTestCase):
                  patch.object(bot, "api", side_effect=fake_api), \
                  patch.object(bot, "publish") as publish:
                 await bot.main()
+                self.policy_mock.assert_called_once()
+                self.assertTrue(any(call.args[1] == "me/threads" for call in api.call_args_list))
                 publish.assert_not_called()
             self.assertEqual(ed.load_queue(queuepath)["items"][0]["status"], "approved")
             self.assertEqual(json.loads(seenpath.read_text()), [])
