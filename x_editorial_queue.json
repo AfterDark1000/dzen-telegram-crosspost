@@ -3846,6 +3846,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "icecat-openai-lawsuit-155m-20261202",
+      "dzen_title": "У ChatGPT обнаружилась привычка, которая может стоить OpenAI 155 миллионов евро",
+      "x_text": "Нидерландская Icecat требует от @OpenAI 155 млн евро. Компания утверждает, что @ChatGPTapp воспроизводит содержимое её коммерческой базы товаров, и требует удалить эти данные из модели. OpenAI обвинения отвергает.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
