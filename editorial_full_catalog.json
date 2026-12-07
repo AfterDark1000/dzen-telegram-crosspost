@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b14ac5b2680b012bd70fa19",
+      "title": "Беспилотники хотят отслеживать с помощью обычных вышек мобильной связи",
+      "dzen_url": "https://dzen.ru/a/axSsWyaAsBK9cPoZ",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-07T08:04:02+00:00",
+      "excerpt": "Чтобы обнаружить автомобиль, пешехода или летящий дрон, базовой станции не обязательно связываться с их электронными устройствами. 1 декабря NVIDIA представила платформу Aerial Sense, которая позволит использовать сети мобильной связи 5G, а в будущем и 6G, для обнаружения и отслеживания окружающих объектов. Принцип работы напоминает обычный радар. Радиоволны отражаются от машин, зданий и людей. По отражённому сигналу"
+    },
+    {
       "dzen_id": "6b149b5934e0bf79e4af0854",
       "title": "Дуров выпустил «Диктатора». Теперь нейросети можно поручить вести ваш Telegram",
       "dzen_url": "https://dzen.ru/a/axSbWTTgv3nkrwhU",
@@ -6352,11 +6363,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 586,
-    "fully_titled_from_archived_public_feed": 531,
+    "total_cataloged_editorial_publications": 587,
+    "fully_titled_from_archived_public_feed": 532,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-07",
-  "coverage": "586 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "587 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
