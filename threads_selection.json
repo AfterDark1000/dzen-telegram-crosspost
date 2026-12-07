@@ -2,5 +2,29 @@
   "schema_version": 1,
   "mode": "selective",
   "resume_after": null,
-  "plan": null
+  "plan": {
+    "date": "2026-12-07",
+    "slots": [
+      {
+        "hour": 8,
+        "id": "gtx-1660-super-dgx-spark-llama-cpp-20261201"
+      },
+      {
+        "hour": 11,
+        "id": "mistral-crashtral-car-crash-prediction-20261203"
+      },
+      {
+        "hour": 14,
+        "id": "gpt-62-astra-historical-drawings-1808-20261124"
+      },
+      {
+        "hour": 17,
+        "id": "eric-raymond-reposurgeon-gpt-62-sol-audit-20261127"
+      },
+      {
+        "hour": 20,
+        "id": "china-robot-companion-ethics-20261202"
+      }
+    ]
+  }
 }
