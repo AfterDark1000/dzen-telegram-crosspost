@@ -21,6 +21,17 @@
       "excerpt": "Искусственный интеллект поселится прямо в компьютере пользователя и получит собственный чат в мессенджере. 2 декабря на конференции Blockchain Life в Дубае Павел Дуров* представил Dictator, ИИ-помощника для компьютеров Mac. Программа ищет информацию, работает с файлами, составляет напоминания, читает переписку и отправляет сообщения. Ей разрешено управлять и другими приложениями на компьютере, если пользователь предо"
     },
     {
+      "dzen_id": "6b1489972680b012bd702a3f",
+      "title": "Энтузиаст изменил два параметра, и старая GTX 1660 Super оказалась быстрее суперкомпьютера NVIDIA",
+      "dzen_url": "https://dzen.ru/a/axSJlyaAsBK9cCo_",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-07T06:01:41+00:00",
+      "excerpt": "Семилетняя игровая видеокарта с 6 ГБ памяти обошла в генерации текста машину со 128 ГБ. 1 декабря разработчик под псевдонимом Caveman Tech опубликовал результаты экспериментов с GeForce GTX 1660 Super. На старой игровой видеокарте с 6 ГБ памяти он запустил нейросеть Llama 3.1 8B и сравнил полученные результаты с опубликованными тестами NVIDIA DGX Spark, специализированного компьютера для работы с искусственным интелл"
+    },
+    {
       "dzen_id": "6b1477d8da40f44389d0bf56",
       "title": "Как будет выглядеть машина после лобового удара? ИИ знает ответ уже через несколько секунд",
       "dzen_url": "https://dzen.ru/a/axR32NpA9EOJ0L9W",
@@ -6341,11 +6352,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 585,
-    "fully_titled_from_archived_public_feed": 530,
+    "total_cataloged_editorial_publications": 586,
+    "fully_titled_from_archived_public_feed": 531,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-07",
-  "coverage": "585 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "586 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
