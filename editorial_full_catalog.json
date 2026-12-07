@@ -21,6 +21,17 @@
       "excerpt": "Искусственный интеллект поселится прямо в компьютере пользователя и получит собственный чат в мессенджере. 2 декабря на конференции Blockchain Life в Дубае Павел Дуров* представил Dictator, ИИ-помощника для компьютеров Mac. Программа ищет информацию, работает с файлами, составляет напоминания, читает переписку и отправляет сообщения. Ей разрешено управлять и другими приложениями на компьютере, если пользователь предо"
     },
     {
+      "dzen_id": "6b146610da40f44389d08c86",
+      "title": "У Meta выбросы подскочили на 45%. Что стало с обещанием свести их к нулю?",
+      "dzen_url": "https://dzen.ru/a/axRmENpA9EOJ0IyG",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-07T03:01:38+00:00",
+      "excerpt": "Meta* рассчитывала достичь нулевых чистых выбросов к 2030 году, когда ещё не строила столько дата-центров под ИИ. Теперь компания пересматривает срок. Цель касалась всей цепочки: от заводов, где делают серверы, до электричества, на котором они работают. Чистые выбросы за 2025 год выросли с 8,2 до 11,8 млн тонн в пересчёте на CO₂. Основной прирост Meta относит к закупкам товаров, услуг и оборудования. У серверной есть"
+    },
+    {
       "dzen_id": "6b145508da40f44389d05f48",
       "title": "Китай предложил учёным обучать нейросети прямо в космосе",
       "dzen_url": "https://dzen.ru/a/axRVCNpA9EOJ0F9I",
@@ -6319,11 +6330,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 583,
-    "fully_titled_from_archived_public_feed": 528,
+    "total_cataloged_editorial_publications": 584,
+    "fully_titled_from_archived_public_feed": 529,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-07",
-  "coverage": "583 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "584 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
