@@ -4984,6 +4984,13 @@
       "dzen_id": "6af6931a500b72359578445d",
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "threads_post_id": "18144182137613085"
+    },
+    {
+      "id": "fateev-llm-asm-baremetal-qwen4-20261204",
+      "dzen_title": "Программист запустил нейросеть на видеокарте без Windows, Linux и драйверов NVIDIA",
+      "threads_text": "Программист Алексей Фатеев запустил нейросеть БЕЗ Windows, Linux и драйверов NVIDIA.\n\nQwen4 работает на RTX 3090, пишет приложения и меняет оформление собственной операционной среды.\n\nВ демонстрации ИИ переписывал код Space Invaders прямо во время игры, обновляя её без перезапуска.\n\nСистемный администратор поселился внутри системы. 👾",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
