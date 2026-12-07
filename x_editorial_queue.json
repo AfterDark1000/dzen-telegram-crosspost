@@ -3860,6 +3860,13 @@
       "x_text": "Нидерландская Icecat требует от @OpenAI 155 млн евро. Компания утверждает, что @ChatGPTapp воспроизводит содержимое её коммерческой базы товаров, и требует удалить эти данные из модели. OpenAI обвинения отвергает.",
       "status": "approved",
       "include_dzen_link": false
+    },
+    {
+      "id": "vibeos-claude-four-days-20261204",
+      "dzen_title": "Claude за четыре дня написал собственную операционную систему с графическим интерфейсом",
+      "x_text": "Claude Fable 5.2 руководила агентами Opus 5.5, которые за четыре дня написали vibeOS: 259 тысяч строк Rust, графический интерфейс, 42 программы и ядро размером 739 КиБ. Пока работает в QEMU. Код открыт: https://github.com/DimitriFourny/vibeOS",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
