@@ -112,8 +112,12 @@
       "id": "ai-everyday-task-limits-hfe-shellbench-20261124",
       "dzen_title": "Что умеет обычный человек, с чем до сих пор не справляются лучшие нейросети?",
       "x_text": "@GoogleDeepMind проверила нейросети на элементарных вопросах. GPT-6.2 Astra от @OpenAI набрала 97,8% за отдельные ответы и 92,4% за безошибочные серии. В ShellBench от @openclaw 79,5% попыток провалили условие о заборе ребёнка из школы.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b126f9e2680b012bd634a43",
+      "dzen_url": "https://dzen.ru/a/axJvniaAsBK9Y0pD",
+      "buffer_post_id": "6b15fb3ee73672f5f7d446b8",
+      "with_image": true
     },
     {
       "id": "ai-four-created-worlds-20261124",
