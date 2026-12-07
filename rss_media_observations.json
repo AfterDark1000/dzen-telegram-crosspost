@@ -82,11 +82,27 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/anthropic-metr-report-uk-parliament-20261127/cover.jpg",
+      "sha256": "b65222fad586dad46c59df323779aa126838d6446c5a030b559280b76b4fde2b",
+      "confirmed_at_utc": "2026-12-07T08:13:24Z",
+      "publication_url": "https://dzen.ru/a/axRDUjTgv3nkrg1B",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b14435234e0bf79e4ae0d41_6b144352670c6f3420c903a9/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/apple-cornell-fastframes-20261117/cover.jpg",
       "sha256": "42f7559b6552d1e978070f0f291071e6ee94a15d92e475596bcb84fc5314c265",
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
       "publication_url": "https://dzen.ru/a/aw2DQvrochAzdslO",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0d8342fae872103376c94e_6b0d834d93a1966d86b2a3cc/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/belfort-bel-0-encrypted-ai-inference-20261130/cover.jpg",
+      "sha256": "3780798f7bdedd8b52b0975ca18fae436c23b35a79932d87fcde43586e106574",
+      "confirmed_at_utc": "2026-12-07T08:13:24Z",
+      "publication_url": "https://dzen.ru/a/axQxkzTgv3nkrdnw",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b14319334e0bf79e4add9f0_6b143193a0e9c15ea2736d02/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -119,6 +135,14 @@
       "confirmed_at_utc": "2026-12-06T07:34:56Z",
       "publication_url": "https://dzen.ru/a/axNtECaAsBK9aaCD",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b136d102680b012bd69a083_6b136d11670c6f3420c8e6a5/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/china-chenguang-orbital-ai-platform-20261127/cover.jpg",
+      "sha256": "7ff6b1b0545dd555d25af475498b259fe8d004d2eb355525edaf268155f3db1b",
+      "confirmed_at_utc": "2026-12-07T08:13:24Z",
+      "publication_url": "https://dzen.ru/a/axRVCNpA9EOJ0F9I",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b145508da40f44389d05f48_6b145509d48ca10b64a3b141/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -159,6 +183,14 @@
       "confirmed_at_utc": "2026-12-06T07:34:56Z",
       "publication_url": "https://dzen.ru/a/axNbVMd-fTJL4REM",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b135b54c77e7d324be1110c_6b135b547b92a35b7f310c12/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/deepshard-truffle-home-ai-computer-20261130/cover.jpg",
+      "sha256": "bd411741925a2e236355c4e17a2f94359b14a20c903f0c8aab9ad889d5667381",
+      "confirmed_at_utc": "2026-12-07T08:13:24Z",
+      "publication_url": "https://dzen.ru/a/axPAxSaAsBK9a4_b",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b13c0c52680b012bd6b8fdb_6b13c0c57b92a35b7f311678/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -223,6 +255,14 @@
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
       "publication_url": "https://dzen.ru/a/axI6ocd-fTJL2dNZ",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b123aa1c77e7d324bd9d359_6b123aa1a422dc17e0fc38f5/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/meta-ai-data-centers-net-zero-20261119/cover.jpg",
+      "sha256": "d3efb661c55cbf8a0d9781d90f20245cf4259702145e461bf6dc69e9fbf96e62",
+      "confirmed_at_utc": "2026-12-07T08:13:24Z",
+      "publication_url": "https://dzen.ru/a/axRmENpA9EOJ0IyG",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b146610da40f44389d08c86_6b146610670c6f3420c907c6/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
