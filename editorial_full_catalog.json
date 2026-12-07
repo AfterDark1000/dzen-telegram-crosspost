@@ -21,6 +21,17 @@
       "excerpt": "Искусственный интеллект поселится прямо в компьютере пользователя и получит собственный чат в мессенджере. 2 декабря на конференции Blockchain Life в Дубае Павел Дуров* представил Dictator, ИИ-помощника для компьютеров Mac. Программа ищет информацию, работает с файлами, составляет напоминания, читает переписку и отправляет сообщения. Ей разрешено управлять и другими приложениями на компьютере, если пользователь предо"
     },
     {
+      "dzen_id": "6b145508da40f44389d05f48",
+      "title": "Китай предложил учёным обучать нейросети прямо в космосе",
+      "dzen_url": "https://dzen.ru/a/axRVCNpA9EOJ0F9I",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-07T02:02:10+00:00",
+      "excerpt": "Шесть нейросетей уже прошли испытания на высоте 700 километров над Землёй. 27 ноября Пекинский институт перспективных космических технологий открыл исследователям доступ к вычислительным мощностям спутника Chenguang-1 («Чэньгуан-1»). Аппарат массой около 400 килограммов запустили ещё 24 июля. За четыре месяца на орбите он прошёл 66 испытаний, в ходе которых инженеры проверили работу четырёх специализированных и двух"
+    },
+    {
       "dzen_id": "6b14435234e0bf79e4ae0d41",
       "title": "Anthropic вырезала часть отчёта о своих нейросетях. Теперь в дело вмешался британский парламент",
       "dzen_url": "https://dzen.ru/a/axRDUjTgv3nkrg1B",
@@ -6308,11 +6319,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 582,
-    "fully_titled_from_archived_public_feed": 527,
+    "total_cataloged_editorial_publications": 583,
+    "fully_titled_from_archived_public_feed": 528,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-06",
-  "coverage": "582 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-07",
+  "coverage": "583 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
