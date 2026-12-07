@@ -21,6 +21,17 @@
       "excerpt": "Новая нейросеть для смартфонов выдаёт до 30 токенов в секунду, довольствуясь тремя гигабайтами оперативной памяти. В очередном выпуске собрались 17 новинок: от гигантской китайской нейросети с триллионами параметров до небольших моделей для управления смартфонами и роботами. 3 декабря. Китайская MiniMax представила новую флагманскую нейросеть. При обработке каждого фрагмента текста задействуются 66 млрд параметров из"
     },
     {
+      "dzen_id": "6b14f34d2680b012bd729cd2",
+      "title": "Китай запретит роботам влюблять в себя людей",
+      "dzen_url": "https://dzen.ru/a/axTzTSaAsBK9cpzS",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-07T16:03:47+00:00",
+      "excerpt": "Роботов-компаньонов оснастят кнопкой отключения эмоций. 2 декабря Министерство промышленности и информационных технологий Китая представило проект стандарта этики для человекоподобных роботов. Документ запрещает роботам чрезмерно опекать владельцев и формировать у них эмоциональную зависимость. Роботы должны регулярно напоминать человеку, что перед ним машина, а перед интимным физическим контактом запрашивать согласи"
+    },
+    {
       "dzen_id": "6b14e18fc77e7d324be9b557",
       "title": "Историк годами искал автора рисунков 1808 года. Нейросеть нашла его за 22 минуты",
       "dzen_url": "https://dzen.ru/a/axThj8d-fTJL6bVX",
@@ -6407,11 +6418,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 591,
-    "fully_titled_from_archived_public_feed": 536,
+    "total_cataloged_editorial_publications": 592,
+    "fully_titled_from_archived_public_feed": 537,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-07",
-  "coverage": "591 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "592 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
