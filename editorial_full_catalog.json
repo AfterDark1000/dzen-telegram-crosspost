@@ -21,6 +21,17 @@
       "excerpt": "Новая нейросеть для смартфонов выдаёт до 30 токенов в секунду, довольствуясь тремя гигабайтами оперативной памяти. В очередном выпуске собрались 17 новинок: от гигантской китайской нейросети с триллионами параметров до небольших моделей для управления смартфонами и роботами. 3 декабря. Китайская MiniMax представила новую флагманскую нейросеть. При обработке каждого фрагмента текста задействуются 66 млрд параметров из"
     },
     {
+      "dzen_id": "6b14cfd2c77e7d324be951cc",
+      "title": "Легендарный программист исправил тысячу ошибок за 12 дней, не написав ни строчки кода",
+      "dzen_url": "https://dzen.ru/a/axTP0sd-fTJL6VHM",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-07T12:04:31+00:00",
+      "excerpt": "Даже 1500 автоматических тестов не помогли обнаружить столько ошибок, сколько нашла нейросеть. 27 ноября Эрик Реймонд, автор знаменитой книги «Собор и базар» об открытой разработке программного обеспечения, рассказал о своём двенадцатидневном марафоне с GPT-6.2 Sol. Началось всё с обычного сообщения об ошибке в программе Reposurgeon. Она предназначена для редактирования и переноса истории изменений программного кода"
+    },
+    {
       "dzen_id": "6b14be1434e0bf79e4af6f2a",
       "title": "Нейросеть разрешила женщине заплатить за квартиру позже. Через 11 дней её выселили",
       "dzen_url": "https://dzen.ru/a/axS-FDTgv3nkr28q",
@@ -6385,11 +6396,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 589,
-    "fully_titled_from_archived_public_feed": 534,
+    "total_cataloged_editorial_publications": 590,
+    "fully_titled_from_archived_public_feed": 535,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-07",
-  "coverage": "589 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "590 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
