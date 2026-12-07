@@ -3662,6 +3662,14 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "fateev-llm-asm-baremetal-qwen4-20261204",
+      "dzen_title": "Программист запустил нейросеть на видеокарте без Windows, Linux и драйверов NVIDIA",
+      "x_text": ".@superalesha запустил Qwen4 на RTX 3090 без Linux, CUDA и драйверов NVIDIA. Нейросеть пишет приложения на C и обновляет их прямо во время работы. Скорость генерации достигает 150 токенов/с. Код открыт.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": true
     }
   ]
 }
