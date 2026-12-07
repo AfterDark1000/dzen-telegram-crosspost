@@ -3867,6 +3867,13 @@
       "x_text": "Claude Fable 5.2 руководила агентами Opus 5.5, которые за четыре дня написали vibeOS: 259 тысяч строк Rust, графический интерфейс, 42 программы и ядро размером 739 КиБ. Пока работает в QEMU. Код открыт: https://github.com/DimitriFourny/vibeOS",
       "status": "approved",
       "include_dzen_link": false
+    },
+    {
+      "id": "openai-un-climate-complaint-20261203",
+      "dzen_title": "На OpenAI пожаловались в ООН, сравнив будущие выбросы компании с выбросами двух европейских стран",
+      "x_text": "@ClientEarth и Leitmotiv обратились в Совет ООН по правам человека с жалобой на @OpenAI. По их прогнозу, выбросы компании за 2026–2030 годы превысят годовые выбросы Норвегии и Ирландии вместе взятых.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
