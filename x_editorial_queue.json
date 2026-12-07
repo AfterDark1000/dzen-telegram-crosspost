@@ -2458,6 +2458,13 @@
       "include_dzen_link": false
     },
     {
+      "id": "multiverse-ash-compact-robot-model-20261204",
+      "dzen_title": "Мозг робота уменьшили на 60%, и он стал лучше справляться с заданиями",
+      "x_text": "В @multiversecompu уменьшили нейросеть для управления роботами почти на 60%. Ash обошла исходную модель в симуляторах и заработала даже на Raspberry Pi 5. На NVIDIA Jetson с 8 ГБ памяти она принимает около четырёх решений в секунду без облака.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "musk-baron-robots-orbital-ai-20261106",
       "dzen_title": "Маск: роботы будут впятеро продуктивнее людей, ИИ уйдёт в космос, а доходы вырастут",
       "x_text": "@elonmusk за один разговор расписал будущее: гуманоиды @Tesla пашут без выходных, @SpaceX отправляет ИИ-серверы на орбиту, а пропускная способность Starlink вырастет в 100 раз. И людям обещан высокий доход. Осталось всё это построить. 🚀",
@@ -3874,13 +3881,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "multiverse-ash-compact-robot-model-20261204",
-      "dzen_title": "Мозг робота уменьшили на 60%, и он стал лучше справляться с заданиями",
-      "x_text": "В @multiversecompu уменьшили нейросеть для управления роботами почти на 60%. Ash обошла исходную модель в симуляторах и заработала даже на Raspberry Pi 5. На NVIDIA Jetson с 8 ГБ памяти она принимает около четырёх решений в секунду без облака.",
-      "status": "approved",
-      "include_dzen_link": false
     }
   ]
 }
