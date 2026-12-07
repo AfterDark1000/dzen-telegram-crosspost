@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1796559493
+    "verified_at": 1796645879
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -761,8 +761,12 @@
       "id": "canada-government-ai-cyberattack-20261130",
       "dzen_title": "Канада готовится отключать государственные сайты после хакерских атак с применением ИИ",
       "x_text": "Канада сообщила о взломе государственных сетей с предполагаемым применением ИИ. Пострадали 125 тыс. документов и 4600 человек и организаций. @TBS_Canada предупреждает о возможных отключениях государственных онлайн-сервисов.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b1348d834e0bf79e4ab4b28",
+      "dzen_url": "https://dzen.ru/a/axNI2DTgv3nkq0so",
+      "buffer_post_id": "6b16a3fd754e8a696a3d9743",
+      "with_image": false
     },
     {
       "id": "canva-ai-controls-opt-out-20261119",
