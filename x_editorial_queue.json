@@ -3184,6 +3184,13 @@
       "include_dzen_link": false
     },
     {
+      "id": "perplexity-pipedream-cyberattack-20261204",
+      "dzen_title": "Perplexity отключает функции своего ИИ-агента после хакерской атаки",
+      "x_text": "@perplexity_ai отключила часть подключений своего агента Computer после взлома Pipedream. Похищенные ключи уже использовались злоумышленниками. Pipedream подозревает применение ИИ-агентов при атаке и сама использует нейросети для поиска уязвимостей.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "perplexity-teammates-ai-agents-20261104",
       "dzen_title": "Perplexity запустила Teammates: личные ИИ-агенты теперь работают командой",
       "x_text": "@perplexity_ai запустила Teammates: ИИ-агентам можно поручить постоянную работу. Они помнят задачи, передают дела друг другу и могут писать коллегам в Slack. Пока только веб и Max за $200/мес. Должностные инструкции пишете вы — работники уже виртуальные.",
@@ -4000,13 +4007,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "perplexity-pipedream-cyberattack-20261204",
-      "dzen_title": "Perplexity отключает функции своего ИИ-агента после хакерской атаки",
-      "x_text": "@perplexity_ai отключила часть подключений своего агента Computer после взлома Pipedream. Похищенные ключи уже использовались злоумышленниками. Pipedream подозревает применение ИИ-агентов при атаке и сама использует нейросети для поиска уязвимостей.",
-      "status": "approved",
-      "include_dzen_link": false
     }
   ]
 }
