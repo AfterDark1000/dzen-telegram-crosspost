@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1796645879
+    "verified_at": 1796732281
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -1212,8 +1212,12 @@
       "id": "deepshard-truffle-home-ai-computer-20261130",
       "dzen_title": "Пока вы спите, он учится. Американцы придумали компьютер с персональной нейросетью",
       "x_text": "@itsalltruffles открыла предзаказы на домашний ИИ-компьютер за $1999. Днём он помогает владельцу, ночью дообучает нейросеть на его данных. 128 ГБ памяти, среднее потребление 60 Вт. Первые поставки в январе.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b13c0c52680b012bd6b8fdb",
+      "dzen_url": "https://dzen.ru/a/axPAxSaAsBK9a4_b",
+      "buffer_post_id": "6b17f58164c225a48723350d",
+      "with_image": false
     },
     {
       "id": "diffuspace-clover-35b-a3b-preview-20261030",
