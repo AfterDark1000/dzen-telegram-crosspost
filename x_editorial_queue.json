@@ -3896,6 +3896,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "openai-claude-poincare-four-sphere-20261208",
+      "dzen_title": "Две нейросети опровергли математическую гипотезу, связанную с открытием Перельмана",
+      "x_text": "ИИ от @OpenAI и Claude от @AnthropicAI представили разные решения одной задачи: опровержение гладкой четырёхмерной гипотезы Пуанкаре. 8 декабря математик MIT подтвердил успешную компьютерную проверку обоих доказательств в Lean.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
