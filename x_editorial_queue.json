@@ -1223,6 +1223,14 @@
       "with_image": false
     },
     {
+      "id": "discovery-loop-rsi-bench-20261202",
+      "dzen_title": "Учёные получили $1,2 млрд на создание ИИ, который будет совершенствовать сам себя",
+      "x_text": "Стартап @DiscoLoopAI под руководством @JeffDean привлёк $1,2 млрд на автоматизацию научных исследований. Команда уже провела 5000 циклов улучшения моделей и инфраструктуры. Среди инвесторов — бывшие коллеги и сама Alphabet.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
+    },
+    {
       "id": "disney-adobe-firefly-foundry-alliance-20261109",
       "dzen_title": "Микки-Мауса доверили нейросети: Disney расширяет союз с Adobe",
       "x_text": "@Disney и @Adobe заключили многолетний союз по ИИ. Firefly Foundry настраивают под персонажей и стиль Disney: в Imagineering уже превращают эскизы в концепт-арт парков. Дальше — инструменты для спецэффектов киностудии и ESPN. Модели — для внутренних команд.",
@@ -1885,6 +1893,13 @@
       "dzen_url": "https://dzen.ru/a/avw8p4eZQliBpisF",
       "buffer_post_id": "6afc8c617a7b613f1692eb59",
       "with_image": false
+    },
+    {
+      "id": "gtx-1080-ti-local-ai-benchmark-20261205",
+      "dzen_title": "Программист устроил соревнование 12 нейросетей на девятилетней видеокарте",
+      "x_text": "Разработчик протестировал 12 локальных нейросетей на GTX 1080 Ti 2017 года.\n\nQwen4 — 91%, GigaChat4 — 90%. Китайской модели доверили программирование, российской — написание текстов.\n\nКод тестирования опубликован на GitHub.",
+      "status": "approved",
+      "include_dzen_link": false
     },
     {
       "id": "gtx-1660-super-dgx-spark-llama-cpp-20261201",
@@ -3963,14 +3978,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "discovery-loop-rsi-bench-20261202",
-      "dzen_title": "Учёные получили $1,2 млрд на создание ИИ, который будет совершенствовать сам себя",
-      "x_text": "Стартап @DiscoLoopAI под руководством @JeffDean привлёк $1,2 млрд на автоматизацию научных исследований. Команда уже провела 5000 циклов улучшения моделей и инфраструктуры. Среди инвесторов — бывшие коллеги и сама Alphabet.",
-      "status": "approved",
-      "include_dzen_link": false,
-      "with_image": false
     }
   ]
 }
