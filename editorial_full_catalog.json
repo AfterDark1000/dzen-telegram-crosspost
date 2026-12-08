@@ -21,6 +21,17 @@
       "excerpt": "Круглосуточное наблюдение за происходящим через видеокамеру при помощи искусственного интеллекта может обойтись всего в 4,80 доллара в сутки. После 17 новинок предыдущего выпуска разработчики подкинули нам ещё несколько поводов удивиться..."
     },
     {
+      "dzen_id": "6b1772c32680b012bd81c508",
+      "title": "Apple обвинила OpenAI в краже 481 коммерческого секрета",
+      "dzen_url": "https://dzen.ru/a/axdywyaAsBK9gcUI",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-08T17:31:20+00:00",
+      "excerpt": "Бывший руководитель разработки iPhone и Apple Watch, по утверждению Apple, перед увольнением скопировал на личный ноутбук десятки тысяч конфиденциальных файлов и всю рабочую переписку. 1 декабря Apple подала обновлённый иск против OpenAI, её подразделения io Products и двух бывших сотрудников..."
+    },
+    {
       "dzen_id": "6b1761052680b012bd8159a3",
       "title": "Британские киберспецы проверили, насколько трудно нейросетям OpenAI взломать систему, которую готовили пять месяцев",
       "dzen_url": "https://dzen.ru/a/axdhBSaAsBK9gVmj",
@@ -6506,11 +6517,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 600,
-    "fully_titled_from_archived_public_feed": 545,
+    "total_cataloged_editorial_publications": 601,
+    "fully_titled_from_archived_public_feed": 546,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-08",
-  "coverage": "600 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "601 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
