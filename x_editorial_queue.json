@@ -3910,6 +3910,14 @@
       "x_text": "Claude от @AnthropicAI, GPT от @OpenAI и Gemini от @GoogleDeepMind получили $15 000 на запуск 15 предприятий. За 77 часов все ушли в минус. Победила GPT-6.2 Astra, которая ничего не продала, но потеряла меньше конкурентов.",
       "status": "approved",
       "include_dzen_link": false
+    },
+    {
+      "id": "youtube-ai-music-payouts-20261204",
+      "dzen_title": "YouTube перестаёт платить за песни нейросетей",
+      "x_text": "@YouTube и @YouTubeMusic исключают полностью сгенерированные песни из выплат за подписки. Доходы от рекламы сохраняются при соблюдении правил. Также запускается поиск ИИ-имитаций вокала: артист сможет потребовать удаления записи.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
