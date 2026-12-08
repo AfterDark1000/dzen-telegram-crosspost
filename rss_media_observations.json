@@ -162,6 +162,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/china-robot-companion-ethics-20261202/cover.jpg",
+      "sha256": "41767cd5eff42c3433a8b928c34be6a2adf3073b0dafc0f55aa5e81a1885e45f",
+      "confirmed_at_utc": "2026-12-08T18:28:42Z",
+      "publication_url": "https://dzen.ru/a/axTzTSaAsBK9cpzS",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b14f34d2680b012bd729cd2_6b14f34d7b92a35b7f313778/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/china-telecom-xing4-huawei-20261126/cover.jpg",
       "sha256": "54dfe90ae06de8a63f19baaa776cb8461fa57f745d7a2a68f4fc216d18b0a25d",
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
@@ -223,6 +231,14 @@
       "confirmed_at_utc": "2026-12-08T02:01:23Z",
       "publication_url": "https://dzen.ru/a/axTP0sd-fTJL6VHM",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b14cfd2c77e7d324be951cc_6b14cfd2a0e9c15ea27378e9/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/fateev-llm-asm-baremetal-qwen4-20261204/cover.jpg",
+      "sha256": "f5ffe52a0136cafb4bd9ae9f4ef4aa8007233b7cdbe65d640b37392aaf422911",
+      "confirmed_at_utc": "2026-12-08T18:28:42Z",
+      "publication_url": "https://dzen.ru/a/axbpyiaAsBK9fp63",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b16e9ca2680b012bd7e9eb7_6b16e9cb7b92a35b7f318c0e/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
