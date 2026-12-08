@@ -5315,6 +5315,13 @@
       "dzen_id": "6af6931a500b72359578445d",
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "threads_post_id": "18144182137613085"
+    },
+    {
+      "id": "perplexity-pipedream-cyberattack-20261204",
+      "dzen_title": "Perplexity отключает функции своего ИИ-агента после хакерской атаки",
+      "threads_text": "ИИ-агенты остались без части рабочих инструментов после ВЗЛОМА платформы Pipedream.\n\nЗлоумышленники похитили ключи доступа к сторонним сервисам. Perplexity пришлось отключить связанные с Pipedream подключения своего агента Computer.\n\nСудя по характеру атаки, взломщики тоже могли использовать ИИ-агентов. Теперь Pipedream применяет нейросети для поиска уязвимостей.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
