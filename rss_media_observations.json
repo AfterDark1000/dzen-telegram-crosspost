@@ -50,6 +50,22 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ai-models-of-day-20261204-06/cover.jpg",
+      "sha256": "ea973488a19f15f04b11504d423231c739e6421c3c7f255bdb71f5d3e8ebd475",
+      "confirmed_at_utc": "2026-12-08T02:01:23Z",
+      "publication_url": "https://dzen.ru/a/axZn7TTgv3nktEVE",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1667ed34e0bf79e4b44544_6b1667ed20b7d6526f79f05b/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/ai-olivia-rent-eviction-raleigh-20261119/cover.jpg",
+      "sha256": "28fa743f51cb6ad82aca246628b8fe23c20148470b4fa5c822206740178a73ad",
+      "confirmed_at_utc": "2026-12-08T02:01:23Z",
+      "publication_url": "https://dzen.ru/a/axS-FDTgv3nkr28q",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b14be1434e0bf79e4af6f2a_6b14be157b92a35b7f313322/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-skin-cancer-apps-accuracy-study-20261201/cover.jpg",
       "sha256": "6ba97ca9c651d3c7324fd85c5771b4792761dccb4508ac027b5691a9adade844",
       "confirmed_at_utc": "2026-12-06T20:32:42Z",
@@ -202,6 +218,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/eric-raymond-reposurgeon-gpt-62-sol-audit-20261127/cover.jpg",
+      "sha256": "afa7e45716dc2df8ab949cf93528166c82dde627296e66112beba281bdcd12a1",
+      "confirmed_at_utc": "2026-12-08T02:01:23Z",
+      "publication_url": "https://dzen.ru/a/axTP0sd-fTJL6VHM",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b14cfd2c77e7d324be951cc_6b14cfd2a0e9c15ea27378e9/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/gallup-youth-ai-friendship-20261117/cover.jpg",
       "sha256": "1bf741cbc745bc4c00ec627b24cf27c347d04a33387a1475c02b667671760fb9",
       "confirmed_at_utc": "2026-12-01T02:04:57Z",
@@ -223,6 +247,22 @@
       "confirmed_at_utc": "2026-12-06T07:34:56Z",
       "publication_url": "https://dzen.ru/a/axMYizTgv3nkqsAK",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b13188b34e0bf79e4aac00a_6b13188b670c6f3420c8e1d0/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/gpt-62-astra-historical-drawings-1808-20261124/cover.jpg",
+      "sha256": "1cb1c34c3411e4e2ab10d416ae4d7a950b0f71fdd82b82da2ca6e02578a806f0",
+      "confirmed_at_utc": "2026-12-08T02:01:23Z",
+      "publication_url": "https://dzen.ru/a/axThj8d-fTJL6bVX",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b14e18fc77e7d324be9b557_6b14e18f87851a5c7de369c6/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/gtx-1660-super-dgx-spark-llama-cpp-20261201/cover.jpg",
+      "sha256": "40eae0035aeb02eea86a9e1e5a02351a7b5d345b23c97ad3e099941b5ad23e54",
+      "confirmed_at_utc": "2026-12-08T02:01:23Z",
+      "publication_url": "https://dzen.ru/a/axSJlyaAsBK9cCo_",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1489972680b012bd702a3f_6b148997a0e9c15ea2737531/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -287,6 +327,22 @@
       "confirmed_at_utc": "2026-12-06T20:32:42Z",
       "publication_url": "https://dzen.ru/a/axN-FiaAsBK9agiS",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b137e162680b012bd6a0892_6b137e16d48ca10b64a392a4/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/mistral-crashtral-car-crash-prediction-20261203/cover.jpg",
+      "sha256": "66e41e2a58219590149935d9a80502ea77c344e88f5d383ff6b71662811666d3",
+      "confirmed_at_utc": "2026-12-08T02:01:23Z",
+      "publication_url": "https://dzen.ru/a/axR32NpA9EOJ0L9W",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1477d8da40f44389d0bf56_6b1477d8d48ca10b64a3b3c2/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/nvidia-aerial-sense-cellular-drone-tracking-20261201/cover.jpg",
+      "sha256": "a68498337c506fe340cc3e88a060943c59d80a54be61a39e8d6152817cf81f22",
+      "confirmed_at_utc": "2026-12-08T02:01:23Z",
+      "publication_url": "https://dzen.ru/a/axSsWyaAsBK9cPoZ",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b14ac5b2680b012bd70fa19_6b14ac5ba0e9c15ea273769e/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
