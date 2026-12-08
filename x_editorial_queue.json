@@ -3093,6 +3093,14 @@
       "with_image": true
     },
     {
+      "id": "openai-spacex-grok-build-20261202",
+      "dzen_title": "OpenAI передумала лишать компанию Маска своих нейросетей",
+      "x_text": "@OpenAI и @SpaceX договорились сохранить GPT в @Build (бывшем Cursor). Более того, программистам станут доступны Astra и Sol 6.2. Ещё в августе OpenAI собиралась прекратить сотрудничество с редактором после его покупки Маском.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
+    },
+    {
       "id": "openai-un-climate-complaint-20261203",
       "dzen_title": "На OpenAI пожаловались в ООН, сравнив будущие выбросы компании с выбросами двух европейских стран",
       "x_text": "@ClientEarth и Leitmotiv обратились в Совет ООН по правам человека с жалобой на @OpenAI. По их прогнозу, выбросы компании за 2026–2030 годы превысят годовые выбросы Норвегии и Ирландии вместе взятых.",
@@ -3948,14 +3956,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "openai-spacex-grok-build-20261202",
-      "dzen_title": "OpenAI передумала лишать компанию Маска своих нейросетей",
-      "x_text": "@OpenAI и @SpaceX договорились сохранить GPT в @Build (бывшем Cursor). Более того, программистам станут доступны Astra и Sol 6.2. Ещё в августе OpenAI собиралась прекратить сотрудничество с редактором после его покупки Маском.",
-      "status": "approved",
-      "include_dzen_link": false,
-      "with_image": false
     }
   ]
 }
