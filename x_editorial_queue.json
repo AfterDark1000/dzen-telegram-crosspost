@@ -4011,6 +4011,14 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "claude-abueloos-grandparents-smartphone-20261206",
+      "dzen_title": "Нейросеть помогла внуку решить извечную проблему пожилых владельцев смартфонов",
+      "x_text": "Пользователь @WormWoodMotorCO с помощью @claudeai переделал Xiaomi для бабушки и дедушки. Теперь его проект AbueloOS открыт для всех: крупные кнопки, напоминания о лекарствах и дистанционная настройка смартфона родственниками. Код доступен бесплатно.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
