@@ -2432,6 +2432,13 @@
       "with_image": false
     },
     {
+      "id": "microsoft-usb4-rdma-local-ai-20261204",
+      "dzen_title": "Microsoft предложила запускать огромные нейросети на нескольких компьютерах, соединённых USB-кабелями",
+      "x_text": "Microsoft открыла тестовый доступ к RDMA over USB4. Несколько ПК теперь могут запускать одну большую нейросеть, объединяя память и вычислительные ресурсы.\n\nТри мини-ПК с AMD Ryzen AI Max+ запустили Qwen на 235 млрд параметров.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "ming-image-02-design-20261126",
       "dzen_title": "Китайский ИИ для дизайна обошёл FLUX и Qwen",
       "x_text": "Команда @TheInclusionAI (@AntLingAGI) открыла Ming-Image-0.2-Design. Модель для рекламных баннеров, макетов сайтов и интерьеров заняла первое место среди открытых генераторов изображений в Artificial Analysis. Лицензия MIT.",
