@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1796732281
+    "verified_at": 1796818677
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -237,8 +237,12 @@
       "id": "ai-olivia-rent-eviction-raleigh-20261119",
       "dzen_title": "Нейросеть разрешила женщине заплатить за квартиру позже. Через 11 дней её выселили",
       "x_text": "ИИ-помощник арендодателя разрешил американке погасить долг за квартиру 30 ноября. Уже 19 ноября её выселили. Сотрудник сослался на ошибку ИИ, администрация — на ранее вынесенное судебное решение. В письмах даже не было указано, что их написала нейросеть.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b14be1434e0bf79e4af6f2a",
+      "dzen_url": "https://dzen.ru/a/axS-FDTgv3nkr28q",
+      "buffer_post_id": "6b1946fa3f0e5576325b1308",
+      "with_image": false
     },
     {
       "id": "ai-pharma-drug-discovery-20261120",
