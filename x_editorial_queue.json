@@ -4100,6 +4100,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "github-copilot-fusion-20261207",
+      "dzen_title": "GitHub обошёл Claude Code благодаря одной хитрости",
+      "x_text": "Зачем поручать всё одной нейросети?\n\nCopilot Fusion от @github распределяет работу между моделями. В рейтинге Artificial Analysis он обошёл Claude Code с Opus 5.5 Max от @AnthropicAI, затратив $4,13 на задание вместо $12,61.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
