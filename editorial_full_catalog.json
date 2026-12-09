@@ -21,6 +21,17 @@
       "excerpt": "Будущие поколения нейросетей помогут человечеству построить космические лифты и создать нанороботов, считает глава OpenAI. В интервью подкасту The a16z Show от 6 декабря Сэм Альтман признался, что ему становится всё труднее прогнозировать будущее. В 2000 году можно было довольно точно предсказать, каким будет 2020-й, а сейчас я не чувствую, что могу уверенно прогнозировать даже 2029 год. Технологической сингулярность"
     },
     {
+      "dzen_id": "6b187e53c77e7d324bff5c63",
+      "title": "Родители школьников подали в суд на Google, но не хотят от неё денег",
+      "dzen_url": "https://dzen.ru/a/axh-U8d-fTJL_1xj",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-09T11:02:23+00:00",
+      "excerpt": "Истцы хотят лишить искусственный интеллект доступа к школьникам. 1 декабря в федеральный суд Восточного округа Техаса поступил коллективный иск против Google, её материнской компании Alphabet и разработчика нейросетей DeepMind. В документе на 146 страницах родители обвиняют Google в том, что компания внедряет Gemini в школьные программы без возможности полноценного отказа от искусственного интеллекта. По утверждению"
+    },
+    {
       "dzen_id": "6b186c95c77e7d324bfeeedc",
       "title": "Девять техногигантов предупредили о новой угрозе для интернета",
       "dzen_url": "https://dzen.ru/a/axhslcd-fTJL_u7c",
@@ -6583,11 +6594,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 607,
-    "fully_titled_from_archived_public_feed": 552,
+    "total_cataloged_editorial_publications": 608,
+    "fully_titled_from_archived_public_feed": 553,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-09",
-  "coverage": "607 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "608 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
