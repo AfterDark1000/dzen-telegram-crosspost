@@ -32,6 +32,17 @@
       "excerpt": "В Лас-Вегасе пассажиры уже ездят на роботакси по цене обычного такси. 2 декабря подконтрольная Hyundai Motor Group компания Motional запустила коммерческие поездки на полностью беспилотных электрических кроссоверах IONIQ 5 через приложение Uber..."
     },
     {
+      "dzen_id": "6b18463b34e0bf79e4ba353f",
+      "title": "Запрет на виртуальное раздевание людей в Европе столкнулся с проблемой уже в первый день",
+      "dzen_url": "https://dzen.ru/a/axhGOzTgv3nkujU_",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-09T07:00:31+00:00",
+      "excerpt": "9 из 10 самых посещаемых сервисов такого рода оставались доступны жителям Германии и Италии. 2 декабря в Евросоюзе вступили в действие поправки к закону об искусственном интеллекте (AI Act). Под запрет..."
+    },
+    {
       "dzen_id": "6b17b1eb2680b012bd834b81",
       "title": "Нейросети дня, 7–8 декабря 2026 г.: 45 секунд кино за один запрос, бесконечная память и ещё семь новинок",
       "dzen_url": "https://dzen.ru/a/axex6yaAsBK9g0uB",
@@ -6561,11 +6572,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 605,
-    "fully_titled_from_archived_public_feed": 550,
+    "total_cataloged_editorial_publications": 606,
+    "fully_titled_from_archived_public_feed": 551,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-09",
-  "coverage": "605 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "606 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
