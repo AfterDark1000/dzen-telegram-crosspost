@@ -4107,6 +4107,13 @@
       "x_text": "Зачем поручать всё одной нейросети?\n\nCopilot Fusion от @github распределяет работу между моделями. В рейтинге Artificial Analysis он обошёл Claude Code с Opus 5.5 Max от @AnthropicAI, затратив $4,13 на задание вместо $12,61.",
       "status": "approved",
       "include_dzen_link": false
+    },
+    {
+      "id": "claude-quickbooks-accounting-20261208",
+      "dzen_title": "Милый бухгалтер? 85 тысяч компаний доверили Claude свои финансы",
+      "x_text": "@AnthropicAI подключила @claudeai к бухгалтерской книге QuickBooks. Нейросеть сверяет банковские операции, распределяет расходы и готовит финансовые записи. Интеграцию уже опробовали более 85 тысяч предприятий.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
