@@ -21,6 +21,17 @@
       "excerpt": "Будущие поколения нейросетей помогут человечеству построить космические лифты и создать нанороботов, считает глава OpenAI. В интервью подкасту The a16z Show от 6 декабря Сэм Альтман признался, что ему становится всё труднее прогнозировать будущее. В 2000 году можно было довольно точно предсказать, каким будет 2020-й, а сейчас я не чувствую, что могу уверенно прогнозировать даже 2029 год. Технологической сингулярность"
     },
     {
+      "dzen_id": "6b188f6fda40f44389dce21d",
+      "title": "На OpenAI пожаловались в ООН, сравнив будущие выбросы компании с выбросами двух европейских стран",
+      "dzen_url": "https://dzen.ru/a/axiPb9pA9EOJ3OId",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-09T13:03:35+00:00",
+      "excerpt": "Претензии к создателям ChatGPT уместились на 91 странице. 3 декабря международная экологическая организация ClientEarth и нидерландский аналитический центр Leitmotiv объявили об обращении к экспертам Совета ООН по правам человека. По их расчётам, с 2026 по 2030 год деятельность OpenAI может привести к выбросам 115,78 миллиона тонн парниковых газов в пересчёте на углекислый газ. Это больше, чем Норвегия и Ирландия вме"
+    },
+    {
       "dzen_id": "6b187e53c77e7d324bff5c63",
       "title": "Родители школьников подали в суд на Google, но не хотят от неё денег",
       "dzen_url": "https://dzen.ru/a/axh-U8d-fTJL_1xj",
@@ -6594,11 +6605,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 608,
-    "fully_titled_from_archived_public_feed": 553,
+    "total_cataloged_editorial_publications": 609,
+    "fully_titled_from_archived_public_feed": 554,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-09",
-  "coverage": "608 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "609 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
