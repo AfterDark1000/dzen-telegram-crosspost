@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1853bcc77e7d324bfe644e",
+      "title": "Uber выпустил на дороги такси без водителей, но есть нюанс",
+      "dzen_url": "https://dzen.ru/a/axhTvMd-fTJL_mRO",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-09T03:31:26+00:00",
+      "excerpt": "В Лас-Вегасе пассажиры уже ездят на роботакси по цене обычного такси. 2 декабря подконтрольная Hyundai Motor Group компания Motional запустила коммерческие поездки на полностью беспилотных электрических кроссоверах IONIQ 5 через приложение Uber..."
+    },
+    {
       "dzen_id": "6b17b1eb2680b012bd834b81",
       "title": "Нейросети дня, 7–8 декабря 2026 г.: 45 секунд кино за один запрос, бесконечная память и ещё семь новинок",
       "dzen_url": "https://dzen.ru/a/axex6yaAsBK9g0uB",
@@ -6528,11 +6539,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 602,
-    "fully_titled_from_archived_public_feed": 547,
+    "total_cataloged_editorial_publications": 603,
+    "fully_titled_from_archived_public_feed": 548,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-09",
-  "coverage": "602 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "603 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
