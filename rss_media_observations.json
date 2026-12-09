@@ -58,6 +58,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ai-models-of-day-20261207-08/cover.jpg",
+      "sha256": "fdd0a38eb33a5f32ef639d888ecd48f0f87856761b54ee62cd0946492f0827f1",
+      "confirmed_at_utc": "2026-12-09T11:24:12Z",
+      "publication_url": "https://dzen.ru/a/axex6yaAsBK9g0uB",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b17b1eb2680b012bd834b81_6b17b1ebd48ca10b64a426c2/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-olivia-rent-eviction-raleigh-20261119/cover.jpg",
       "sha256": "28fa743f51cb6ad82aca246628b8fe23c20148470b4fa5c822206740178a73ad",
       "confirmed_at_utc": "2026-12-08T02:01:23Z",
@@ -111,6 +119,14 @@
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
       "publication_url": "https://dzen.ru/a/aw2DQvrochAzdslO",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0d8342fae872103376c94e_6b0d834d93a1966d86b2a3cc/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/apple-openai-481-trade-secrets-20261201/cover.jpg",
+      "sha256": "ef2a5fa47fd7597d937ec3e62ca4916a5ffbe07f38608eaffe4f714bc81fe0ea",
+      "confirmed_at_utc": "2026-12-09T11:24:12Z",
+      "publication_url": "https://dzen.ru/a/axdywyaAsBK9gcUI",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1772c32680b012bd81c508_6b1772c3a0e9c15ea273df1c/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -242,6 +258,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/frontiercs-2-ai-research-code-20261202/cover.jpg",
+      "sha256": "a1d0d99c5a43456dd585f2eb4aa15a8646c5828e99a41dde590723d0499d2cfb",
+      "confirmed_at_utc": "2026-12-09T11:24:12Z",
+      "publication_url": "https://dzen.ru/a/axcMkMd-fTJL9qBe",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b170c90c77e7d324bf6a05e_6b170c919d327f0eb048d714/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/gallup-youth-ai-friendship-20261117/cover.jpg",
       "sha256": "1bf741cbc745bc4c00ec627b24cf27c347d04a33387a1475c02b667671760fb9",
       "confirmed_at_utc": "2026-12-01T02:04:57Z",
@@ -255,6 +279,14 @@
       "confirmed_at_utc": "2026-12-06T20:32:42Z",
       "publication_url": "https://dzen.ru/a/axOvvCaAsBK9ayn1",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b13afbc2680b012bd6b29f5_6b13afbc87851a5c7de34795/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/google-cellgemma-cancer-immunotherapy-20261201/cover.jpg",
+      "sha256": "142f1568d62870cd9aa6a57111e39efd6b2a0f2bb3cf7843ba4eb0179dc746ba",
+      "confirmed_at_utc": "2026-12-09T11:24:12Z",
+      "publication_url": "https://dzen.ru/a/axdPRdpA9EOJ2RIC",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b174f45da40f44389d91202_6b174f45a0e9c15ea273dc71/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -279,6 +311,14 @@
       "confirmed_at_utc": "2026-12-08T02:01:23Z",
       "publication_url": "https://dzen.ru/a/axSJlyaAsBK9cCo_",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1489972680b012bd702a3f_6b148997a0e9c15ea2737531/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/kimm-robot-blood-draw-20261202/cover.jpg",
+      "sha256": "1704bf32dcd17fa7659ac18544391d14f510c163a805c7260faa0b1c3d99ef17",
+      "confirmed_at_utc": "2026-12-09T11:24:12Z",
+      "publication_url": "https://dzen.ru/a/axcXNCaAsBK9f6Ck",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1717342680b012bd7fa0a4_6b171734a0e9c15ea273d938/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -362,11 +402,27 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/nvidia-spacex-kyber-galaxy-20261201/cover.jpg",
+      "sha256": "19f8278c3b1e4ed3aaeebbbdda131d0522ed84df5a7a6b2675a7ffbb932c7d4e",
+      "confirmed_at_utc": "2026-12-09T11:24:12Z",
+      "publication_url": "https://dzen.ru/a/axcsgCaAsBK9gCP0",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b172c802680b012bd8023f4_6b172c809450671536b42aa1/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/openai-apple-trade-secrets-countersuit-20261127/cover.jpg",
       "sha256": "a29a08e8baf18c17bde4dbe4415d51e8b8fbc76bef1134689f9aac6cb7d61eef",
       "confirmed_at_utc": "2026-12-04T07:57:55Z",
       "publication_url": "https://dzen.ru/a/aw6p3yaAsBK9S9Y1",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0ea9df2680b012bd4bd635_6b0ea9dfd48ca10b64a2a69a/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/openai-astra-aisi-zero-energy-20261201/cover.jpg",
+      "sha256": "61f64b2e745fdd2c23249c13f7eebcb11a6d79777b99800782bb428eb8d29e6d",
+      "confirmed_at_utc": "2026-12-09T11:24:12Z",
+      "publication_url": "https://dzen.ru/a/axdhBSaAsBK9gVmj",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1761052680b012bd8159a3_6b176105670c6f3420c96ed4/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -399,6 +455,14 @@
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
       "publication_url": "https://dzen.ru/a/axHYLSaAsBK9X9Aw",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b11d82d2680b012bd5fd030_6b11d82da422dc17e0fc31a0/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/sber-kandinsky-wm-1-5-20261202/cover.jpg",
+      "sha256": "dfb233facea060f45177d764ca7e7f736cb88739beab2ed30f352539c0df1dec",
+      "confirmed_at_utc": "2026-12-09T11:24:12Z",
+      "publication_url": "https://dzen.ru/a/axc-QdpA9EOJ2OIA",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b173e41da40f44389d8e200_6b173e4120b7d6526f7a1c44/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
