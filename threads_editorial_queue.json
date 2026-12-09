@@ -5406,6 +5406,13 @@
       "dzen_id": "6af6931a500b72359578445d",
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "threads_post_id": "18144182137613085"
+    },
+    {
+      "id": "github-copilot-fusion-20261207",
+      "dzen_title": "GitHub обошёл Claude Code благодаря одной хитрости",
+      "threads_text": "GitHub устроил нейросетям КОЛЛЕКТИВНЫЙ подряд.\n\nCopilot Fusion сам решает, какой модели поручить написание кода, какой — проверку, а какой — исправление ошибок.\n\nВ рейтинге Artificial Analysis эта связка заняла первое место, потратив на задания втрое меньше денег, чем Claude Code с Opus 5.5 Max.\n\nНейросети уже нашли способ делегировать работу коллегам. 😎",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
