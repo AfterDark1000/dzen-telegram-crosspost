@@ -32,6 +32,17 @@
       "excerpt": "Будущие поколения нейросетей помогут человечеству построить космические лифты и создать нанороботов, считает глава OpenAI. В интервью подкасту The a16z Show от 6 декабря Сэм Альтман признался, что ему становится всё труднее прогнозировать будущее. В 2000 году можно было довольно точно предсказать, каким будет 2020-й, а сейчас я не чувствую, что могу уверенно прогнозировать даже 2029 год. Технологической сингулярность"
     },
     {
+      "dzen_id": "6b18c07f2680b012bd899f06",
+      "title": "Учёные получили $1,2 млрд на создание ИИ, который будет совершенствовать сам себя",
+      "dzen_url": "https://dzen.ru/a/axjAfyaAsBK9iZ8G",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-09T18:31:16+00:00",
+      "excerpt": "Среди инвесторов оказалась даже Google, из которой основатели проекта ушли в августе. 2 декабря бывший главный научный сотрудник Google Джефф Дин объявил о привлечении 1,2 миллиарда долларов в свой стартап Discovery Loop. Вместе с ним над проектом работают Санджай Гемават, Куок Ле и Ориоль Виньялс, стоявшие у истоков многих разработок Google в области искусственного интеллекта. В стартап вложились более 200 частных и"
+    },
+    {
       "dzen_id": "6b18af6c34e0bf79e4bb6f8c",
       "title": "У ChatGPT обнаружилась привычка, которая может стоить OpenAI 155 миллионов евро",
       "dzen_url": "https://dzen.ru/a/axivbDTgv3nku2-M",
@@ -6638,11 +6649,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 612,
-    "fully_titled_from_archived_public_feed": 557,
+    "total_cataloged_editorial_publications": 613,
+    "fully_titled_from_archived_public_feed": 558,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-09",
-  "coverage": "612 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "613 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
