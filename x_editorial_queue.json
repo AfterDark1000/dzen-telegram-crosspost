@@ -4086,6 +4086,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "elevenlabs-flows-voice-design-20261207",
+      "dzen_title": "ElevenLabs нашла необычный способ подбирать голоса для героев фильмов и игр",
+      "x_text": "@ElevenLabs встроила видеоредактор в @ElevenCreative Flows. ИИ-агент собирает ролики по текстовому заданию, а голос персонажа теперь создаётся даже по его изображению. Один раз настроили голос — и он сохраняется во всех сценах.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
