@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b18f241c77e7d324b01f81a",
+      "title": "«Мы на пороге сингулярности»: Сэм Альтман предупредил, что человечество приближается к переломному моменту",
+      "dzen_url": "https://dzen.ru/a/axjyQcd-fTJLAfga",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-09T06:17:22+00:00",
+      "excerpt": "Будущие поколения нейросетей помогут человечеству построить космические лифты и создать нанороботов, считает глава OpenAI. В интервью подкасту The a16z Show от 6 декабря Сэм Альтман признался, что ему становится всё труднее прогнозировать будущее. В 2000 году можно было довольно точно предсказать, каким будет 2020-й, а сейчас я не чувствую, что могу уверенно прогнозировать даже 2029 год. Технологической сингулярность"
+    },
+    {
       "dzen_id": "6b1853bcc77e7d324bfe644e",
       "title": "Uber выпустил на дороги такси без водителей, но есть нюанс",
       "dzen_url": "https://dzen.ru/a/axhTvMd-fTJL_mRO",
@@ -6550,11 +6561,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 604,
-    "fully_titled_from_archived_public_feed": 549,
+    "total_cataloged_editorial_publications": 605,
+    "fully_titled_from_archived_public_feed": 550,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-09",
-  "coverage": "604 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "605 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
