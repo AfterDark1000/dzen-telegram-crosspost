@@ -21,6 +21,17 @@
       "excerpt": "Круглосуточное наблюдение за происходящим через видеокамеру при помощи искусственного интеллекта может обойтись всего в 4,80 доллара в сутки. После 17 новинок предыдущего выпуска разработчики подкинули нам ещё несколько поводов удивиться..."
     },
     {
+      "dzen_id": "6b178480da40f44389d9aed9",
+      "title": "Character.AI нашла покупателя, но остался один деликатный вопрос",
+      "dzen_url": "https://dzen.ru/a/axeEgNpA9EOJ2a7Z",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-09T03:02:19+00:00",
+      "excerpt": "За обанкротившийся сервис общения с виртуальными персонажами предложили более 32 миллионов долларов. 2 декабря Character.AI объявила результаты аукциона по продаже своих активов. Победителем стала компания Smirks and Pangs Acquisition, за которой стоит нью-йоркская инвестиционная фирма Octave Advisors. За бренд, сайт, мобильные приложения, нейросети и другие активы покупатель предложил 24,7 миллиона долларов деньгами"
+    },
+    {
       "dzen_id": "6b1772c32680b012bd81c508",
       "title": "Apple обвинила OpenAI в краже 481 коммерческого секрета",
       "dzen_url": "https://dzen.ru/a/axdywyaAsBK9gcUI",
@@ -6517,11 +6528,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 601,
-    "fully_titled_from_archived_public_feed": 546,
+    "total_cataloged_editorial_publications": 602,
+    "fully_titled_from_archived_public_feed": 547,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-08",
-  "coverage": "601 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-09",
+  "coverage": "602 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
