@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1949bc2680b012bd8cdf0f",
+      "title": "Google выпустила Nano Banana 3, и теперь у неё появился необычный навык",
+      "dzen_url": "https://dzen.ru/a/axlJvCaAsBK9jN8P",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-09T16:33:15+00:00",
+      "excerpt": "Если убрать человека с фотографии, новая нейросеть Google дорисует даже то, что находилось у него за спиной. 8 декабря Google выпустила Nano Banana 3. На этот раз разработчики основательно взялись за редактирование уже готовых изображений. Знакомая проблема: просишь нейросеть поменять одну маленькую деталь на картинке, а она заодно переделывает половину композиции. В ноябре разработчики Seedream 5.5 даже устроили экс"
+    },
+    {
       "dzen_id": "6b18f241c77e7d324b01f81a",
       "title": "«Мы на пороге сингулярности»: Сэм Альтман предупредил, что человечество приближается к переломному моменту",
       "dzen_url": "https://dzen.ru/a/axjyQcd-fTJLAfga",
@@ -19,6 +30,17 @@
       "url_evidence": "recorded_in_editorial_archive",
       "published_at_utc": "2026-12-09T06:17:22+00:00",
       "excerpt": "Будущие поколения нейросетей помогут человечеству построить космические лифты и создать нанороботов, считает глава OpenAI. В интервью подкасту The a16z Show от 6 декабря Сэм Альтман признался, что ему становится всё труднее прогнозировать будущее. В 2000 году можно было довольно точно предсказать, каким будет 2020-й, а сейчас я не чувствую, что могу уверенно прогнозировать даже 2029 год. Технологической сингулярность"
+    },
+    {
+      "dzen_id": "6b18af6c34e0bf79e4bb6f8c",
+      "title": "У ChatGPT обнаружилась привычка, которая может стоить OpenAI 155 миллионов евро",
+      "dzen_url": "https://dzen.ru/a/axivbDTgv3nku2-M",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-09T17:03:53+00:00",
+      "excerpt": "По данным нидерландской компании Icecat, робот OpenAI, собирающий данные для обучения нейросетей, в отдельные дни обращался к её сайту до 1,4 миллиона раз. Icecat занимается сбором и систематизацией информации о товарах. В её базе содержится более 31 миллиона карточек с техническими характеристиками, описаниями и фотографиями. Интернет-магазины платят за использование этих данных, чтобы автоматически наполнять свои к"
     },
     {
       "dzen_id": "6b189e57da40f44389dd0ea6",
@@ -6616,11 +6638,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 610,
-    "fully_titled_from_archived_public_feed": 555,
+    "total_cataloged_editorial_publications": 612,
+    "fully_titled_from_archived_public_feed": 557,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-09",
-  "coverage": "610 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "612 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
