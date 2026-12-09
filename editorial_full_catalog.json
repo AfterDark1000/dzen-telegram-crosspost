@@ -32,6 +32,17 @@
       "excerpt": "Круглосуточное наблюдение за происходящим через видеокамеру при помощи искусственного интеллекта может обойтись всего в 4,80 доллара в сутки. После 17 новинок предыдущего выпуска разработчики подкинули нам ещё несколько поводов удивиться..."
     },
     {
+      "dzen_id": "6b17963bc77e7d324bf9d9a3",
+      "title": "Владельцы iPhone смогут экспериментировать с интерьером своей квартиры, не трогая мебель",
+      "dzen_url": "https://dzen.ru/a/axeWO8d-fTJL-dmj",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-09T05:01:54+00:00",
+      "excerpt": "Новая нейросеть создаёт трёхмерную копию квартиры, в которой даже расстояние между стенами соответствует реальным размерам помещения. 1 декабря компания SpAItial выпустила модель Echo-3 Mesh. Ходите по квартире с айфоном, снимаете комнаты, заглядываете в углы и дверные проёмы. Приложение подсказывает, какие участки вы уже отсняли, а какие пропустили. Остальное сделает нейросеть. Генераторы изображений уже вполне непл"
+    },
+    {
       "dzen_id": "6b178480da40f44389d9aed9",
       "title": "Character.AI нашла покупателя, но остался один деликатный вопрос",
       "dzen_url": "https://dzen.ru/a/axeEgNpA9EOJ2a7Z",
@@ -6539,11 +6550,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 603,
-    "fully_titled_from_archived_public_feed": 548,
+    "total_cataloged_editorial_publications": 604,
+    "fully_titled_from_archived_public_feed": 549,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-09",
-  "coverage": "603 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "604 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
