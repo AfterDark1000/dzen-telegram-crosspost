@@ -4030,6 +4030,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "float-claude-code-insider-theft-20261203",
+      "dzen_title": "Топ-менеджер не учёл одну особенность нейросети, когда решил обокрасть свой стартап",
+      "x_text": "Бывший технический директор датской Float признался в краже корпоративных данных с помощью Claude Code. Расследование Bloomberg основано на 15 тысячах запросов к ИИ и его ответах. @AnthropicAI признала нарушение правил использования Claude.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
