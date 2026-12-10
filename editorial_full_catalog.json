@@ -21,6 +21,17 @@
       "excerpt": "Американская газета обнаружила, что Grok способен воспроизводить фрагменты её платных статей практически дословно. 7 декабря The New York Times подала иск в федеральный суд Калифорнии против SpaceX Super Intelligence, подразделения SpaceX, занимающегося разработкой нейросети Grok. Издание обвиняет компанию Илона Маска в использовании миллионов газетных материалов для обучения искусственного интеллекта без разрешения"
     },
     {
+      "dzen_id": "6b19b6bada40f44389e07fc2",
+      "title": "14-летний школьник обучил свою нейросеть и показал, сколько это стоит",
+      "dzen_url": "https://dzen.ru/a/axm2utpA9EOJ4H_C",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-10T14:41:46+00:00",
+      "excerpt": "На обучение языковой модели ушло всего 57 киловатт-часов электроэнергии. 2 декабря на GitHub появилась Lyra-326M, языковая нейросеть с 326 миллионами параметров. Её автор, разработчик под псевдонимом luka0x12, утверждает, что ему 14 лет. В распоряжении подростка был компьютер с 32 ГБ оперативной памяти и видеокартой NVIDIA GeForce RTX 3060 Ti с 8 ГБ видеопамяти. Такие видеокарты появились в продаже ещё в 2020 году. Н"
+    },
+    {
       "dzen_id": "6b197fb8c77e7d324b05749b",
       "title": "Австралийцы придумали шрифт, который превращает обычный текст в абракадабру для ИИ",
       "dzen_url": "https://dzen.ru/a/axl_uMd-fTJLBXSb",
@@ -6726,11 +6737,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 620,
-    "fully_titled_from_archived_public_feed": 565,
+    "total_cataloged_editorial_publications": 621,
+    "fully_titled_from_archived_public_feed": 566,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-10",
-  "coverage": "620 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "621 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
