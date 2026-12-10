@@ -21,6 +21,17 @@
       "excerpt": "Американская газета обнаружила, что Grok способен воспроизводить фрагменты её платных статей практически дословно. 7 декабря The New York Times подала иск в федеральный суд Калифорнии против SpaceX Super Intelligence, подразделения SpaceX, занимающегося разработкой нейросети Grok. Издание обвиняет компанию Илона Маска в использовании миллионов газетных материалов для обучения искусственного интеллекта без разрешения"
     },
     {
+      "dzen_id": "6b1962952680b012bd8d868d",
+      "title": "Perplexity отключает функции своего ИИ-агента после хакерской атаки",
+      "dzen_url": "https://dzen.ru/a/axlilSaAsBK9jYaN",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-10T08:11:06+00:00",
+      "excerpt": "Пользователям Perplexity Computer рекомендовали срочно заменить ключи доступа к некоторым подключённым приложениям. 3 декабря специалисты Perplexity обнаружили подозрительную активность с использованием ключей API, хранившихся на платформе Pipedream, и уведомили её разработчиков. Pipedream служит посредником между ИИ-агентом и сторонними сервисами. Благодаря таким подключениям нейросеть получает доступ к рабочим инст"
+    },
+    {
       "dzen_id": "6b1949bc2680b012bd8cdf0f",
       "title": "Google выпустила Nano Banana 3, и теперь у неё появился необычный навык",
       "dzen_url": "https://dzen.ru/a/axlJvCaAsBK9jN8P",
@@ -6693,11 +6704,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 617,
-    "fully_titled_from_archived_public_feed": 562,
+    "total_cataloged_editorial_publications": 618,
+    "fully_titled_from_archived_public_feed": 563,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-10",
-  "coverage": "617 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "618 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
