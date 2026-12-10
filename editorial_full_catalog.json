@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1a127ada40f44389e19c47",
+      "title": "Нейросеть обнаружила рак лёгкого у пациента, который мог уйти от врача, не узнав о болезни",
+      "dzen_url": "https://dzen.ru/a/axoSetpA9EOJ4ZxH",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-10T16:51:15+00:00",
+      "excerpt": "Американские врачи решили проверить, сколько подозрительных образований в лёгких остаётся незамеченными при обычном рентгенологическом обследовании. 1 декабря на ежегодной конференции Радиологического общества Северной Америки (RSNA) исследователи медицинского центра University Hospitals в штате Огайо представили промежуточные результаты эксперимента с участием почти 50 тысяч пациентов. Пациентов случайным образом ра"
+    },
+    {
       "dzen_id": "6b19d6b2c77e7d324b077de7",
       "title": "The New York Times требует уничтожить нейросети Илона Маска",
       "dzen_url": "https://dzen.ru/a/axnWssd-fTJLB33n",
@@ -6737,11 +6748,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 621,
-    "fully_titled_from_archived_public_feed": 566,
+    "total_cataloged_editorial_publications": 622,
+    "fully_titled_from_archived_public_feed": 567,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-10",
-  "coverage": "621 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "622 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
