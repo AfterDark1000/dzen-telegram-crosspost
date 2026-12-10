@@ -98,6 +98,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/amazon-ergo-trainium3sr-20261201/cover.jpg",
+      "sha256": "6b73e3709127965eb486aa290803bcf5fac328c729a4389c19792037bb36cf30",
+      "confirmed_at_utc": "2026-12-10T22:45:33Z",
+      "publication_url": "https://dzen.ru/a/axjutjTgv3nkvChz",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b18eeb634e0bf79e4bc2873_6b18eeb6670c6f3420c9bae8/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/amazon-quick-office-ai-agents-20261130/cover.jpg",
       "sha256": "1e1d05b9d967add4321b443b5115f834296cc90c85974c7411195e93c9a6d2a4",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -466,6 +474,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/nyt-spacex-grok-copyright-lawsuit-20261207/cover.jpg",
+      "sha256": "ee301943f714e7ca057d5c80ccba6ab89c481c02b139b800be5773ef6e2473eb",
+      "confirmed_at_utc": "2026-12-10T22:45:33Z",
+      "publication_url": "https://dzen.ru/a/axnWssd-fTJLB33n",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b19d6b2c77e7d324b077de7_6b19d6b29450671536b4af6c/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/openai-apple-trade-secrets-countersuit-20261127/cover.jpg",
       "sha256": "a29a08e8baf18c17bde4dbe4415d51e8b8fbc76bef1134689f9aac6cb7d61eef",
       "confirmed_at_utc": "2026-12-04T07:57:55Z",
@@ -506,11 +522,27 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/openai-spacex-grok-build-20261202/cover.jpg",
+      "sha256": "f2717a5de6fa60336572eb3ef1cdfcccbad972fae6fa7999ef4181441f504f18",
+      "confirmed_at_utc": "2026-12-10T22:45:33Z",
+      "publication_url": "https://dzen.ru/a/axjSR8d-fTJLAUF4",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b18d247c77e7d324b014178_6b18d2479450671536b4740d/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/openai-un-climate-complaint-20261203/cover.jpg",
       "sha256": "b2883aa95435da6c7da0b08f2b18f68194d3d92bd1f91a8ebe147e2efd2f7dc9",
       "confirmed_at_utc": "2026-12-10T03:03:34Z",
       "publication_url": "https://dzen.ru/a/axiPb9pA9EOJ3OId",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b188f6fda40f44389dce21d_6b188f6f20b7d6526f7a5cbe/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/perplexity-pipedream-cyberattack-20261204/cover.jpg",
+      "sha256": "5b10a9cfe886735abcfc9ee825ee2cb15f8e518bed06d059a4a43531c79852ac",
+      "confirmed_at_utc": "2026-12-10T22:45:33Z",
+      "publication_url": "https://dzen.ru/a/axlilSaAsBK9jYaN",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1962952680b012bd8d868d_6b1962957b92a35b7f32042c/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -607,6 +639,14 @@
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
       "publication_url": "https://dzen.ru/a/aw2CMux-mh1gQswp",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0d8232ec7e9a1d6042cc29_6b0d823b1ab9aa13bf632454/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/youtube-ai-music-payouts-20261204/cover.jpg",
+      "sha256": "d96af441396cb7cff113146828dae87cb2e008eabb9e6cf6d4b189e875e68325",
+      "confirmed_at_utc": "2026-12-10T22:45:33Z",
+      "publication_url": "https://dzen.ru/a/axkKdjTgv3nkvH7c",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b190a7634e0bf79e4bc7edc_6b190a76a0e9c15ea2743213/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
