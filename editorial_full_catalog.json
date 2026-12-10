@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1a390e2680b012bd9282e3",
+      "title": "Учёные проверили, насколько близко нейросети подобрались к чтению человеческих мыслей",
+      "dzen_url": "https://dzen.ru/a/axo5DiaAsBK9koLj",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-10T18:40:25+00:00",
+      "excerpt": "Для эксперимента даже не пришлось вживлять электроды в голову. 3 декабря нейротехнологический стартап Sabi представил BrainLLM — языковую модель, которая получает информацию об активности человеческого мозга и отвечает на вопросы о том, что воспринимал человек. На сайте проекта уже выложены записи электроэнцефалограмм (ЭЭГ) шести добровольцев. Можно выбрать одного из участников и расспросить нейросеть о содержании за"
+    },
+    {
       "dzen_id": "6b1a127ada40f44389e19c47",
       "title": "Нейросеть обнаружила рак лёгкого у пациента, который мог уйти от врача, не узнав о болезни",
       "dzen_url": "https://dzen.ru/a/axoSetpA9EOJ4ZxH",
@@ -6748,11 +6759,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 622,
-    "fully_titled_from_archived_public_feed": 567,
+    "total_cataloged_editorial_publications": 623,
+    "fully_titled_from_archived_public_feed": 568,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-10",
-  "coverage": "622 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "623 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
