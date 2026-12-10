@@ -1521,9 +1521,12 @@
       "id": "frontiercs-2-ai-research-code-20261202",
       "dzen_title": "Учёные придумали необычный способ проверить, способен ли ИИ превзойти их самих",
       "x_text": "Claude Opus 5.5 решила 28 из 48 исследовательских задач FrontierCS 2, превзойдя оригинальный код авторов научных работ. Gemini 4 Carbon и Argon решили по 26, GPT-6 Astra — 22. На каждую задачу давали пять часов без доступа к интернету.",
-      "status": "approved",
+      "status": "queued",
       "include_dzen_link": false,
-      "with_image": true
+      "with_image": true,
+      "dzen_id": "6b170c90c77e7d324bf6a05e",
+      "dzen_url": "https://dzen.ru/a/axcMkMd-fTJL9qBe",
+      "buffer_post_id": "6b19efb498a36609c6cdf1dd"
     },
     {
       "id": "gallup-youth-ai-friendship-20261117",
