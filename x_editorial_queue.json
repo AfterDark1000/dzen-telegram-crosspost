@@ -2568,6 +2568,13 @@
       "include_dzen_link": false
     },
     {
+      "id": "midjourney-v9-release-20261209",
+      "dzen_title": "Midjourney выпустила девятую версию с необычной способностью",
+      "x_text": "У @midjourney вышла V9. Картинка появляется ещё во время набора запроса, улучшились надписи, появился режим Thinking при первой генерации и увеличение до 4K. А исправлять картинки по-прежнему поручают V8.2.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "ming-image-02-design-20261126",
       "dzen_title": "Китайский ИИ для дизайна обошёл FLUX и Qwen",
       "x_text": "Команда @TheInclusionAI (@AntLingAGI) открыла Ming-Image-0.2-Design. Модель для рекламных баннеров, макетов сайтов и интерьеров заняла первое место среди открытых генераторов изображений в Artificial Analysis. Лицензия MIT.",
