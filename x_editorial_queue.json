@@ -4233,6 +4233,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "openai-dots-dotmail-20261208",
+      "dzen_title": "OpenAI раздала персональным ИИ-агентам собственные почтовые адреса",
+      "x_text": ".@OpenAI выдала персональным агентам @ChatGPT собственные адреса в домене dotmail.com. Им можно отправлять поручения, документы и подключать к переписке. Ответы другим участникам иногда отправляются без согласования с владельцем. Plus получит функцию позднее.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
