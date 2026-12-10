@@ -74,6 +74,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ai-post-quantum-encryption-warning-20261202/cover.jpg",
+      "sha256": "4226b43451283aaaef8e695ca8e62e2c41463207529cc6dcd4721022cf732a5b",
+      "confirmed_at_utc": "2026-12-10T03:03:34Z",
+      "publication_url": "https://dzen.ru/a/axhslcd-fTJL_u7c",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b186c95c77e7d324bfeeedc_6b186c957b92a35b7f31d1ed/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-skin-cancer-apps-accuracy-study-20261201/cover.jpg",
       "sha256": "6ba97ca9c651d3c7324fd85c5771b4792761dccb4508ac027b5691a9adade844",
       "confirmed_at_utc": "2026-12-06T20:32:42Z",
@@ -162,6 +170,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/character-ai-auction-buyer-privacy-20261202/cover.jpg",
+      "sha256": "8a97f2c2b3c5ae2302ea88f2248d24d6556adf04df51ec789a29a613c343f9ed",
+      "confirmed_at_utc": "2026-12-10T03:03:34Z",
+      "publication_url": "https://dzen.ru/a/axeEgNpA9EOJ2a7Z",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b178480da40f44389d9aed9_6b178480a0e9c15ea273e178/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/chatarunga-ai-chess-engine-20261127/cover.jpg",
       "sha256": "ed73bc26322a086132bb0beb27ca3ac45968798d4f9e67f66e6e66115ab4b756",
       "confirmed_at_utc": "2026-12-06T07:34:56Z",
@@ -234,6 +250,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/discovery-loop-rsi-bench-20261202/cover.jpg",
+      "sha256": "37e16069b0b47ea78ae9df84b7291eb754111f80e92be37cfdaea130a57c4957",
+      "confirmed_at_utc": "2026-12-10T03:03:34Z",
+      "publication_url": "https://dzen.ru/a/axjAfyaAsBK9iZ8G",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b18c07f2680b012bd899f06_6b18c080d48ca10b64a459fb/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/equity-ai-digital-replica-rights-20261130/cover.jpg",
       "sha256": "bdac9038a5fa0cb158af5a80e9a2856b73d57786a4fc6cd6b423e51c8ac732db",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -247,6 +271,14 @@
       "confirmed_at_utc": "2026-12-08T02:01:23Z",
       "publication_url": "https://dzen.ru/a/axTP0sd-fTJL6VHM",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b14cfd2c77e7d324be951cc_6b14cfd2a0e9c15ea27378e9/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/eu-ai-nudification-ban-enforcement-20261202/cover.jpg",
+      "sha256": "3467d488c0d87c3b44541c0fc384578dff07e3f6c17dca1cf589147f661de2cb",
+      "confirmed_at_utc": "2026-12-10T03:03:34Z",
+      "publication_url": "https://dzen.ru/a/axhGOzTgv3nkujU_",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b18463b34e0bf79e4ba353f_6b18463ba0e9c15ea274175a/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -290,6 +322,22 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/google-gemini-school-parents-lawsuit-20261201/cover.jpg",
+      "sha256": "13e9c28d0fd8451937ebe250fac3562b8e2a04cdaf3965f461c8f69a21b418be",
+      "confirmed_at_utc": "2026-12-10T03:03:34Z",
+      "publication_url": "https://dzen.ru/a/axh-U8d-fTJL_1xj",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b187e53c77e7d324bff5c63_6b187e537b92a35b7f31d3ef/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/google-nano-banana-3-layers-20261208/cover.jpg",
+      "sha256": "1b0d8564a1ad8086e80eb8cbb1eb74d8460a8dbc5b07f2c34bb7a9c4be87c69e",
+      "confirmed_at_utc": "2026-12-10T03:03:34Z",
+      "publication_url": "https://dzen.ru/a/axlJvCaAsBK9jN8P",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1949bc2680b012bd8cdf0f_6b1949bc670c6f3420c9d914/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/google-search-ai-training-controls-20261130/cover.jpg",
       "sha256": "41a3b5c48b7ee626681fe12a3273836c4104ef90203476468aec03682ad46b8c",
       "confirmed_at_utc": "2026-12-06T07:34:56Z",
@@ -311,6 +359,14 @@
       "confirmed_at_utc": "2026-12-08T02:01:23Z",
       "publication_url": "https://dzen.ru/a/axSJlyaAsBK9cCo_",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1489972680b012bd702a3f_6b148997a0e9c15ea2737531/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/icecat-openai-lawsuit-155m-20261202/cover.jpg",
+      "sha256": "7308f2920b32cd7e2f7f6dec3be4c3eb004d287b04b454113aa0593b8baa842e",
+      "confirmed_at_utc": "2026-12-10T03:03:34Z",
+      "publication_url": "https://dzen.ru/a/axivbDTgv3nku2-M",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b18af6c34e0bf79e4bb6f8c_6b18af6c7b92a35b7f31d727/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -450,11 +506,27 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/openai-un-climate-complaint-20261203/cover.jpg",
+      "sha256": "b2883aa95435da6c7da0b08f2b18f68194d3d92bd1f91a8ebe147e2efd2f7dc9",
+      "confirmed_at_utc": "2026-12-10T03:03:34Z",
+      "publication_url": "https://dzen.ru/a/axiPb9pA9EOJ3OId",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b188f6fda40f44389dce21d_6b188f6f20b7d6526f7a5cbe/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/russia-sovereign-ai-models-20261127/cover.jpg",
       "sha256": "c4fcbe52f5928d125267b73276a8bc0e04b087893c5fbc8ddbd8c5202872e77d",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
       "publication_url": "https://dzen.ru/a/axHYLSaAsBK9X9Aw",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b11d82d2680b012bd5fd030_6b11d82da422dc17e0fc31a0/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/sam-altman-singularity-ai-limits-20261206/cover.jpg",
+      "sha256": "c8dc184d337ca212c9553f8753f15b4b6369a19759c5283c5425018a10d5f2c1",
+      "confirmed_at_utc": "2026-12-10T03:03:34Z",
+      "publication_url": "https://dzen.ru/a/axjyQcd-fTJLAfga",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b18f241c77e7d324b01f81a_6b18f241670c6f3420c9bc02/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -482,6 +554,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/spaitial-echo-3-mesh-20261201/cover.jpg",
+      "sha256": "2cca49e0a8173c7fcbd0771fed900e778e20edc047fb35f7aab0d5be7569babd",
+      "confirmed_at_utc": "2026-12-10T03:03:34Z",
+      "publication_url": "https://dzen.ru/a/axeWO8d-fTJL-dmj",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b17963bc77e7d324bf9d9a3_6b17963b9d327f0eb048e2da/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/telegram-dictator-mac-ai-agent-20261202/cover.jpg",
       "sha256": "2c3956d8cf8dfd8779a3960c3bc125be1d1757dd5652d523b8de666f56ed5e71",
       "confirmed_at_utc": "2026-12-06T20:32:42Z",
@@ -498,11 +578,27 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/uber-motional-driverless-robotaxi-20261202/cover.jpg",
+      "sha256": "dfcc0c0742bbbe8b5c118e6891187d44649b87b38e0fb5ff577bf8e0d1e21ac6",
+      "confirmed_at_utc": "2026-12-10T03:03:34Z",
+      "publication_url": "https://dzen.ru/a/axhTvMd-fTJL_mRO",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1853bcc77e7d324bfe644e_6b1853bc20b7d6526f7a5751/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ubisoft-generative-ai-pitch-pressure-20261126/cover.jpg",
       "sha256": "50d59758c2d790ec0c69361e55a856fab6b2a1ae7dcb0f390db167401a4e810e",
       "confirmed_at_utc": "2026-12-04T07:57:55Z",
       "publication_url": "https://dzen.ru/a/aw7wMTTgv3nknmnv",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0ef03134e0bf79e49e69ef_6b0ef031d48ca10b64a2bbc0/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/yandex-alice-action-pin-20261202/cover.jpg",
+      "sha256": "ca2300d3cef16f6cf47fd9ce37be6186b2bedad200017157f5adf7c41d16cbf2",
+      "confirmed_at_utc": "2026-12-10T03:03:34Z",
+      "publication_url": "https://dzen.ru/a/axieV9pA9EOJ3Q6m",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b189e57da40f44389dd0ea6_6b189e5720b7d6526f7a5d97/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
