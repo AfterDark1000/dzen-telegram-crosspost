@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1796818677
+    "verified_at": 1796905070
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -2980,8 +2980,12 @@
       "id": "openai-astra-aisi-zero-energy-20261201",
       "dzen_title": "Британские киберспецы проверили, насколько трудно нейросетям OpenAI взломать систему, которую готовили пять месяцев",
       "x_text": "Пять месяцев подготовки и ни одной неудачной завершённой попытки: GPT-6 и GPT-6.2 Astra от @OpenAI прошли самый сложный кибертест @AISecurityInst. Испытания проходили в симуляции, с отключёнными ограничениями ИИ и без активных защитников.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b1761052680b012bd8159a3",
+      "dzen_url": "https://dzen.ru/a/axdhBSaAsBK9gVmj",
+      "buffer_post_id": "6b1a9874c06fcc8e4dcbddd9",
+      "with_image": false
     },
     {
       "id": "openai-astra-for-law-20261117",
