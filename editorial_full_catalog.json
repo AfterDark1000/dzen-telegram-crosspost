@@ -21,6 +21,17 @@
       "excerpt": "Американская газета обнаружила, что Grok способен воспроизводить фрагменты её платных статей практически дословно. 7 декабря The New York Times подала иск в федеральный суд Калифорнии против SpaceX Super Intelligence, подразделения SpaceX, занимающегося разработкой нейросети Grok. Издание обвиняет компанию Илона Маска в использовании миллионов газетных материалов для обучения искусственного интеллекта без разрешения"
     },
     {
+      "dzen_id": "6b1974552680b012bd8df5d0",
+      "title": "Gemini помогла найти доказательство математической гипотезы, над которой бились 42 года",
+      "dzen_url": "https://dzen.ru/a/axl0VSaAsBK9jfXQ",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-10T10:22:21+00:00",
+      "excerpt": "Сам предполагаемый ответ был известен ещё в 1984 году и умещался в одну цифру. 3 декабря Google DeepMind опубликовала две научные работы, подготовленные математиком Карло Пагано совместно с системой ИИ-агентов на базе исследовательской версии Gemini 4. В одной из них представлено доказательство одного из предсказаний французского математика Анри Коэна и его нидерландского коллеги Хендрика Ленстры. Из школьной математ"
+    },
+    {
       "dzen_id": "6b1962952680b012bd8d868d",
       "title": "Perplexity отключает функции своего ИИ-агента после хакерской атаки",
       "dzen_url": "https://dzen.ru/a/axlilSaAsBK9jYaN",
@@ -6704,11 +6715,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 618,
-    "fully_titled_from_archived_public_feed": 563,
+    "total_cataloged_editorial_publications": 619,
+    "fully_titled_from_archived_public_feed": 564,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-10",
-  "coverage": "618 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "619 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
