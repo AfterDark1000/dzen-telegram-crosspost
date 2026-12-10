@@ -32,6 +32,17 @@
       "excerpt": "Будущие поколения нейросетей помогут человечеству построить космические лифты и создать нанороботов, считает глава OpenAI. В интервью подкасту The a16z Show от 6 декабря Сэм Альтман признался, что ему становится всё труднее прогнозировать будущее. В 2000 году можно было довольно точно предсказать, каким будет 2020-й, а сейчас я не чувствую, что могу уверенно прогнозировать даже 2029 год. Технологической сингулярность"
     },
     {
+      "dzen_id": "6b18eeb634e0bf79e4bc2873",
+      "title": "Amazon разогнала свою новую нейросеть в 5 раз",
+      "dzen_url": "https://dzen.ru/a/axjutjTgv3nkvChz",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-10T04:02:20+00:00",
+      "excerpt": "Для этого компании понадобился дополнительный процессор, специально разработанный для генерации ответов. На конференции AWS re:Invent 1 декабря Amazon представила Ergo, собственную нейросеть для программирования и работы ИИ-агентов. Модель насчитывает 1,1 триллиона параметров, из которых при генерации каждого токена задействуются 55 миллиардов. Контекстное окно в миллион токенов позволяет работать с крупными программ"
+    },
+    {
       "dzen_id": "6b18d247c77e7d324b014178",
       "title": "OpenAI передумала лишать компанию Маска своих нейросетей",
       "dzen_url": "https://dzen.ru/a/axjSR8d-fTJLAUF4",
@@ -6660,11 +6671,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 614,
-    "fully_titled_from_archived_public_feed": 559,
+    "total_cataloged_editorial_publications": 615,
+    "fully_titled_from_archived_public_feed": 560,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-10",
-  "coverage": "614 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "615 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
