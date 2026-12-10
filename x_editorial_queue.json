@@ -4205,6 +4205,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "mcclatchy-journalists-mandatory-ai-20261208",
+      "dzen_title": "Журналистам пригрозили увольнением за отказ пользоваться нейросетью",
+      "x_text": "Журналисты пяти американских газет предложили писать статьи самостоятельно, но руководство @McClatchy требует еженедельно пользоваться ИИ под угрозой дисциплинарных взысканий вплоть до увольнения. @IdahoNewsGuild заявляет о нарушении трудовых договоров.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
