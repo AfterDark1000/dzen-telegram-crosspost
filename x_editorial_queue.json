@@ -1521,6 +1521,13 @@
       "with_image": true
     },
     {
+      "id": "fortnite-epic-games-ai-backlash-20261207",
+      "dzen_title": "Игроки Fortnite устроили скандал из-за нейросетей, но Epic Games нашла что ответить",
+      "x_text": "Игроки @Fortnite заподозрили разработчиков в использовании ИИ для создания графики. Ответ @TimSweeneyEpic: компания @EpicGames продолжит применять нейросети везде, где они помогают работать лучше и быстрее.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "fractile-ai-chips-720m-funding-20261111",
       "dzen_title": "Конкуренту NVIDIA дали $720 млн. Хотя его чипов ещё нет в продаже",
       "x_text": "Британская @fractile_ai привлекла $720 млн на конкурента NVIDIA. 💰\n\nСтартап хочет укладывать память прямо над вычислительным чипом, чтобы ускорить ответы ИИ.\n\nОценка — $7 млрд. Первого коммерческого чипа пока нет: его обещают в 2027-м. Деньги пришли раньше процессоров.",
@@ -4272,13 +4279,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "fortnite-epic-games-ai-backlash-20261207",
-      "dzen_title": "Игроки Fortnite устроили скандал из-за нейросетей, но Epic Games нашла что ответить",
-      "x_text": "Игроки @Fortnite заподозрили разработчиков в использовании ИИ для создания графики. Ответ @TimSweeneyEpic: компания @EpicGames продолжит применять нейросети везде, где они помогают работать лучше и быстрее.",
-      "status": "approved",
-      "include_dzen_link": false
     }
   ]
 }
