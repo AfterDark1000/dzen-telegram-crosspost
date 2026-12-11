@@ -21,6 +21,17 @@
       "excerpt": "Для генерации изображения размером 1024 × 1024 пикселей новой нейросети хватило 1,93 секунды на обычном смартфоне iPhone 17 Pro. Продолжаем знакомиться с новинками после предыдущего выпуска «Нейросетей дня»..."
     },
     {
+      "dzen_id": "6b1af01a2680b012bd96c5b7",
+      "title": "«Матрица» наоборот: американцы привезли в Лас-Вегас 150 тысяч клеток крысиного мозга и нашли им необычное занятие",
+      "dzen_url": "https://dzen.ru/a/axrwGiaAsBK9lsW3",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-11T08:25:51+00:00",
+      "excerpt": "Американские разработчики привезли в Лас-Вегас живые клетки мозга, чтобы показать, как в будущем можно будет экономить электричество при работе нейросетей. 2 декабря на конференции AWS re:Invent стартап The Biological Computing Co..."
+    },
+    {
       "dzen_id": "6b1ad17e2680b012bd961261",
       "title": "Хакеры платили до $700 за нейросети для взлома, не подозревая, что им продают",
       "dzen_url": "https://dzen.ru/a/axrRfiaAsBK9lhJh",
@@ -6803,11 +6814,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 627,
-    "fully_titled_from_archived_public_feed": 572,
+    "total_cataloged_editorial_publications": 628,
+    "fully_titled_from_archived_public_feed": 573,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-11",
-  "coverage": "627 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "628 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
