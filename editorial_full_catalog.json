@@ -10,6 +10,28 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1affc1da40f44389e46814",
+      "title": "Нейросети дня, 8–9 декабря 2026 г.: картинки за две секунды на iPhone, цифровые города и нейросеть, переписывающая другие нейросети",
+      "dzen_url": "https://dzen.ru/a/axr_wdpA9EOJ5GgU",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-11T01:54:28+00:00",
+      "excerpt": "Для генерации изображения размером 1024 × 1024 пикселей новой нейросети хватило 1,93 секунды на обычном смартфоне iPhone 17 Pro. Продолжаем знакомиться с новинками после предыдущего выпуска «Нейросетей дня»..."
+    },
+    {
+      "dzen_id": "6b1a54e82680b012bd9320f1",
+      "title": "Claude за четыре дня написал собственную операционную систему с графическим интерфейсом",
+      "dzen_url": "https://dzen.ru/a/axpU6CaAsBK9kyDx",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-11T02:01:30+00:00",
+      "excerpt": "Для работы её рабочего стола достаточно 11 мегабайт оперативной памяти. 4 декабря разработчик Димитри Фурни опубликовал на GitHub проект vibeOS — операционную систему, которую с нуля написали нейросети компании Anthropic. По утверждению автора, ни одной из 259 тысяч строк программного кода он не написал вручную. В ноябре сама Anthropic провела похожий эксперимент, в котором более тысячи ИИ-агентов создали операционну"
+    },
+    {
       "dzen_id": "6b1a390e2680b012bd9282e3",
       "title": "Учёные проверили, насколько близко нейросети подобрались к чтению человеческих мыслей",
       "dzen_url": "https://dzen.ru/a/axo5DiaAsBK9koLj",
@@ -6759,11 +6781,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 623,
-    "fully_titled_from_archived_public_feed": 568,
+    "total_cataloged_editorial_publications": 625,
+    "fully_titled_from_archived_public_feed": 570,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-10",
-  "coverage": "623 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-11",
+  "coverage": "625 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
