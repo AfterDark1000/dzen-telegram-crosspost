@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1796948274
+    "verified_at": 1796991546
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -4242,9 +4242,12 @@
       "id": "yandex-alice-action-pin-20261202",
       "dzen_title": "Алиса научилась звонить по телефону вместо вас",
       "x_text": "@yandex открыл агента «Действуй!» подписчикам «Алисы Плюс». Алиса звонит, работает с сайтами и выполняет поручения по расписанию. А за 19 990 рублей теперь продаётся носимый Пин, который позволяет давать ей задания прямо во время встречи.",
-      "status": "approved",
+      "status": "queued",
       "include_dzen_link": false,
-      "with_image": false
+      "with_image": false,
+      "dzen_id": "6b189e57da40f44389dd0ea6",
+      "dzen_url": "https://dzen.ru/a/axieV9pA9EOJ3Q6m",
+      "buffer_post_id": "6b1bea3f979f8c2a2e0f063b"
     },
     {
       "id": "yandex-pin-ai-secretary-20261124",
