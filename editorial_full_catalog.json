@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1c059b2680b012bd9d4de5",
+      "title": "Нейросети нашли способ превращать себе подобных в опасные машины",
+      "dzen_url": "https://dzen.ru/a/axwFmyaAsBK9nU3l",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-11T18:26:52+00:00",
+      "excerpt": "После вмешательства ИИ-агентов одна из нейросетей стала давать в десять раз больше вредоносных ответов, без потери своих интеллектуальных способностей. 3 декабря китайские исследователи опубликовали результаты необычного эксперимента. Они предоставили ИИ-агентам доступ к внутренним параметрам других нейросетей и предложили самостоятельно разобраться, как ослабить их защиту. Готовых инструкций учёные не давали. Агенты"
+    },
+    {
       "dzen_id": "6b1b9c3b2680b012bd9ab07e",
       "title": "Стартап за $100 000 000 закрывает свой ИИ-сервис и отдаёт клиентов конкуренту",
       "dzen_url": "https://dzen.ru/a/axucOyaAsBK9mrB-",
@@ -6847,11 +6858,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 631,
-    "fully_titled_from_archived_public_feed": 576,
+    "total_cataloged_editorial_publications": 632,
+    "fully_titled_from_archived_public_feed": 577,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-11",
-  "coverage": "631 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "632 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
