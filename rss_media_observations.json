@@ -2,6 +2,14 @@
   "schema_version": 1,
   "items": [
     {
+      "path": "assets/dzen/ai-agents-mass-profiling-detectives-20261201/cover.jpg",
+      "sha256": "ad468551f52ec5f9d0363c2eadc7006671f50dd33c2aa19e91eab72e3bdda7c4",
+      "confirmed_at_utc": "2026-12-11T15:11:30Z",
+      "publication_url": "https://dzen.ru/a/axqzmsd-fTJLDJNH",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1ab39ac77e7d324b0c9347_6b1ab39aa422dc17e0fdb7ce/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-employment-hiring-sap-anthropic-20261130/cover.jpg",
       "sha256": "8e5b9abef6683d3f1e8404cf0d6d870893aa723d609ce1e039a9356c99a0635d",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -63,6 +71,14 @@
       "confirmed_at_utc": "2026-12-09T11:24:12Z",
       "publication_url": "https://dzen.ru/a/axex6yaAsBK9g0uB",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b17b1eb2680b012bd834b81_6b17b1ebd48ca10b64a426c2/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/ai-models-of-day-20261208-09/cover.jpg",
+      "sha256": "04a61f1908d08b82f00cb23fac90ad3bdb2a90a902e3978163c940da1cd89778",
+      "confirmed_at_utc": "2026-12-11T15:11:30Z",
+      "publication_url": "https://dzen.ru/a/axr_wdpA9EOJ5GgU",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1affc1da40f44389e46814_6b1affc19d327f0eb049a59d/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -314,6 +330,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/gemini-cohen-lenstra-proof-20261203/cover.jpg",
+      "sha256": "fcf411d773cebb65564c2888af0a9c8340cb6b5d18f17b8ba4faad6d4055c2c2",
+      "confirmed_at_utc": "2026-12-11T15:11:30Z",
+      "publication_url": "https://dzen.ru/a/axl0VSaAsBK9jfXQ",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1974552680b012bd8df5d0_6b1974559d327f0eb04952e2/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/gigachat-skif-accelerator-ai-scientist-20261201/cover.jpg",
       "sha256": "cfa6b5de8e5c21892faf2120f34528449f7c1346db74f61ef451e50f985dde2e",
       "confirmed_at_utc": "2026-12-06T20:32:42Z",
@@ -407,6 +431,14 @@
       "confirmed_at_utc": "2026-12-04T07:57:55Z",
       "publication_url": "https://dzen.ru/a/aw6N_NpA9EOJvrR2",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0e8dfcda40f44389beb476_6b0e8dfc9d327f0eb0475b1c/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/lyra-326m-rtx3060ti-20261202/cover.jpg",
+      "sha256": "96559ad32c54a0c44874b93e3688936d553e78a6ac50c58784467470dc133c59",
+      "confirmed_at_utc": "2026-12-11T15:11:30Z",
+      "publication_url": "https://dzen.ru/a/axm2utpA9EOJ4H_C",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b19b6bada40f44389e07fc2_6b19b6bb20b7d6526f7a9c4c/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -546,6 +578,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/qure-ai-lung-cancer-missed-xray-20261202/cover.jpg",
+      "sha256": "ae0e4e6dad6edfa07d5eb3a5f8dcddd7541fb79d99813942df78413a826258a6",
+      "confirmed_at_utc": "2026-12-11T15:11:30Z",
+      "publication_url": "https://dzen.ru/a/axoSetpA9EOJ4ZxH",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1a127ada40f44389e19c47_6b1a127a20b7d6526f7aa2b6/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/russia-sovereign-ai-models-20261127/cover.jpg",
       "sha256": "c4fcbe52f5928d125267b73276a8bc0e04b087893c5fbc8ddbd8c5202872e77d",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -554,11 +594,27 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/sabi-brainllm-glance-brain-decoding-20261203/cover.jpg",
+      "sha256": "98bb440115a7ae1a844aa60528af3d5a696064818b5bd3cd91aba3bcbdc7daad",
+      "confirmed_at_utc": "2026-12-11T15:11:30Z",
+      "publication_url": "https://dzen.ru/a/axo5DiaAsBK9koLj",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1a390e2680b012bd9282e3_6b1a390e670c6f3420c9faf4/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/sam-altman-singularity-ai-limits-20261206/cover.jpg",
       "sha256": "c8dc184d337ca212c9553f8753f15b4b6369a19759c5283c5425018a10d5f2c1",
       "confirmed_at_utc": "2026-12-10T03:03:34Z",
       "publication_url": "https://dzen.ru/a/axjyQcd-fTJLAfga",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b18f241c77e7d324b01f81a_6b18f241670c6f3420c9bc02/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/sans-ai-font-anti-scraping-20261202/cover.jpg",
+      "sha256": "622095a17b16e1a524ad1061c859e97972e913d4724a0d371cb899f9815c9e1e",
+      "confirmed_at_utc": "2026-12-11T15:11:30Z",
+      "publication_url": "https://dzen.ru/a/axl_uMd-fTJLBXSb",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b197fb8c77e7d324b05749b_6b197fb820b7d6526f7a94b1/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -623,6 +679,14 @@
       "confirmed_at_utc": "2026-12-04T07:57:55Z",
       "publication_url": "https://dzen.ru/a/aw7wMTTgv3nknmnv",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0ef03134e0bf79e49e69ef_6b0ef031d48ca10b64a2bbc0/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/vibeos-claude-four-days-20261204/cover.jpg",
+      "sha256": "992a141453c9d449085d79f99e0a668d9e67ca46f5ca419f139045140ea12e88",
+      "confirmed_at_utc": "2026-12-11T15:11:30Z",
+      "publication_url": "https://dzen.ru/a/axpU6CaAsBK9kyDx",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1a54e82680b012bd9320f1_6b1a54e89d327f0eb04970db/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
