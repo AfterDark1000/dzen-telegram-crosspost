@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1796905070
+    "verified_at": 1796948274
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -3790,8 +3790,12 @@
       "id": "spaitial-echo-3-mesh-20261201",
       "dzen_title": "Владельцы iPhone смогут экспериментировать с интерьером своей квартиры, не трогая мебель",
       "x_text": "Влезет ли новый шкаф в спальню? @SpAItial_AI выпустила Echo-3 Mesh. Снимаете квартиру на iPhone, получаете её трёхмерную копию в реальных размерах и экспериментируете с интерьером в Blender. Стоимость обработки от $20.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b17963bc77e7d324bf9d9a3",
+      "dzen_url": "https://dzen.ru/a/axeWO8d-fTJL-dmj",
+      "buffer_post_id": "6b1b4139fb84a69829f4440d",
+      "with_image": true
     },
     {
       "id": "spotify-artist-profile-protection-20261117",
