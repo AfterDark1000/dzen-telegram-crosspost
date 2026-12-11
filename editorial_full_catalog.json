@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1b0fcdc77e7d324b0eb5e2",
+      "title": "Топ-менеджер не учёл одну особенность нейросети, когда решил обокрасть свой стартап",
+      "dzen_url": "https://dzen.ru/a/axsPzcd-fTJLDrXi",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-11T10:56:16+00:00",
+      "excerpt": "Журналисты изучили более 15 тысяч запросов к нейросети и её ответов, чтобы восстановить историю кражи. Датский стартап Float разрабатывает технологии для управления энергопотреблением частных домов. Компания активно использует искусственный интеллект в разработке, что позволяет небольшой команде обходиться без большого штата программистов. Однако один из сотрудников нашёл нейросети другое применение. Как выяснили жур"
+    },
+    {
       "dzen_id": "6b1affc1da40f44389e46814",
       "title": "Нейросети дня, 8–9 декабря 2026 г.: картинки за две секунды на iPhone, цифровые города и нейросеть, переписывающая другие нейросети",
       "dzen_url": "https://dzen.ru/a/axr_wdpA9EOJ5GgU",
@@ -6814,11 +6825,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 628,
-    "fully_titled_from_archived_public_feed": 573,
+    "total_cataloged_editorial_publications": 629,
+    "fully_titled_from_archived_public_feed": 574,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-11",
-  "coverage": "628 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "629 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
