@@ -21,6 +21,17 @@
       "excerpt": "Для генерации изображения размером 1024 × 1024 пикселей новой нейросети хватило 1,93 секунды на обычном смартфоне iPhone 17 Pro. Продолжаем знакомиться с новинками после предыдущего выпуска «Нейросетей дня»..."
     },
     {
+      "dzen_id": "6b1ad17e2680b012bd961261",
+      "title": "Хакеры платили до $700 за нейросети для взлома, не подозревая, что им продают",
+      "dzen_url": "https://dzen.ru/a/axrRfiaAsBK9lhJh",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-11T06:15:33+00:00",
+      "excerpt": "За доступ к якобы специализированному искусственному интеллекту для взлома компьютеров в даркнете просят от 60 до 700 долларов. 1 декабря российская компания Positive Technologies и специалисты AI Talent Hub университета ИТМО представили исследование «ИИ и кибербезопасность 2027»..."
+    },
+    {
       "dzen_id": "6b1ab39ac77e7d324b0c9347",
       "title": "Учёные выяснили, во сколько обойдётся слежка за вами с помощью нейросети",
       "dzen_url": "https://dzen.ru/a/axqzmsd-fTJLDJNH",
@@ -6792,11 +6803,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 626,
-    "fully_titled_from_archived_public_feed": 571,
+    "total_cataloged_editorial_publications": 627,
+    "fully_titled_from_archived_public_feed": 572,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-11",
-  "coverage": "626 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "627 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
