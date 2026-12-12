@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1c41762680b012bd9ea1f2",
+      "title": "Midjourney выпустила девятую версию с необычной способностью",
+      "dzen_url": "https://dzen.ru/a/axxBdiaAsBK9nqHy",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-12T04:14:25+00:00",
+      "excerpt": "Нейросеть начинает рисовать картинку ещё до того, как вы закончили описывать её. 9 декабря Midjourney V9 стала основной моделью популярного генератора изображений. Разработчики улучшили отрисовку мелких деталей, текстур и надписей..."
+    },
+    {
       "dzen_id": "6b1c221fda40f44389e7ea58",
       "title": "OpenAI и Anthropic засекретили результаты исследований, а Binance переместила биткоины на $11,7 млрд",
       "dzen_url": "https://dzen.ru/a/axwiH9pA9EOJ5-pY",
@@ -6869,11 +6880,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 633,
-    "fully_titled_from_archived_public_feed": 578,
+    "total_cataloged_editorial_publications": 634,
+    "fully_titled_from_archived_public_feed": 579,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-12",
-  "coverage": "633 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "634 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
