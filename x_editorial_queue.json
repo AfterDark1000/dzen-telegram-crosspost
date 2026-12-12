@@ -3193,6 +3193,13 @@
       "with_image": false
     },
     {
+      "id": "openai-gpt-63-astra-20261211",
+      "dzen_title": "OpenAI выпустила GPT-6.3 Astra, которой можно поручить работу на целые сутки",
+      "x_text": "@OpenAI выпустила GPT-6.3 Astra. Нативное понимание аудио и видео, многочасовая самостоятельная работа в Codex, тройной объём использования для Plus, Pro и Business. В Terminal-Bench 4.1 модель обошла Claude Fable 5.2 при более чем десятикратной разнице в стоимости задания.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "openai-gpt-7-rumors-investigation-20261125",
       "dzen_title": "GPT-7 уже существует? Какого монстра OpenAI выращивает за закрытыми дверями",
       "x_text": "10 трлн параметров в утечках, 10 000 ИИ-агентов в реальном эксперименте и закрытая модель @OpenAI, превосходящая GPT-6.2. Что известно о GPT-7 и разработках, которые Альтман держит под замком?\n\nhttps://iipike.ru/articles/openai-gpt-7-rumors-investigation-20261125/",
@@ -4296,13 +4303,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "openai-gpt-63-astra-20261211",
-      "dzen_title": "OpenAI выпустила GPT-6.3 Astra, которой можно поручить работу на целые сутки",
-      "x_text": "@OpenAI выпустила GPT-6.3 Astra. Нативное понимание аудио и видео, многочасовая самостоятельная работа в Codex, тройной объём использования для Plus, Pro и Business. В Terminal-Bench 4.1 модель обошла Claude Fable 5.2 при более чем десятикратной разнице в стоимости задания.",
-      "status": "approved",
-      "include_dzen_link": false
     }
   ]
 }
