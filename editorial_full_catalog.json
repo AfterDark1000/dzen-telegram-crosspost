@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1c41762680b012bd9ea1f3",
+      "title": "Производитель «Оземпика» доверил разработку новых лекарств роботам и нейросетям. Они работают 24/7",
+      "dzen_url": "https://dzen.ru/a/axxBdiaAsBK9nqHz",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-12T06:01:20+00:00",
+      "excerpt": "Фармацевтическая компания Novo Nordisk вложила 250 миллионов долларов в исследовательский комплекс, где часть лабораторной работы возьмут на себя искусственный интеллект и роботы. О его открытии компания объявила 2 декабря..."
+    },
+    {
       "dzen_id": "6b1c41762680b012bd9ea1f2",
       "title": "Midjourney выпустила девятую версию с необычной способностью",
       "dzen_url": "https://dzen.ru/a/axxBdiaAsBK9nqHy",
@@ -6880,11 +6891,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 634,
-    "fully_titled_from_archived_public_feed": 579,
+    "total_cataloged_editorial_publications": 635,
+    "fully_titled_from_archived_public_feed": 580,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-12",
-  "coverage": "634 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "635 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
