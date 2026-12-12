@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1796991546
+    "verified_at": 1797077890
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -3648,8 +3648,12 @@
       "id": "sans-ai-font-anti-scraping-20261202",
       "dzen_title": "Австралийцы придумали шрифт, который превращает обычный текст в абракадабру для ИИ",
       "x_text": "Австралийский университет RMIT и TBWA представили Sans AI: шрифт подменяет коды букв, затрудняя автоматический сбор текстов для обучения ИИ. Расширение для Chrome бесплатное. Распознавание текста со скриншота обходит защиту.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b197fb8c77e7d324b05749b",
+      "dzen_url": "https://dzen.ru/a/axl_uMd-fTJLBXSb",
+      "buffer_post_id": "6b1d3b8b669944ad5fd0fb25",
+      "with_image": false
     },
     {
       "id": "satya-nadella-capitalism-ai-tokens-20261117",
