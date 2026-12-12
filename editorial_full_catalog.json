@@ -21,6 +21,17 @@
       "excerpt": "В новой версии нейросети разработчики увеличили объём использования для подписчиков Plus, Pro и Business сразу в три раза. 11 декабря OpenAI представила GPT-6.3 Astra. В Codex появился режим Persistent Mode, позволяющий нейросети самостоятельно работать над одним поручением в течение многих часов..."
     },
     {
+      "dzen_id": "6b1c7d522680b012bd9ff46f",
+      "title": "В ChatGPT появился видеоредактор CapCut. Теперь ролики можно монтировать текстовыми командами",
+      "dzen_url": "https://dzen.ru/a/axx9UiaAsBK9n_Rv",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-12T10:01:16+00:00",
+      "excerpt": "Загружаете несколько видео, объясняете, что из них нужно собрать, и получаете смонтированный ролик, который можно дальше редактировать. 30 ноября CapCut объявила о запуске своего плагина для ChatGPT. После..."
+    },
+    {
       "dzen_id": "6b1c60d1c77e7d324b16a394",
       "title": "Милый бухгалтер? 85 тысяч компаний доверили Claude свои финансы",
       "dzen_url": "https://dzen.ru/a/axxg0cd-fTJLFqOU",
@@ -6913,11 +6924,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 637,
-    "fully_titled_from_archived_public_feed": 582,
+    "total_cataloged_editorial_publications": 638,
+    "fully_titled_from_archived_public_feed": 583,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-12",
-  "coverage": "637 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "638 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
