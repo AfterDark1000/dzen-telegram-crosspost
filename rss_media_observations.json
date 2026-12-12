@@ -146,6 +146,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/anything-ai-app-builder-shutdown-20261206/cover.jpg",
+      "sha256": "dd9e46140313dfbb13d18d087c53df53aa40311f7bfa0f8aaaf67ce1c38fc97f",
+      "confirmed_at_utc": "2026-12-12T09:36:43Z",
+      "publication_url": "https://dzen.ru/a/axucOyaAsBK9mrB-",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1b9c3b2680b012bd9ab07e_6b1b9c3bd48ca10b64a4ef53/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/apple-cornell-fastframes-20261117/cover.jpg",
       "sha256": "42f7559b6552d1e978070f0f291071e6ee94a15d92e475596bcb84fc5314c265",
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
@@ -266,6 +274,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/coding-agents-sycophancy-tpr-bench-20261201/cover.jpg",
+      "sha256": "79d4d61b79e8a7e0b267b6241a23073da95ec141479b8596017de640c65c9455",
+      "confirmed_at_utc": "2026-12-12T09:36:43Z",
+      "publication_url": "https://dzen.ru/a/axswhsd-fTJLD3r1",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1b3086c77e7d324b0f7af5_6b1b30867b92a35b7f325ec9/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/deepshard-truffle-home-ai-computer-20261130/cover.jpg",
       "sha256": "bd411741925a2e236355c4e17a2f94359b14a20c903f0c8aab9ad889d5667381",
       "confirmed_at_utc": "2026-12-07T08:13:24Z",
@@ -311,6 +327,14 @@
       "confirmed_at_utc": "2026-12-08T18:28:42Z",
       "publication_url": "https://dzen.ru/a/axbpyiaAsBK9fp63",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b16e9ca2680b012bd7e9eb7_6b16e9cb7b92a35b7f318c0e/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/float-claude-code-insider-theft-20261203/cover.jpg",
+      "sha256": "a09722b33bd0027c6dad88f2ed4995d79a752153811bf6d2b633bc50b5f01964",
+      "confirmed_at_utc": "2026-12-12T09:36:43Z",
+      "publication_url": "https://dzen.ru/a/axsPzcd-fTJLDrXi",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1b0fcdc77e7d324b0eb5e2_6b1b0fcdd48ca10b64a4defc/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -431,6 +455,14 @@
       "confirmed_at_utc": "2026-12-04T07:57:55Z",
       "publication_url": "https://dzen.ru/a/aw6N_NpA9EOJvrR2",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0e8dfcda40f44389beb476_6b0e8dfc9d327f0eb0475b1c/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/llm-agents-autonomous-model-safety-20261203/cover.jpg",
+      "sha256": "e090858a5e1e91078f2b7326d60869113d59ffad704f6edfd9e775a3a76d6b30",
+      "confirmed_at_utc": "2026-12-12T09:36:43Z",
+      "publication_url": "https://dzen.ru/a/axwFmyaAsBK9nU3l",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1c059b2680b012bd9d4de5_6b1c059ba422dc17e0fdfb3b/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -578,6 +610,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/pt-itmo-fake-hacker-ai-20261201/cover.jpg",
+      "sha256": "eecd42976a9669fce7cd0088f30c7e7c1040c68ec15ce0dfc9e6d8f509acfac3",
+      "confirmed_at_utc": "2026-12-12T09:36:43Z",
+      "publication_url": "https://dzen.ru/a/axrRfiaAsBK9lhJh",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1ad17e2680b012bd961261_6b1ad17ed48ca10b64a4d465/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/qure-ai-lung-cancer-missed-xray-20261202/cover.jpg",
       "sha256": "ae0e4e6dad6edfa07d5eb3a5f8dcddd7541fb79d99813942df78413a826258a6",
       "confirmed_at_utc": "2026-12-11T15:11:30Z",
@@ -647,6 +687,14 @@
       "confirmed_at_utc": "2026-12-10T03:03:34Z",
       "publication_url": "https://dzen.ru/a/axeWO8d-fTJL-dmj",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b17963bc77e7d324bf9d9a3_6b17963b9d327f0eb048e2da/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/tbc-rat-neurons-blackjack-20261202/cover.jpg",
+      "sha256": "da10e250ee5860584164643256ba3628a6f9af798712cae83565a94cd497e7d0",
+      "confirmed_at_utc": "2026-12-12T09:36:43Z",
+      "publication_url": "https://dzen.ru/a/axrwGiaAsBK9lsW3",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1af01a2680b012bd96c5b7_6b1af01a87851a5c7de491f9/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
