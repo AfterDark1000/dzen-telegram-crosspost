@@ -21,6 +21,17 @@
       "excerpt": "В новой версии нейросети разработчики увеличили объём использования для подписчиков Plus, Pro и Business сразу в три раза. 11 декабря OpenAI представила GPT-6.3 Astra. В Codex появился режим Persistent Mode, позволяющий нейросети самостоятельно работать над одним поручением в течение многих часов..."
     },
     {
+      "dzen_id": "6b1cb8ff2680b012bda14ae7",
+      "title": "Российские нейросети хотят обучать на научном наследии СССР",
+      "dzen_url": "https://dzen.ru/a/axy4_yaAsBK9oUrn",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-12T14:00:31+00:00",
+      "excerpt": "Диссертации, чертежи и научные отчёты советских учёных станут основой для обучения отечественных моделей искусственного интеллекта. На VI Конгрессе молодых учёных, проходившем 2–4 декабря в Санкт-Петербурге,..."
+    },
+    {
       "dzen_id": "6b1c98fcc77e7d324b17f7c0",
       "title": "Составлен рейтинг самых подхалимских нейросетей",
       "dzen_url": "https://dzen.ru/a/axyY_Md-fTJLF_fA",
@@ -6935,11 +6946,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 639,
-    "fully_titled_from_archived_public_feed": 584,
+    "total_cataloged_editorial_publications": 640,
+    "fully_titled_from_archived_public_feed": 585,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-12",
-  "coverage": "639 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "640 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
