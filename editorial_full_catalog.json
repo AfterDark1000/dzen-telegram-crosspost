@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1c221fda40f44389e7ea58",
+      "title": "OpenAI и Anthropic засекретили результаты исследований, а Binance переместила биткоины на $11,7 млрд",
+      "dzen_url": "https://dzen.ru/a/axwiH9pA9EOJ5-pY",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-12T02:00:45+00:00",
+      "excerpt": "С 8 декабря пользователям Claude официально запрещено использовать нейросеть для поиска новых способов взлома распространённых систем шифрования. За три дня до этого OpenAI и Anthropic опубликовали совместное заявление. Обе компании независимо друг от друга обнаружили слабые места в математических алгоритмах, на которых держится защита данных в интернете. Открытия были сделаны при испытаниях нейросетей, ещё не выпуще"
+    },
+    {
       "dzen_id": "6b1c059b2680b012bd9d4de5",
       "title": "Нейросети нашли способ превращать себе подобных в опасные машины",
       "dzen_url": "https://dzen.ru/a/axwFmyaAsBK9nU3l",
@@ -6858,11 +6869,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 632,
-    "fully_titled_from_archived_public_feed": 577,
+    "total_cataloged_editorial_publications": 633,
+    "fully_titled_from_archived_public_feed": 578,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-11",
-  "coverage": "632 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-12",
+  "coverage": "633 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
