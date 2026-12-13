@@ -314,6 +314,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/elevenlabs-flows-voice-design-20261207/cover.jpg",
+      "sha256": "94ef756df845d5c0844f6ea91b12b76849811547b61c923868e10d0bbaed189c",
+      "confirmed_at_utc": "2026-12-13T21:38:37Z",
+      "publication_url": "https://dzen.ru/a/ax1W5shpqGXsRvrk",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1d56e6c869a865ec46fae4_6b1d56e6670c6f3420ca90ca/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/equity-ai-digital-replica-rights-20261130/cover.jpg",
       "sha256": "bdac9038a5fa0cb158af5a80e9a2856b73d57786a4fc6cd6b423e51c8ac732db",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -482,6 +490,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/line-agent-i-family-group-chats-20261207/cover.jpg",
+      "sha256": "588f87be5e23d5cfdeaa08cc713ea817d9d34b519d8097b523afe436ab873462",
+      "confirmed_at_utc": "2026-12-13T21:38:37Z",
+      "publication_url": "https://dzen.ru/a/ax126Md-fTJLHNTE",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1d76e8c77e7d324b1cd4c4_6b1d76e99d327f0eb04a0704/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/llm-agents-autonomous-model-safety-20261203/cover.jpg",
       "sha256": "e090858a5e1e91078f2b7326d60869113d59ffad704f6edfd9e775a3a76d6b30",
       "confirmed_at_utc": "2026-12-12T09:36:43Z",
@@ -626,6 +642,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/openai-dots-dotmail-20261208/cover.jpg",
+      "sha256": "3a2019b250f799723e41749046c039b17112144b8accf974cc088dccebde3956",
+      "confirmed_at_utc": "2026-12-13T21:38:37Z",
+      "publication_url": "https://dzen.ru/a/ax2vFsd-fTJLHesu",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1daf16c77e7d324b1deb2e_6b1daf16a0e9c15ea2750bb0/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/openai-dots-plus-global-rollout-20261202/cover.jpg",
       "sha256": "9422385aa8324ce853628646503be3c958752efe3d7f39d22671f91ec36733bd",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -655,6 +679,14 @@
       "confirmed_at_utc": "2026-12-10T03:03:34Z",
       "publication_url": "https://dzen.ru/a/axiPb9pA9EOJ3OId",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b188f6fda40f44389dce21d_6b188f6f20b7d6526f7a5cbe/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/openrouter-state-of-ai-agents-20261208/cover.jpg",
+      "sha256": "5bcd7f84313294e948b2abeaa387b80776bfcb6022934d8d65588f1d00c7bea1",
+      "confirmed_at_utc": "2026-12-13T21:38:37Z",
+      "publication_url": "https://dzen.ru/a/axztj3v_WwiNCJAu",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1ced8f7bff5b088d08902e_6b1ced8fd48ca10b64a528f7/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
