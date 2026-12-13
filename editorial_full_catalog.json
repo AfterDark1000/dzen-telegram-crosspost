@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1d76e8c77e7d324b1cd4c4",
+      "title": "Нейросети добрались до семейных чатов: японцы придумали им новую роль",
+      "dzen_url": "https://dzen.ru/a/ax126Md-fTJLHNTE",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-13T03:01:46+00:00",
+      "excerpt": "Теперь, чтобы подключить искусственный интеллект к разговору, достаточно обратиться к нему по имени прямо в переписке. 7 декабря японская компания LY Corporation запустила в мессенджере LINE новую функцию. В личных и групповых чатах появился общий ИИ-помощник Agent i. Достаточно написать @Agent i и задать вопрос. Нейросеть учитывает содержание последних 300 текстовых сообщений, а её ответ видят все участники разговор"
+    },
+    {
       "dzen_id": "6b1d56e6c869a865ec46fae4",
       "title": "ElevenLabs нашла необычный способ подбирать голоса для героев фильмов и игр",
       "dzen_url": "https://dzen.ru/a/ax1W5shpqGXsRvrk",
@@ -6968,11 +6979,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 642,
-    "fully_titled_from_archived_public_feed": 587,
+    "total_cataloged_editorial_publications": 643,
+    "fully_titled_from_archived_public_feed": 588,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-12",
-  "coverage": "642 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-13",
+  "coverage": "643 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
