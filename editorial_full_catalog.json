@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1e03b07bff5b088d0b68a5",
+      "title": "Мозг робота уменьшили на 60%, и он стал лучше справляться с заданиями",
+      "dzen_url": "https://dzen.ru/a/ax4DsHv_WwiNC2il",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-13T11:01:16+00:00",
+      "excerpt": "Нейросеть для управления роботами удалось запустить даже на миниатюрном компьютере Raspberry Pi 5. 4 декабря испанская компания Multiverse Computing представила Ash, компактную модель искусственного интеллекта,..."
+    },
+    {
       "dzen_id": "6b1de3b9c869a865ec49c19e",
       "title": "ИИ нашел новый коронавирус?",
       "dzen_url": "https://dzen.ru/a/ax3juchpqGXsScGe",
@@ -7012,11 +7023,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 646,
-    "fully_titled_from_archived_public_feed": 591,
+    "total_cataloged_editorial_publications": 647,
+    "fully_titled_from_archived_public_feed": 592,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-13",
-  "coverage": "646 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "647 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
