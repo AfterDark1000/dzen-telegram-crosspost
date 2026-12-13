@@ -194,6 +194,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/capcut-chatgpt-video-editing-20261130/cover.jpg",
+      "sha256": "4c30a912fddb235903e673fdb6a29d4fc8575653487998733852cdfee8b3324e",
+      "confirmed_at_utc": "2026-12-13T04:28:51Z",
+      "publication_url": "https://dzen.ru/a/axx9UiaAsBK9n_Rv",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1c7d522680b012bd9ff46f_6b1c7d537b92a35b7f32a0fb/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/cerence-elevenlabs-voice-patent-lawsuit-20261119/cover.jpg",
       "sha256": "f9dc3857a7ee1418707f194c107299d39c74ff2c8b2b564651efa0d8c09a4b3c",
       "confirmed_at_utc": "2026-12-06T20:32:42Z",
@@ -255,6 +263,14 @@
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
       "publication_url": "https://dzen.ru/a/axH76SaAsBK9YJye",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b11fbe92680b012bd609c9e_6b11fbe9a0e9c15ea2730f1e/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/claude-quickbooks-accounting-20261208/cover.jpg",
+      "sha256": "ccad87741911d56acaab4a625ca2a054283180ee74079caf3bf07f26ae3a82c1",
+      "confirmed_at_utc": "2026-12-13T04:28:51Z",
+      "publication_url": "https://dzen.ru/a/axxg0cd-fTJLFqOU",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1c60d1c77e7d324b16a394_6b1c60d17b92a35b7f329f64/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -410,6 +426,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/gray-swan-frontier-hazard-sycophancy-20261201/cover.jpg",
+      "sha256": "db3500a0591a5a1917c3d49ae08e282303d98122f384cdb52626e7565dc3b40a",
+      "confirmed_at_utc": "2026-12-13T04:28:51Z",
+      "publication_url": "https://dzen.ru/a/axyY_Md-fTJLF_fA",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1c98fcc77e7d324b17f7c0_6b1c98fc87851a5c7de4da08/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/gtx-1660-super-dgx-spark-llama-cpp-20261201/cover.jpg",
       "sha256": "40eae0035aeb02eea86a9e1e5a02351a7b5d345b23c97ad3e099941b5ad23e54",
       "confirmed_at_utc": "2026-12-08T02:01:23Z",
@@ -514,11 +538,27 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/midjourney-v9-release-20261209/cover.jpg",
+      "sha256": "046632835cf2b8cd9a98dbcddd4a621cef15340aad07ef706ca2300779069db6",
+      "confirmed_at_utc": "2026-12-13T04:28:51Z",
+      "publication_url": "https://dzen.ru/a/axxBdiaAsBK9nqHy",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1c41762680b012bd9ea1f2_6b1c41769450671536b5330f/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/mistral-crashtral-car-crash-prediction-20261203/cover.jpg",
       "sha256": "66e41e2a58219590149935d9a80502ea77c344e88f5d383ff6b71662811666d3",
       "confirmed_at_utc": "2026-12-08T02:01:23Z",
       "publication_url": "https://dzen.ru/a/axR32NpA9EOJ0L9W",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1477d8da40f44389d0bf56_6b1477d8d48ca10b64a3b3c2/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/novo-amazon-autonomous-ai-labs-20261202/cover.jpg",
+      "sha256": "9dd28f0d08736a155ab2c125c7d23d3895f3c1c7ba5f993f3101537ebab32d7b",
+      "confirmed_at_utc": "2026-12-13T04:28:51Z",
+      "publication_url": "https://dzen.ru/a/axxBdiaAsBK9nqHz",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1c41762680b012bd9ea1f3_6b1c4176a0e9c15ea274e4a2/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -543,6 +583,14 @@
       "confirmed_at_utc": "2026-12-10T22:45:33Z",
       "publication_url": "https://dzen.ru/a/axnWssd-fTJLB33n",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b19d6b2c77e7d324b077de7_6b19d6b29450671536b4af6c/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/openai-anthropic-cryptography-binance-20261208/cover.jpg",
+      "sha256": "9896a1c6e2121cc52be52e17e559997d185398f95165b9f6f5401536c31ae777",
+      "confirmed_at_utc": "2026-12-13T04:28:51Z",
+      "publication_url": "https://dzen.ru/a/axwiH9pA9EOJ5-pY",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1c221fda40f44389e7ea58_6b1c22c3a372f7259e6fd862/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -583,6 +631,14 @@
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
       "publication_url": "https://dzen.ru/a/axIKJ9pA9EOJyXsw",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b120a27da40f44389c97b30_6b120a2720b7d6526f7953ef/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/openai-gpt-63-astra-20261211/cover.jpg",
+      "sha256": "3fb540276ee0e32bfee773d420d4b8762b394830dc708de1a733fe7f761dc625",
+      "confirmed_at_utc": "2026-12-13T04:28:51Z",
+      "publication_url": "https://dzen.ru/a/axzi5iaAsBK9ojo_",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1ce2e62680b012bda23a3f_6b1ce2e79d327f0eb049ef86/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -631,6 +687,14 @@
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
       "publication_url": "https://dzen.ru/a/axHYLSaAsBK9X9Aw",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b11d82d2680b012bd5fd030_6b11d82da422dc17e0fc31a0/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/russia-soviet-science-ai-training-20261205/cover.jpg",
+      "sha256": "2e6c8f0bc29ee4217a27f9b3db7106c37f3434c97a5156a5d902f1e8535c2d03",
+      "confirmed_at_utc": "2026-12-13T04:28:51Z",
+      "publication_url": "https://dzen.ru/a/axy4_yaAsBK9oUrn",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1cb8ff2680b012bda14ae7_6b1cb8ffa0e9c15ea274ec92/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
