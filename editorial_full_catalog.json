@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1daf16c77e7d324b1deb2e",
+      "title": "OpenAI раздала персональным ИИ-агентам собственные почтовые адреса",
+      "dzen_url": "https://dzen.ru/a/ax2vFsd-fTJLHesu",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-13T05:01:17+00:00",
+      "excerpt": "Теперь поручить нейросети работу можно обычным электронным письмом, даже не открывая ChatGPT. 8 декабря OpenAI начала подключать электронную почту к персональным ИИ-агентам Dots. Каждый помощник получает собственный адрес в домене dotmail..."
+    },
+    {
       "dzen_id": "6b1d76e8c77e7d324b1cd4c4",
       "title": "Нейросети добрались до семейных чатов: японцы придумали им новую роль",
       "dzen_url": "https://dzen.ru/a/ax126Md-fTJLHNTE",
@@ -6979,11 +6990,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 643,
-    "fully_titled_from_archived_public_feed": 588,
+    "total_cataloged_editorial_publications": 644,
+    "fully_titled_from_archived_public_feed": 589,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-13",
-  "coverage": "643 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "644 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
