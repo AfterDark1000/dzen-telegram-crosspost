@@ -3604,8 +3604,12 @@
       "id": "sabi-brainllm-glance-brain-decoding-20261203",
       "dzen_title": "Учёные проверили, насколько близко нейросети подобрались к чтению человеческих мыслей",
       "x_text": "Стартап Sabi представил BrainLLM: по 10 секундам ЭЭГ нейросеть пытается определить, что видел человек. Точность выбора одной из 40 категорий — 36%, случайного угадывания — 2,5%. До чтения произвольных мыслей ещё далеко.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b1a390e2680b012bd9282e3",
+      "dzen_url": "https://dzen.ru/a/axo5DiaAsBK9koLj",
+      "buffer_post_id": "6b1de43657640054284856bf",
+      "with_image": true
     },
     {
       "id": "sabre-grok-bot-travel-connector-20261117",
