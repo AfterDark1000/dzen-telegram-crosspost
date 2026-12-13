@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1797077890
+    "verified_at": 1797164270
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -3899,8 +3899,12 @@
       "id": "tbc-rat-neurons-blackjack-20261202",
       "dzen_title": "«Матрица» наоборот: американцы привезли в Лас-Вегас 150 тысяч клеток крысиного мозга и нашли им необычное занятие",
       "x_text": "150 тысяч живых нейронов крысы помогли роботу сыграть в блэкджек на конференции @awscloud в Лас-Вегасе. Стартап @BioComputingCo изучает, как распределять вычисления между живыми клетками и кремниевыми чипами ради экономии электричества.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b1af01a2680b012bd96c5b7",
+      "dzen_url": "https://dzen.ru/a/axrwGiaAsBK9lsW3",
+      "buffer_post_id": "6b1e8cf3bee0e9daaedc0b9d",
+      "with_image": false
     },
     {
       "id": "telegram-dictator-mac-ai-agent-20261202",
