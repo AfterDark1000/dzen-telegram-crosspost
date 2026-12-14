@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1f4010c77e7d324b269462",
+      "title": "Программист устроил соревнование 12 нейросетей на девятилетней видеокарте",
+      "dzen_url": "https://dzen.ru/a/ax9AEMd-fTJLJpRi",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-14T12:32:26+00:00",
+      "excerpt": "Российская GigaChat4 уступила китайской Qwen4 в общем зачёте, но получила должность автора текстов. 5 декабря разработчик под псевдонимом SkalolazOther опубликовал на Хабре результаты необычного эксперимента. Он решил собрать команду ИИ-помощников, которые будут распределять между собой работу над программными проектами. Все нейросети запускались локально на GeForce GTX 1080 Ti с 11 ГБ видеопамяти, выпущенной ещё в 2"
+    },
+    {
       "dzen_id": "6b1f200e7bff5b088d0e327f",
       "title": "Нейросеть Google научилась делать с обычными рисунками то, для чего раньше требовались навыки программирования",
       "dzen_url": "https://dzen.ru/a/ax8gDnv_WwiNDjJ_",
@@ -7100,11 +7111,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 654,
-    "fully_titled_from_archived_public_feed": 599,
+    "total_cataloged_editorial_publications": 655,
+    "fully_titled_from_archived_public_feed": 600,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-14",
-  "coverage": "654 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "655 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
