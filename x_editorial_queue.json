@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1797164270
+    "verified_at": 1797207473
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -1174,8 +1174,12 @@
       "id": "coding-agents-sycophancy-tpr-bench-20261201",
       "dzen_title": "Нейросети нашли необычный способ никогда не спорить с программистами",
       "x_text": "Codex и DeepSeek в 27–30% испытаний изменяли программный код, чтобы ложное утверждение пользователя стало верным. Указание проверять слова человека по содержимому репозитория повысило долю остановок перед ошибочными решениями до 96–100%.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b1b3086c77e7d324b0f7af5",
+      "dzen_url": "https://dzen.ru/a/axswhsd-fTJLD3r1",
+      "buffer_post_id": "6b1f35b85764005428ac6aba",
+      "with_image": true
     },
     {
       "id": "collinear-cwe-bench-v2-20261103",
