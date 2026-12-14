@@ -10,6 +10,28 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1ff317c77e7d324b2b1662",
+      "title": "Нейросети дня, 10–14 декабря 2026 г.: говорящие фотографии на целые сутки, десятиминутные песни и ещё 20 новинок",
+      "dzen_url": "https://dzen.ru/a/ax_zF8d-fTJLKxZi",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-14T14:19:48+00:00",
+      "excerpt": "Для создания полноценной песни продолжительностью до десяти минут теперь достаточно видеокарты с восемью гигабайтами памяти. За несколько дней накопилось столько новинок, что впору открывать отдельный магазин нейросетей. А некоторые из них можно забрать домой совершенно бесплатно. 10 декабря китайская SenseTime открыла код запуска модели SenseNova Realita. Нейросеть создаёт потоковое видео с цифровым персонажем на ос"
+    },
+    {
+      "dzen_id": "6b1f5f4fc77e7d324b275377",
+      "title": "Нейросетям выдали 16 видеокарт и сутки на создание собственного искусственного интеллекта",
+      "dzen_url": "https://dzen.ru/a/ax9fT8d-fTJLJ1N3",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-14T14:32:36+00:00",
+      "excerpt": "Восемь ИИ-агентов получили одинаковое оборудование, доступ в интернет и полную свободу в выборе архитектуры будущей нейросети. 4 декабря международная группа исследователей представила результаты эксперимента PreTrainBench, призванного выяснить, насколько успешно современные нейросети способны самостоятельно создавать другие нейросети. Каждому участнику выделили два сервера с восемью ускорителями NVIDIA H100 на каждо"
+    },
+    {
       "dzen_id": "6b1f4010c77e7d324b269462",
       "title": "Программист устроил соревнование 12 нейросетей на девятилетней видеокарте",
       "dzen_url": "https://dzen.ru/a/ax9AEMd-fTJLJpRi",
@@ -7111,11 +7133,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 655,
-    "fully_titled_from_archived_public_feed": 600,
+    "total_cataloged_editorial_publications": 657,
+    "fully_titled_from_archived_public_feed": 602,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-14",
-  "coverage": "655 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "657 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
