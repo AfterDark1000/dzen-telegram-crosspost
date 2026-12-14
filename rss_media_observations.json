@@ -82,6 +82,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ai-museum-bat-coronavirus-20261204/cover.jpg",
+      "sha256": "0ad266805df412641fd0307842ac1d7d1edce8d65467acdae8d27eca79ad0412",
+      "confirmed_at_utc": "2026-12-14T14:07:34Z",
+      "publication_url": "https://dzen.ru/a/ax3juchpqGXsScGe",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1de3b9c869a865ec49c19e_6b1de3b987851a5c7de4fd8b/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-olivia-rent-eviction-raleigh-20261119/cover.jpg",
       "sha256": "28fa743f51cb6ad82aca246628b8fe23c20148470b4fa5c822206740178a73ad",
       "confirmed_at_utc": "2026-12-08T02:01:23Z",
@@ -394,6 +402,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/github-copilot-fusion-20261207/cover.jpg",
+      "sha256": "533ecf2191b47fdfd76dc9e8ef32b0253be7069d9a4488fa64b40745c3fe8ace",
+      "confirmed_at_utc": "2026-12-14T14:07:34Z",
+      "publication_url": "https://dzen.ru/a/ax3HRsd-fTJLHnaa",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1dc746c77e7d324b1e769a_6b1dc7469d327f0eb04a0d31/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/google-cellgemma-cancer-immunotherapy-20261201/cover.jpg",
       "sha256": "142f1568d62870cd9aa6a57111e39efd6b2a0f2bb3cf7843ba4eb0179dc746ba",
       "confirmed_at_utc": "2026-12-09T11:24:12Z",
@@ -570,6 +586,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/multiverse-ash-compact-robot-model-20261204/cover.jpg",
+      "sha256": "5ad64b857f71069996d9522f475b8292e17f847e25f207699de856dda45e556c",
+      "confirmed_at_utc": "2026-12-14T14:07:34Z",
+      "publication_url": "https://dzen.ru/a/ax4DsHv_WwiNC2il",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1e03b07bff5b088d0b68a5_6b1e03b07b92a35b7f32c72d/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/novo-amazon-autonomous-ai-labs-20261202/cover.jpg",
       "sha256": "9dd28f0d08736a155ab2c125c7d23d3895f3c1c7ba5f993f3101537ebab32d7b",
       "confirmed_at_utc": "2026-12-13T04:28:51Z",
@@ -639,6 +663,14 @@
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
       "publication_url": "https://dzen.ru/a/aw2D06f05x1FjK1D",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0d83d3a7f4e71d458cad43_6b0d83da8f409871e92416e5/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/openai-claude-poincare-four-sphere-20261208/cover.jpg",
+      "sha256": "71e935b9b5a26695a1a6817e90f7caf98f59dca4827f31e88dc6dd4157aacff5",
+      "confirmed_at_utc": "2026-12-14T14:07:34Z",
+      "publication_url": "https://dzen.ru/a/ax4fZshpqGXsSwlw",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1e1f66c869a865ec4b0970_6b1e1f66670c6f3420ca9ecc/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -759,6 +791,14 @@
       "confirmed_at_utc": "2026-12-09T11:24:12Z",
       "publication_url": "https://dzen.ru/a/axc-QdpA9EOJ2OIA",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b173e41da40f44389d8e200_6b173e4120b7d6526f7a1c44/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/sber-mira-sign-language-20261204/cover.jpg",
+      "sha256": "bbaeff68e2d4796dc1a29c3600d16290f2cafb671740316dbf3ad676674f0266",
+      "confirmed_at_utc": "2026-12-14T14:07:34Z",
+      "publication_url": "https://dzen.ru/a/ax4_YMd-fTJLISrL",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1e3f60c77e7d324b212acb_6b1e3f60d48ca10b64a54c3e/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
