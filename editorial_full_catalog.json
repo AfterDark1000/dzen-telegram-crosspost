@@ -21,6 +21,17 @@
       "excerpt": "Для создания полноценной песни продолжительностью до десяти минут теперь достаточно видеокарты с восемью гигабайтами памяти. За несколько дней накопилось столько новинок, что впору открывать отдельный магазин нейросетей. А некоторые из них можно забрать домой совершенно бесплатно. 10 декабря китайская SenseTime открыла код запуска модели SenseNova Realita. Нейросеть создаёт потоковое видео с цифровым персонажем на ос"
     },
     {
+      "dzen_id": "6b1f9af2c77e7d324b28cff4",
+      "title": "Разработчик выиграл $427 500 на конкурсе интеллекта, заставив ИИ-агентов работать в команде",
+      "dzen_url": "https://dzen.ru/a/ax-a8sd-fTJLKM_0",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-14T18:32:30+00:00",
+      "excerpt": "Год назад победитель конкурса ARC Prize набрал всего 24,03% в тесте на способность искусственного интеллекта решать незнакомые задачи. 4 декабря организаторы ARC Prize 2026 объявили результаты нового соревнования. Разработчик И-Цзя Чэнь из проекта Fields Model набрал 91,25% и впервые за историю конкурса завоевал главный приз в размере 275 тысяч долларов. Общая сумма его наград, согласно официальной таблице результато"
+    },
+    {
       "dzen_id": "6b1f7bb7da40f44389f11875",
       "title": "Microsoft предложила запускать огромные нейросети на нескольких компьютерах, соединённых USB-кабелями",
       "dzen_url": "https://dzen.ru/a/ax97t9pA9EOJ8Rh1",
@@ -7144,11 +7155,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 658,
-    "fully_titled_from_archived_public_feed": 603,
+    "total_cataloged_editorial_publications": 659,
+    "fully_titled_from_archived_public_feed": 604,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-14",
-  "coverage": "658 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "659 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
