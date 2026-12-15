@@ -4397,6 +4397,13 @@
       "x_text": "GPT-6.3 Astra от @OpenAI за 38 минут создала научно-популярный фильм и интерактивное пособие. Расходы через OpenRouter — $10,12. Основатель Game Science отдельно продемонстрировал мультфильм, созданный той же моделью за 53 минуты с помощью Blender.",
       "status": "approved",
       "include_dzen_link": false
+    },
+    {
+      "id": "gpt-63-astra-cyberpunk-honor-of-kings-20261212",
+      "dzen_title": "Новой нейросети OpenAI понадобилось всего 12 часов, чтобы создать игровой город в духе Cyberpunk 2077",
+      "x_text": "@xikhar показал игровой город в духе Cyberpunk 2077, созданный за 12 часов с помощью GPT-6.3 Astra, Unreal Engine, Blender и @fal. А предприниматель Фу Шэн получил браузерный прототип Honor of Kings за 20 минут. @OpenAI",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
