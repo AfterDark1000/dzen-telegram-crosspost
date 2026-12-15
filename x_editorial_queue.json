@@ -4471,6 +4471,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "prognoznik-release-20261215",
+      "dzen_title": "Как выиграть в «Прогнозах» Дзена с помощью нейросетей? Мы создали бесплатного помощника",
+      "x_text": "Прогнозник — бесплатное расширение ХПИИ для «Прогнозов» Дзена. Собирает события для анализа ИИ, ведёт историю и сравнивает результаты авторов. ПК и Яндекс Браузер на Android. https://iipike.ru/tools/prognoznik/",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
