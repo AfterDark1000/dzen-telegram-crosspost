@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b2121d27bff5b088d149728",
+      "title": "Нейросети дня, 14 декабря 2026 г.: управление компьютером голосом, виджеты на заказ и ещё 9 новинок",
+      "dzen_url": "https://dzen.ru/a/ayEh0nv_WwiNFJco",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-15T11:25:50+00:00",
+      "excerpt": "Теперь ChatGPT можно попросить поработать в графическом редакторе, наблюдая за результатом прямо на экране своего компьютера. За один день разработчики представили сразу несколько способов передать нейросетям управление компьютерами, смартфонами и приложениями. Не остались без обновлений и любители генеративного творчества. OpenAI представила новый способ взаимодействия с компьютером. Skydive непрерывно видит содержи"
+    },
+    {
       "dzen_id": "6b20946fc869a865ec5928b6",
       "title": "Claude нашел девятую планету Солнечной системы?",
       "dzen_url": "https://dzen.ru/a/ayCUb8hpqGXsWSi2",
@@ -7210,11 +7221,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 664,
-    "fully_titled_from_archived_public_feed": 609,
+    "total_cataloged_editorial_publications": 665,
+    "fully_titled_from_archived_public_feed": 610,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-15",
-  "coverage": "664 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "665 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
