@@ -32,6 +32,17 @@
       "excerpt": "Теперь ChatGPT можно попросить поработать в графическом редакторе, наблюдая за результатом прямо на экране своего компьютера. За один день разработчики представили сразу несколько способов передать нейросетям управление компьютерами, смартфонами и приложениями. Не остались без обновлений и любители генеративного творчества. OpenAI представила новый способ взаимодействия с компьютером. Skydive непрерывно видит содержи"
     },
     {
+      "dzen_id": "6b20db76c77e7d324b30bb1e",
+      "title": "Создатель Black Myth: Wukong предложил платить каждому человеку дивиденды от работы нейросетей",
+      "dzen_url": "https://dzen.ru/a/ayDbdsd-fTJLMLse",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-15T17:01:51+00:00",
+      "excerpt": "Китайский разработчик игр считает, что искусственный интеллект способен разрушить общественный договор, существовавший несколько столетий. 27 ноября основатель студии Game Science и создатель Black Myth: Wukong Фэн Цзи опубликовал эссе «Самый важный вопрос эпохи после ИИ»..."
+    },
+    {
       "dzen_id": "6b20b7edc869a865ec5a07e7",
       "title": "Глава Microsoft назвал условие, при котором капитализм может оказаться под угрозой",
       "dzen_url": "https://dzen.ru/a/ayC37chpqGXsWgfn",
@@ -7243,11 +7254,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 667,
-    "fully_titled_from_archived_public_feed": 612,
+    "total_cataloged_editorial_publications": 668,
+    "fully_titled_from_archived_public_feed": 613,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-15",
-  "coverage": "667 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "668 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
