@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b2035f0c77e7d324b2cc0b2",
+      "title": "Маленький ИИ против большого: американцы придумали нового надзирателя для нейросетей",
+      "dzen_url": "https://dzen.ru/a/ayA18Md-fTJLLMCy",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-15T06:02:14+00:00",
+      "excerpt": "Система безопасности из 350 тысяч параметров наблюдает за нейросетью, насчитывающей 501 миллиард параметров. 30 ноября американская компания Reflection AI выпустила Iris Cyber Probe, предназначенную для контроля над собственной языковой моделью Beam..."
+    },
+    {
       "dzen_id": "6b201a3a7bff5b088d1146c1",
       "title": "Нейросеть помогла внуку решить извечную проблему пожилых владельцев смартфонов",
       "dzen_url": "https://dzen.ru/a/ayAaOnv_WwiNEUbB",
@@ -7177,11 +7188,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 661,
-    "fully_titled_from_archived_public_feed": 606,
+    "total_cataloged_editorial_publications": 662,
+    "fully_titled_from_archived_public_feed": 607,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-15",
-  "coverage": "661 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "662 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
