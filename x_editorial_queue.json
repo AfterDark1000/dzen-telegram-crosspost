@@ -4404,6 +4404,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "artex-government-servers-vapor-panda-20261211",
+      "dzen_title": "Хакеры с искусственным интеллектом взломали 81 государственный сервер США менее чем за 13 часов",
+      "x_text": "По данным Infrawatch, хакеры взломали 81 государственный сервер США менее чем за 13 часов, предположительно используя ИИ-инструмент ARTEX. CrowdStrike отдельно сообщает об атаках с ARTEX на 290 организаций в почти 60 странах и территориях.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
