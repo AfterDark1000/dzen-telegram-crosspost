@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1797293876
+    "verified_at": 1797337081
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -251,8 +251,12 @@
       "id": "ai-museum-bat-coronavirus-20261204",
       "dzen_title": "ИИ нашел новый коронавирус?",
       "x_text": "Учёные из @Cambridge_Uni с помощью ИИ обнаружили генетические следы коронавирусов в 16 музейных образцах летучих мышей. Среди находок — неизвестный ранее родственник SARS-CoV-2. Способность заражать человека пока не установлена.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b1de3b9c869a865ec49c19e",
+      "dzen_url": "https://dzen.ru/a/ax3juchpqGXsScGe",
+      "buffer_post_id": "6b212fffc4522cd6ff0686c8",
+      "with_image": false
     },
     {
       "id": "ai-olivia-rent-eviction-raleigh-20261119",
