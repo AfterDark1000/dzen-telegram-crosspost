@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b2124adc869a865ec5cd16e",
+      "title": "GitHub под угрозой блокировки, зарубежный интернет хотят сделать платным. Как в России теперь работать с ИИ?",
+      "dzen_url": "https://dzen.ru/a/ayEkrchpqGXsXNFu",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-15T14:47:09+00:00",
+      "excerpt": "В один день появились сразу две новости, способные серьёзно осложнить жизнь российским разработчикам и пользователям искусственного интеллекта. 14 декабря «Коммерсантъ» сообщил о предстоящем судебном разбирательстве..."
+    },
+    {
       "dzen_id": "6b2121d27bff5b088d149728",
       "title": "Нейросети дня, 14 декабря 2026 г.: управление компьютером голосом, виджеты на заказ и ещё 9 новинок",
       "dzen_url": "https://dzen.ru/a/ayEh0nv_WwiNFJco",
@@ -7232,11 +7243,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 666,
-    "fully_titled_from_archived_public_feed": 611,
+    "total_cataloged_editorial_publications": 667,
+    "fully_titled_from_archived_public_feed": 612,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-15",
-  "coverage": "666 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "667 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
