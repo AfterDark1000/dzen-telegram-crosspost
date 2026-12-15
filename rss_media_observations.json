@@ -2,6 +2,14 @@
   "schema_version": 1,
   "items": [
     {
+      "path": "assets/dzen/agibot-chimelong-500-robots-20261204/cover.jpg",
+      "sha256": "82a36bdcc3aebc798767001713e10f650dbe53fa8d6120a336c51d84706bbbb4",
+      "confirmed_at_utc": "2026-12-15T13:58:03Z",
+      "publication_url": "https://dzen.ru/a/ax_9wXv_WwiNEOYi",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1ffdc17bff5b088d10e622_6b1ffdc1670c6f3420caeaa8/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-agents-mass-profiling-detectives-20261201/cover.jpg",
       "sha256": "ad468551f52ec5f9d0363c2eadc7006671f50dd33c2aa19e91eab72e3bdda7c4",
       "confirmed_at_utc": "2026-12-11T15:11:30Z",
@@ -47,6 +55,14 @@
       "confirmed_at_utc": "2026-12-04T07:57:55Z",
       "publication_url": "https://dzen.ru/a/aw6N_DTgv3nknSwo",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0e8dfc34e0bf79e49d2c28_6b0e8dfc7b92a35b7f30159b/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/ai-models-day-20261210-14/cover.jpg",
+      "sha256": "0cef9a42384bb1a6fe371e8446972cc381f20c11dc8be5fbd7f3d95efa88ce03",
+      "confirmed_at_utc": "2026-12-15T13:58:03Z",
+      "publication_url": "https://dzen.ru/a/ax_zF8d-fTJLKxZi",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1ff317c77e7d324b2b1662_6b1ff3179450671536b5ab4d/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -138,6 +154,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/andon-labs-ai-business-mmm-bench-20261205/cover.jpg",
+      "sha256": "9a38df20c7ccd4231a629de87e9c782c38e5ebcf49acb61997ebc656b69edc15",
+      "confirmed_at_utc": "2026-12-15T13:58:03Z",
+      "publication_url": "https://dzen.ru/a/ax6oQ8hpqGXsTcqe",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1ea843c869a865ec4dca9e_6b1ea843670c6f3420cab165/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/anthropic-ai-self-improvement-20261130/cover.jpg",
       "sha256": "e250b0e9e434de2ee489a1fbb58a5e60b00495e73e7dbf4ac7679793b92bfcc1",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -175,6 +199,14 @@
       "confirmed_at_utc": "2026-12-09T11:24:12Z",
       "publication_url": "https://dzen.ru/a/axdywyaAsBK9gcUI",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1772c32680b012bd81c508_6b1772c3a0e9c15ea273df1c/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/arc-prize-2026-fields-model-20261204/cover.jpg",
+      "sha256": "3234c33c3bfb0dbd839d2202fec5de44c6ecbc5c3f374ffeb1a66de1882b79e6",
+      "confirmed_at_utc": "2026-12-15T13:58:03Z",
+      "publication_url": "https://dzen.ru/a/ax-a8sd-fTJLKM_0",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1f9af2c77e7d324b28cff4_6b1f9af287851a5c7de52ebf/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -258,11 +290,35 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/claude-abueloos-grandparents-smartphone-20261206/cover.jpg",
+      "sha256": "29be6b6abb39164aec1315fe0d44b746744bc2efe12e19298c215140828c193e",
+      "confirmed_at_utc": "2026-12-15T13:58:03Z",
+      "publication_url": "https://dzen.ru/a/ayAaOnv_WwiNEUbB",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b201a3a7bff5b088d1146c1_6b201a3ad48ca10b64a59b7b/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/claude-apple-watch-20261201/cover.jpg",
       "sha256": "787ea4e5a625cf883922165529461d78f0f11ecaa85e0689b7dd5f50af2ec78a",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
       "publication_url": "https://dzen.ru/a/axLgdSaAsBK9ZkTv",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b12e0752680b012bd6644ef_6b12e075d48ca10b64a384ff/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/claude-car-noise-diagnosis-20261203/cover.jpg",
+      "sha256": "c2b5a3b814ab246f88feee89c27605173ad604fd268f5e6adcb9c3c286955b6b",
+      "confirmed_at_utc": "2026-12-15T13:58:03Z",
+      "publication_url": "https://dzen.ru/a/ax8EUcd-fTJLJTGS",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1f0451c77e7d324b253192_6b1f0451d48ca10b64a563f8/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/claude-dwarf-planet-tess-tno-2-20261208/cover.jpg",
+      "sha256": "c674b71a22120d5de0e9223ca9e7b5a961bfd20e6193c8a935e819649debef4b",
+      "confirmed_at_utc": "2026-12-15T13:58:03Z",
+      "publication_url": "https://dzen.ru/a/ayCUb8hpqGXsWSi2",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b20946fc869a865ec5928b6_6b20946f670c6f3420cafc4f/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -434,6 +490,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/google-pillowfort-game-creation-20261203/cover.jpg",
+      "sha256": "84b9aaa7db589a4322661b2ac9668aad9a6f75489f23e745d948015ae0f1cd1d",
+      "confirmed_at_utc": "2026-12-15T13:58:03Z",
+      "publication_url": "https://dzen.ru/a/ax8gDnv_WwiNDjJ_",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1f200e7bff5b088d0e327f_6b1f200eeba75d30aa74f88f/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/google-search-ai-training-controls-20261130/cover.jpg",
       "sha256": "41a3b5c48b7ee626681fe12a3273836c4104ef90203476468aec03682ad46b8c",
       "confirmed_at_utc": "2026-12-06T07:34:56Z",
@@ -455,6 +519,14 @@
       "confirmed_at_utc": "2026-12-13T04:28:51Z",
       "publication_url": "https://dzen.ru/a/axyY_Md-fTJLF_fA",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1c98fcc77e7d324b17f7c0_6b1c98fc87851a5c7de4da08/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/gtx-1080-ti-local-ai-benchmark-20261205/cover.jpg",
+      "sha256": "e287fe39485a84095959d55e3e34e7cddff8e64cccba89d3ffca315ba77179d4",
+      "confirmed_at_utc": "2026-12-15T13:58:03Z",
+      "publication_url": "https://dzen.ru/a/ax9AEMd-fTJLJpRi",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1f4010c77e7d324b269462_6b1f40109450671536b57fcc/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -538,6 +610,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/meomuru-inkigayo-ai-song-20261129/cover.jpg",
+      "sha256": "d19e8ad32fb02f6533db10837b6864e356ea9f4f2891665484a44f73ce610dbb",
+      "confirmed_at_utc": "2026-12-15T13:58:03Z",
+      "publication_url": "https://dzen.ru/a/ax7Eu8hpqGXsTk3z",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1ec4bbc869a865ec4e4df3_6b1ec4bb9d327f0eb04a281a/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/meta-ai-data-centers-net-zero-20261119/cover.jpg",
       "sha256": "d3efb661c55cbf8a0d9781d90f20245cf4259702145e461bf6dc69e9fbf96e62",
       "confirmed_at_utc": "2026-12-07T08:13:24Z",
@@ -567,6 +647,14 @@
       "confirmed_at_utc": "2026-12-06T20:32:42Z",
       "publication_url": "https://dzen.ru/a/axN-FiaAsBK9agiS",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b137e162680b012bd6a0892_6b137e16d48ca10b64a392a4/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/microsoft-usb4-rdma-local-ai-20261204/cover.jpg",
+      "sha256": "bd952843527bd98066f3a6043804a55a53e69c3308fa216ab72dfb5c1221e395",
+      "confirmed_at_utc": "2026-12-15T13:58:03Z",
+      "publication_url": "https://dzen.ru/a/ax97t9pA9EOJ8Rh1",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1f7bb7da40f44389f11875_6b1f7bb7670c6f3420cac4db/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -730,6 +818,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/pretrainbench-ai-trains-ai-20261204/cover.jpg",
+      "sha256": "41d1e029b7374353d43ec4176513ad5a00f7c97d4a468870c6011ee17421de7c",
+      "confirmed_at_utc": "2026-12-15T13:58:03Z",
+      "publication_url": "https://dzen.ru/a/ax9fT8d-fTJLJ1N3",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1f5f4fc77e7d324b275377_6b1f5f4f7b92a35b7f32e917/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/pt-itmo-fake-hacker-ai-20261201/cover.jpg",
       "sha256": "eecd42976a9669fce7cd0088f30c7e7c1040c68ec15ce0dfc9e6d8f509acfac3",
       "confirmed_at_utc": "2026-12-12T09:36:43Z",
@@ -743,6 +839,14 @@
       "confirmed_at_utc": "2026-12-11T15:11:30Z",
       "publication_url": "https://dzen.ru/a/axoSetpA9EOJ4ZxH",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1a127ada40f44389e19c47_6b1a127a20b7d6526f7aa2b6/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/reflection-iris-cyber-probe-20261130/cover.jpg",
+      "sha256": "40a03aa4419a097f1a213039bd89a3ab133b5777c8c906823529d9d9ddbfbfd1",
+      "confirmed_at_utc": "2026-12-15T13:58:03Z",
+      "publication_url": "https://dzen.ru/a/ayA18Md-fTJLLMCy",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2035f0c77e7d324b2cc0b2_6b2035f020b7d6526f7baabe/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -823,6 +927,14 @@
       "confirmed_at_utc": "2026-12-10T03:03:34Z",
       "publication_url": "https://dzen.ru/a/axeWO8d-fTJL-dmj",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b17963bc77e7d324bf9d9a3_6b17963b9d327f0eb048e2da/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/tacit-silent-speech-headphones-20261201/cover.jpg",
+      "sha256": "bd74308701df0e61be4dde2fe99ea61e5c80df2ee90efc4aff1297d4a470f756",
+      "confirmed_at_utc": "2026-12-15T13:58:03Z",
+      "publication_url": "https://dzen.ru/a/ax7j_8d-fTJLJIMR",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1ee3ffc77e7d324b248311_6b1ee400d48ca10b64a561e2/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
