@@ -4432,6 +4432,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "wikimedia-ai-hardware-costs-20261211",
+      "dzen_title": "Бум искусственного интеллекта в 3 раза увеличил расходы Википедии на оборудование",
+      "x_text": "У Википедии двойная проблема с ИИ: дата-центры взвинтили цены на комплектующие, а боты нагружают её серверы.\n\nПо данным @wikimedia, ежегодные расходы на закупку оборудования выросли с $4–5 млн до $13 млн.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
