@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1797250673
+    "verified_at": 1797293876
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -3647,8 +3647,12 @@
       "id": "russia-soviet-science-ai-training-20261205",
       "dzen_title": "Российские нейросети хотят обучать на научном наследии СССР",
       "x_text": "В Минобрнауки рассказали о планах использовать научное наследие СССР для обучения российских нейросетей.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b1cb8ff2680b012bda14ae7",
+      "dzen_url": "https://dzen.ru/a/axy4_yaAsBK9oUrn",
+      "buffer_post_id": "6b20873bac21d036a8c8fbc6",
+      "with_image": true
     },
     {
       "id": "russian-ai-subscriptions-investigation-20261127",
