@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b1ffdc17bff5b088d10e622",
+      "title": "В китайском парке развлечений уже работают 500 роботов, а теперь их хотят выпустить в город",
+      "dzen_url": "https://dzen.ru/a/ax_9wXv_WwiNEOYi",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-15T02:02:15+00:00",
+      "excerpt": "С роботами здесь можно сыграть в настольный теннис, позаниматься гимнастикой и даже пообщаться во время заселения в гостиницу. 24 сентября китайский производитель роботов AGIBOT совместно с Chimelong Group запустил масштабный проект в парке развлечений Chimelong Spaceship Park на острове Хэнцинь. Начинали с трёхсот машин. К декабрю, по данным производителя, их количество приблизилось к пятистам. Одни выступают на сце"
+    },
+    {
       "dzen_id": "6b1ff317c77e7d324b2b1662",
       "title": "Нейросети дня, 10–14 декабря 2026 г.: говорящие фотографии на целые сутки, десятиминутные песни и ещё 20 новинок",
       "dzen_url": "https://dzen.ru/a/ax_zF8d-fTJLKxZi",
@@ -7155,11 +7166,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 659,
-    "fully_titled_from_archived_public_feed": 604,
+    "total_cataloged_editorial_publications": 660,
+    "fully_titled_from_archived_public_feed": 605,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-14",
-  "coverage": "659 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-15",
+  "coverage": "660 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
