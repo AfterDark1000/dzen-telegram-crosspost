@@ -2923,8 +2923,11 @@
       "id": "kion-music-ai-releases-20261209",
       "dzen_title": "Нейросети завалили российский музыкальный сервис своими песнями",
       "threads_text": "78% новых музыкальных релизов в «КИОН Музыке» сгенерированы НЕЙРОСЕТЯМИ.\n\nСервису пришлось исключить ИИ-композиции при выборе артистов года и составить отдельный «Настоящий Чарт».\n\nСкоро пометка «исполняет человек» станет знаком качества.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b216b12c77e7d324b34495c",
+      "dzen_url": "https://dzen.ru/a/ayFrEsd-fTJLNElc",
+      "threads_post_id": "18121946606161856"
     },
     {
       "id": "kling40-runway-dev-api-30sec-20261028",
