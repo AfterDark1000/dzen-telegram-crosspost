@@ -32,6 +32,17 @@
       "excerpt": "А что, если заставить ChatGPT, Gemini, Claude и Алису соревноваться между собой в «Прогнозах» Дзена? Какая нейросеть заработает больше монет? Чтобы это выяснить, мы разработали собственное браузерное расширение — Прогнозник..."
     },
     {
+      "dzen_id": "6b21ed267bff5b088d170516",
+      "title": "Учёным раздали 400 подписок на Claude Code и проверили, ускорит ли она науку",
+      "dzen_url": "https://dzen.ru/a/ayHtJnv_WwiNFwUW",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-16T17:32:34+00:00",
+      "excerpt": "За полгода учёные с доступом к нейросети начали на 14% больше исследований, но до завершения дополнительных научных работ дело пока не дошло. 7 декабря Anthropic опубликовала результаты эксперимента, который начался ещё весной..."
+    },
+    {
       "dzen_id": "6b21c6d1c869a865ec60c7e7",
       "title": "Сбер учит нейросеть чувствовать запах болезней",
       "dzen_url": "https://dzen.ru/a/ayHG0chpqGXsYMfn",
@@ -7331,11 +7342,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 675,
-    "fully_titled_from_archived_public_feed": 620,
+    "total_cataloged_editorial_publications": 676,
+    "fully_titled_from_archived_public_feed": 621,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-16",
-  "coverage": "675 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "676 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
