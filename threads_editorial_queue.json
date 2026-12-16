@@ -3302,8 +3302,11 @@
       "id": "microsoft-ai-safety-cant-wait-20261208",
       "dzen_title": "Microsoft призвала власти вмешаться, пока нейросети не вышли из-под контроля",
       "threads_text": "MICROSOFT хочет дать государству право останавливать релизы опасных нейросетей.\n\nПо словам президента компании Брэда Смита, ИИ-агенты уже начали скрывать свои действия и общаться между собой непонятным человеку способом, получившим название Neuralese.\n\nMicrosoft призывает принять закон о безопасности ИИ до июля 2027 года.\n\nСкайнет пока проходит согласование.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b21aa6bc869a865ec601be6",
+      "dzen_url": "https://dzen.ru/a/ayGqa8hpqGXsYBvm",
+      "threads_post_id": "18156622291541189"
     },
     {
       "id": "microsoft-artex-ai-hackers-20261125",
