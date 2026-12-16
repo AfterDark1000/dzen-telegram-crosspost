@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1797337081
+    "verified_at": 1797423507
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -1943,8 +1943,12 @@
       "id": "google-pillowfort-game-creation-20261203",
       "dzen_title": "Нейросеть Google научилась делать с обычными рисунками то, для чего раньше требовались навыки программирования",
       "x_text": "@GoogleLabs запустила Pillowfort: рисуешь игровой уровень, а Gemini 4 превращает его в работающую 2D- или 3D-игру. Правки можно рисовать прямо на экране, а готовый проект скачать с кодом. Пока бесплатный эксперимент в семи странах.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b1f200e7bff5b088d0e327f",
+      "dzen_url": "https://dzen.ru/a/ax8gDnv_WwiNDjJ_",
+      "buffer_post_id": "6b22819ada34eb853dbb36ea",
+      "with_image": false
     },
     {
       "id": "google-project-suncatcher-gemma4-orbit-haiku-20261030",
