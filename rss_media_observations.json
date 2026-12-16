@@ -66,6 +66,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ai-models-day-20261214/cover.jpg",
+      "sha256": "86c84232b11a63513cc3b845e6104640bbc78a7334a17dd6eddface267863c8b",
+      "confirmed_at_utc": "2026-12-16T08:35:52Z",
+      "publication_url": "https://dzen.ru/a/ayEh0nv_WwiNFJco",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2121d27bff5b088d149728_6b2121d29d327f0eb04a900e/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-models-of-day-20261201-03/cover.jpg",
       "sha256": "36734383cd5f15b3369005678a3006fea3a11a9d15f54970c8ca8e41f9c30f4b",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -418,6 +426,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/feng-ji-ai-civilization-dividends-20261127/cover.jpg",
+      "sha256": "b6ccc82774b35c3f3fd89c2830c3b6adb7546b563d487f2817bbee8f5df2c636",
+      "confirmed_at_utc": "2026-12-16T08:35:52Z",
+      "publication_url": "https://dzen.ru/a/ayDbdsd-fTJLMLse",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b20db76c77e7d324b30bb1e_6b20db76670c6f3420cb073a/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/float-claude-code-insider-theft-20261203/cover.jpg",
       "sha256": "a09722b33bd0027c6dad88f2ed4995d79a752153811bf6d2b633bc50b5f01964",
       "confirmed_at_utc": "2026-12-12T09:36:43Z",
@@ -463,6 +479,14 @@
       "confirmed_at_utc": "2026-12-14T14:07:34Z",
       "publication_url": "https://dzen.ru/a/ax3HRsd-fTJLHnaa",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1dc746c77e7d324b1e769a_6b1dc7469d327f0eb04a0d31/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/github-russia-international-traffic-20261214/cover.jpg",
+      "sha256": "27c628f5dae615d39b2a67fb6bfddc99c66180f96b091c27dc155b21cb5e76cb",
+      "confirmed_at_utc": "2026-12-16T08:35:52Z",
+      "publication_url": "https://dzen.ru/a/ayEkrchpqGXsXNFu",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2124adc869a865ec5cd16e_6b2124add48ca10b64a5c81c/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -826,6 +850,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/prognoznik-release-20261215/cover.jpg",
+      "sha256": "5cd32f6c16e0a17cf2f7afee90008777e66360a3516b5ac5230f7aa0e5855fce",
+      "confirmed_at_utc": "2026-12-16T08:35:52Z",
+      "publication_url": "https://dzen.ru/a/ayH7WchpqGXsYgjH",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b21fb59c869a865ec6208c7_6b21fb59d48ca10b64a5eb91/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/pt-itmo-fake-hacker-ai-20261201/cover.jpg",
       "sha256": "eecd42976a9669fce7cd0088f30c7e7c1040c68ec15ce0dfc9e6d8f509acfac3",
       "confirmed_at_utc": "2026-12-12T09:36:43Z",
@@ -887,6 +919,14 @@
       "confirmed_at_utc": "2026-12-11T15:11:30Z",
       "publication_url": "https://dzen.ru/a/axl_uMd-fTJLBXSb",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b197fb8c77e7d324b05749b_6b197fb820b7d6526f7a94b1/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/satya-nadella-capitalism-ai-tokens-20261117/cover.jpg",
+      "sha256": "248e29654c73c84c1729bec8b2673723d63ee5baffb39ab21a3898e3ace2470a",
+      "confirmed_at_utc": "2026-12-16T08:35:52Z",
+      "publication_url": "https://dzen.ru/a/ayC37chpqGXsWgfn",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b20b7edc869a865ec5a07e7_6b20b7ed20b7d6526f7bb4c1/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
