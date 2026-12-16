@@ -21,6 +21,17 @@
       "excerpt": "А что, если заставить ChatGPT, Gemini, Claude и Алису соревноваться между собой в «Прогнозах» Дзена? Какая нейросеть заработает больше монет? Чтобы это выяснить, мы разработали собственное браузерное расширение — Прогнозник..."
     },
     {
+      "dzen_id": "6b214bbfc869a865ec5dc7be",
+      "title": "Российские учёные с помощью ChatGPT воссоздали лицо женщины, жившей 1800 лет назад",
+      "dzen_url": "https://dzen.ru/a/ayFLv8hpqGXsXce-",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-16T07:12:11+00:00",
+      "excerpt": "Для создания портрета нейросети предоставили фотографии черепа и результаты анатомических измерений. Эксперимент провели учёные Пензенского государственного университета Владимир Ставицкий и Дмитрий Иконников..."
+    },
+    {
       "dzen_id": "6b2124adc869a865ec5cd16e",
       "title": "GitHub под угрозой блокировки, зарубежный интернет хотят сделать платным. Как в России теперь работать с ИИ?",
       "dzen_url": "https://dzen.ru/a/ayEkrchpqGXsXNFu",
@@ -7265,11 +7276,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 669,
-    "fully_titled_from_archived_public_feed": 614,
+    "total_cataloged_editorial_publications": 670,
+    "fully_titled_from_archived_public_feed": 615,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-16",
-  "coverage": "669 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "670 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
