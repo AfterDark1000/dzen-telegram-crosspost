@@ -74,6 +74,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ai-models-day-20261215/cover.jpg",
+      "sha256": "25dc3ba900701f555189093294aca40fb75b18823aaed6c5a584cd525ee3a2ba",
+      "confirmed_at_utc": "2026-12-16T21:05:58Z",
+      "publication_url": "https://dzen.ru/a/ayJy28d-fTJLOn7T",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2272dbc77e7d324b3a7ed3_6b2272db670c6f3420cb6233/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-models-of-day-20261201-03/cover.jpg",
       "sha256": "36734383cd5f15b3369005678a3006fea3a11a9d15f54970c8ca8e41f9c30f4b",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -271,6 +279,14 @@
       "confirmed_at_utc": "2026-12-06T07:34:56Z",
       "publication_url": "https://dzen.ru/a/axNtECaAsBK9aaCD",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b136d102680b012bd69a083_6b136d11670c6f3420c8e6a5/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/chatgpt-ancient-woman-reconstruction-20261207/cover.jpg",
+      "sha256": "d853acfae9d75eeaf633d6c4855d0f84e64234325ac4e9d4ec3afce63f4b7fe5",
+      "confirmed_at_utc": "2026-12-16T21:05:58Z",
+      "publication_url": "https://dzen.ru/a/ayFLv8hpqGXsXce-",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b214bbfc869a865ec5dc7be_6b214bbfeba75d30aa7566fe/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -578,6 +594,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/kion-music-ai-releases-20261209/cover.jpg",
+      "sha256": "03aecd46cff6ef11505cfbb0aac728da40cd613e2b9a4482d2cf85a8655c30ee",
+      "confirmed_at_utc": "2026-12-16T21:05:58Z",
+      "publication_url": "https://dzen.ru/a/ayFrEsd-fTJLNElc",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b216b12c77e7d324b34495c_6b216b12a0e9c15ea275a5a0/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/kpmg-ai-agents-parallel-audit-20261118/cover.jpg",
       "sha256": "eb53b4ebc2db421065b7b03132280b9f14bb1080adfcc08902244c4ac4aff77c",
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
@@ -626,6 +650,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/mazda-openai-automotive-design-20261209/cover.jpg",
+      "sha256": "b0c2ebe39456c3404482a55490d87e5d04b25f0de1fdf1cd72ed8b7ee4f735d2",
+      "confirmed_at_utc": "2026-12-16T21:05:58Z",
+      "publication_url": "https://dzen.ru/a/ayGLDMd-fTJLNQs9",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b218b0cc77e7d324b350b3d_6b218b0c9d327f0eb04aa9fe/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/medical-ai-test-reliability-20261127/cover.jpg",
       "sha256": "f5b454ae3d95032bcbf67ba31bc799dd7b2a9349c905367ba86e5a1f8f74b2bd",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -655,6 +687,14 @@
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
       "publication_url": "https://dzen.ru/a/axIVi8d-fTJL2Pc2",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b12158bc77e7d324bd8f736_6b12158b9d327f0eb04811dd/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/microsoft-ai-safety-cant-wait-20261208/cover.jpg",
+      "sha256": "2e4b34f7bf9fa39b57cdf5e6c950b7e84b50c5cc64e1a415bab6b93b24585e62",
+      "confirmed_at_utc": "2026-12-16T21:05:58Z",
+      "publication_url": "https://dzen.ru/a/ayGqa8hpqGXsYBvm",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b21aa6bc869a865ec601be6_6b21aa6b9d327f0eb04aad8c/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -927,6 +967,14 @@
       "confirmed_at_utc": "2026-12-16T08:35:52Z",
       "publication_url": "https://dzen.ru/a/ayC37chpqGXsWgfn",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b20b7edc869a865ec5a07e7_6b20b7ed20b7d6526f7bb4c1/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/sber-digital-breath-sensing-20261203/cover.jpg",
+      "sha256": "f7b7db28085f61412a915e65c0d60c353b348a52616e3c0aa1b0200fc085bef0",
+      "confirmed_at_utc": "2026-12-16T21:05:58Z",
+      "publication_url": "https://dzen.ru/a/ayHG0chpqGXsYMfn",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b21c6d1c869a865ec60c7e7_6b21c6d2670c6f3420cb3caa/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
