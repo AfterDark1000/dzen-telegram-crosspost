@@ -21,6 +21,17 @@
       "excerpt": "Лимит на разработку программы улетает, даже не приступив к её разработке. 17 декабря 2026 года мы познакомились с новыми условиями использования ChatGPT. Компания OpenAI объединила лимиты обычного чата, Work и Codex, заботливо упаковав всё это в красивое обновление интерфейса. Отдельные вкладки «Чат» и «Работа» исчезли, а вместе с ними исчезло одно из главных преимуществ платной подписки. Раньше можно было часами обс"
     },
     {
+      "dzen_id": "6b233b50c869a865ec69f9ac",
+      "title": "Не выбрасывайте старый жёсткий диск: он ещё может пригодиться для спасения искусственного интеллекта",
+      "dzen_url": "https://dzen.ru/a/ayM7UMhpqGXsafms",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-17T16:22:53+00:00",
+      "excerpt": "Энтузиасты уже собрали архив нейросетей и обучающих данных объёмом более 136 терабайт. 11 декабря на площадке Hacker News представили OpenFace, некоммерческий проект по сохранению общедоступных нейросетей и наборов данных для их обучения. Сегодня одним из главных хранилищ открытых ИИ-моделей является Hugging Face. Именно оттуда энтузиасты скачивают нейросети, чтобы экспериментировать с ними на домашних компьютерах. Н"
+    },
+    {
       "dzen_id": "6b231b7eda40f44389fc6b74",
       "title": "Умеют ли нейросети радоваться вместе с нами? Учёные провели необычный эксперимент",
       "dzen_url": "https://dzen.ru/a/ayMbftpA9EOJ_Gt0",
@@ -7430,11 +7441,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 684,
-    "fully_titled_from_archived_public_feed": 629,
+    "total_cataloged_editorial_publications": 685,
+    "fully_titled_from_archived_public_feed": 630,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-17",
-  "coverage": "684 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "685 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
