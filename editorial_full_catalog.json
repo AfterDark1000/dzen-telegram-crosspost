@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b23abb3972e6d3d28f8f55b",
+      "title": "Чёрный день ChatGPT. OpenAI объединила лимиты и превратила подписку Plus в бесполезную погремушку",
+      "dzen_url": "https://dzen.ru/a/ayOrs5cubT0o-PVb",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-17T09:41:19+00:00",
+      "excerpt": "Лимит на разработку программы улетает, даже не приступив к её разработке. 17 декабря 2026 года мы познакомились с новыми условиями использования ChatGPT. Компания OpenAI объединила лимиты обычного чата, Work и Codex, заботливо упаковав всё это в красивое обновление интерфейса. Отдельные вкладки «Чат» и «Работа» исчезли, а вместе с ними исчезло одно из главных преимуществ платной подписки. Раньше можно было часами обс"
+    },
+    {
       "dzen_id": "6b22bcac7bff5b088d198cd8",
       "title": "Российская нейросеть помогла найти тысячи людей, пропавших без вести",
       "dzen_url": "https://dzen.ru/a/ayK8rHv_WwiNGYzY",
@@ -7386,11 +7397,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 680,
-    "fully_titled_from_archived_public_feed": 625,
+    "total_cataloged_editorial_publications": 681,
+    "fully_titled_from_archived_public_feed": 626,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-17",
-  "coverage": "680 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "681 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
