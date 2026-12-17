@@ -186,6 +186,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/anthropic-claude-code-social-science-rct-20261207/cover.jpg",
+      "sha256": "4db50d83222197792b7730a992c68d045b3ff5023428f24231c49e62a8632983",
+      "confirmed_at_utc": "2026-12-17T05:53:56Z",
+      "publication_url": "https://dzen.ru/a/ayHtJnv_WwiNFwUW",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b21ed267bff5b088d170516_6b21ed2687851a5c7de5a14e/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/anthropic-metr-report-uk-parliament-20261127/cover.jpg",
       "sha256": "b65222fad586dad46c59df323779aa126838d6446c5a030b559280b76b4fde2b",
       "confirmed_at_utc": "2026-12-07T08:13:24Z",
