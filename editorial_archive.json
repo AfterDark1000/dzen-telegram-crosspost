@@ -3,6 +3,17 @@
   "scope": "public Dzen feed + prepared Instagram covers; not private Dzen schedule",
   "entries": [
     {
+      "key": "dzen:6b220d24c77e7d324b38018e",
+      "dzen_id": "6b220d24c77e7d324b38018e",
+      "title": "Игроки Fortnite устроили скандал из-за нейросетей, но Epic Games нашла что ответить",
+      "title_normalized": "игроки fortnite устроили скандал из за нейросетей но epic games нашла что ответить",
+      "status": "published",
+      "dzen_url": "https://dzen.ru/a/ayINJMd-fTJLOAGO",
+      "published_at_utc": "2026-12-17T02:01:05+00:00",
+      "first_recorded_at_utc": "2026-12-17T02:18:07+00:00",
+      "excerpt": "Разноцветные пальцы игрового персонажа и странные надписи на вывесках спровоцировали скандал среди поклонников Fortnite. 5 декабря Epic Games запустила новый сезон Fortnite Infinite. Разработчики обновили..."
+    },
+    {
       "key": "dzen:6b21ed267bff5b088d170516",
       "dzen_id": "6b21ed267bff5b088d170516",
       "title": "Учёным раздали 400 подписок на Claude Code и проверили, ускорит ли она науку",
@@ -6945,6 +6956,6 @@
       "excerpt": "GitHub объявил о полноценном запуске AI Scan — инструмента, который проверяет изменения программного кода на потенциальные уязвимости. В отличие от традиционного анализатора CodeQL, новая система охватывает дополнительные языки и технологии, включая PHP, Bash, Terraform и Dockerfile. Когда разработчик предлагает изменения в проекте, AI Scan может автоматически проверить их, объяснить обнаруженную проблему и предложит"
     }
   ],
-  "updated_at_utc": "2026-12-16T18:18:04+00:00",
+  "updated_at_utc": "2026-12-17T02:18:07+00:00",
   "legacy_seen_ids_count": 675
 }
