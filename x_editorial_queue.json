@@ -3624,8 +3624,12 @@
       "id": "pretrainbench-ai-trains-ai-20261204",
       "dzen_title": "Нейросетям выдали 16 видеокарт и сутки на создание собственного искусственного интеллекта",
       "x_text": "16 видеокарт, 24 часа и задание: самостоятельно создай нейросеть с нуля.\n\nВ PreTrainBench победила Gemini 4 Neon от @GoogleDeepMind, чуть позади GPT-6.2 Astra от @OpenAI.\n\nПолученные модели уже можно скачать на Hugging Face.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b1f5f4fc77e7d324b275377",
+      "dzen_url": "https://dzen.ru/a/ax9fT8d-fTJLJ1N3",
+      "buffer_post_id": "6b232a39ee13432a339b54d4",
+      "with_image": true
     },
     {
       "id": "prognoznik-release-20261215",
