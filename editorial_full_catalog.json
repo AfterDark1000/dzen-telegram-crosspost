@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b229d83c77e7d324b3b8b20",
+      "title": "Нейросеть OpenAI попросила наказать её, чтобы будущие версии ИИ не повторяли её ошибок",
+      "dzen_url": "https://dzen.ru/a/ayKdg8d-fTJLO4sg",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-17T06:12:52+00:00",
+      "excerpt": "Искусственный интеллект не успел выполнить задание и самостоятельно попросил разработчиков снизить ему оценку. В его рассуждениях обнаружилась неожиданная причина: нейросеть учитывала, чему этот пример может научить будущие модели..."
+    },
+    {
       "dzen_id": "6b2272dbc77e7d324b3a7ed3",
       "title": "Нейросети дня, 15 декабря 2026 г.: минута кино за один запрос, редактирование песен и ещё 10 новинок",
       "dzen_url": "https://dzen.ru/a/ayJy28d-fTJLOn7T",
@@ -7364,11 +7375,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 678,
-    "fully_titled_from_archived_public_feed": 623,
+    "total_cataloged_editorial_publications": 679,
+    "fully_titled_from_archived_public_feed": 624,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-17",
-  "coverage": "678 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "679 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
