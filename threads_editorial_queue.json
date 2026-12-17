@@ -3703,8 +3703,11 @@
       "id": "ntechlab-findface-missing-people-brics-20261209",
       "dzen_title": "Российская нейросеть помогла найти тысячи людей, пропавших без вести",
       "threads_text": "Более 5000 ПРОПАВШИХ БЕЗ ВЕСТИ помогла найти российская нейросеть FindFace в странах БРИКС за 2026 год.\n\nЕщё более 15 тысяч человек, находившихся в розыске, удалось обнаружить благодаря распознаванию лиц на городских камерах.\n\nВ Новосибирской области технологию применяют и для поиска потерявшихся детей.\n\nУ Большого Брата есть и светлая сторона.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b22bcac7bff5b088d198cd8",
+      "dzen_url": "https://dzen.ru/a/ayK8rHv_WwiNGYzY",
+      "threads_post_id": "17960761968286874"
     },
     {
       "id": "nvidia-aerial-sense-cellular-drone-tracking-20261201",
