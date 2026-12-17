@@ -21,6 +21,17 @@
       "excerpt": "Новая видеонейросеть способна за одну генерацию создать минутный ролик с 40 сменами плана, диалогами и музыкой. Музыкальные нейросети тем временем осваивают профессию звукорежиссёра, а российские разработчики добрались до инженерных чертежей. PixVerse выпустила видеомодель с возможностью генерации роликов продолжительностью до 60 секунд со звуком и разрешением до 2K. В одном запросе автор может расписать целую сцену,"
     },
     {
+      "dzen_id": "6b222c677bff5b088d17c71c",
+      "title": "Журналистам пригрозили увольнением за отказ пользоваться нейросетью",
+      "dzen_url": "https://dzen.ru/a/ayIsZ3v_WwiNF8cc",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-17T04:07:52+00:00",
+      "excerpt": "Сотрудников пяти американских газет обязали выпускать хотя бы один материал с помощью искусственного интеллекта каждую неделю. Издательская компания McClatchy внедрила в своих редакциях инструмент Content Scaling Agent..."
+    },
+    {
       "dzen_id": "6b220d24c77e7d324b38018e",
       "title": "Игроки Fortnite устроили скандал из-за нейросетей, но Epic Games нашла что ответить",
       "dzen_url": "https://dzen.ru/a/ayINJMd-fTJLOAGO",
@@ -7353,11 +7364,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 677,
-    "fully_titled_from_archived_public_feed": 622,
+    "total_cataloged_editorial_publications": 678,
+    "fully_titled_from_archived_public_feed": 623,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-17",
-  "coverage": "677 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "678 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
