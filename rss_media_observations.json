@@ -466,6 +466,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/fortnite-epic-games-ai-backlash-20261207/cover.jpg",
+      "sha256": "422eb5f7fb075b8166f2ea49964ffdc666dbbbc3efc042c6e3424d8f330eac2a",
+      "confirmed_at_utc": "2026-12-17T13:07:14Z",
+      "publication_url": "https://dzen.ru/a/ayINJMd-fTJLOAGO",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b220d24c77e7d324b38018e_6b220d249d327f0eb04ab4e9/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/frontiercs-2-ai-research-code-20261202/cover.jpg",
       "sha256": "a1d0d99c5a43456dd585f2eb4aa15a8646c5828e99a41dde590723d0499d2cfb",
       "confirmed_at_utc": "2026-12-09T11:24:12Z",
@@ -663,6 +671,14 @@
       "confirmed_at_utc": "2026-12-16T21:05:58Z",
       "publication_url": "https://dzen.ru/a/ayGLDMd-fTJLNQs9",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b218b0cc77e7d324b350b3d_6b218b0c9d327f0eb04aa9fe/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/mcclatchy-journalists-mandatory-ai-20261208/cover.jpg",
+      "sha256": "e07c8a7729d51c61ff41661bcd625eecfdd1c1de0aeab9b44c47a532af1cf858",
+      "confirmed_at_utc": "2026-12-17T13:07:14Z",
+      "publication_url": "https://dzen.ru/a/ayIsZ3v_WwiNF8cc",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b222c677bff5b088d17c71c_6b222c6720b7d6526f7bffae/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
