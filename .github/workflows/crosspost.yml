@@ -84,7 +84,8 @@ jobs:
           python3 instagram_crosspost.py
       - name: Post approved Dzen articles to Threads
         if: ${{ !cancelled() && steps.state_init.outcome == 'success' && steps.install.outcome == 'success' && steps.cover_checkpoint.outcome == 'success' }}
-        continue-on-error: true
+        # Later publishers have explicit !cancelled() guards; final checkpoint always runs.
+        continue-on-error: false
         env:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
         run: |
