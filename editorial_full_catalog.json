@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b23eec2c77e7d324b43e9fd",
+      "title": "Нейросетям предложили необычный способ сочинять музыку без звука",
+      "dzen_url": "https://dzen.ru/a/ayPuwsd-fTJLQ-n9",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-18T06:41:02+00:00",
+      "excerpt": "Вместо нотной бумаги — язык программирования Python. 10 декабря разработчик под псевдонимом partially-human представил Monochord, бесплатную музыкальную студию для Linux, созданную специально для работы с ИИ-агентами. Пользователь описывает будущую композицию, а нейросеть пишет программу, в которой задаёт ноты, темп, инструменты, громкость и звуковые эффекты. Monochord превращает этот код в полноценную аудиозапись. Н"
+    },
+    {
       "dzen_id": "6b23abb3972e6d3d28f8f55b",
       "title": "Чёрный день ChatGPT. OpenAI объединила лимиты и превратила подписку Plus в бесполезную погремушку",
       "dzen_url": "https://dzen.ru/a/ayOrs5cubT0o-PVb",
@@ -19,6 +30,17 @@
       "url_evidence": "recorded_in_editorial_archive",
       "published_at_utc": "2026-12-17T09:41:19+00:00",
       "excerpt": "Лимит на разработку программы улетает, даже не приступив к её разработке. 17 декабря 2026 года мы познакомились с новыми условиями использования ChatGPT. Компания OpenAI объединила лимиты обычного чата, Work и Codex, заботливо упаковав всё это в красивое обновление интерфейса. Отдельные вкладки «Чат» и «Работа» исчезли, а вместе с ними исчезло одно из главных преимуществ платной подписки. Раньше можно было часами обс"
+    },
+    {
+      "dzen_id": "6b23969ada40f44389fdf634",
+      "title": "Нейросеть OpenAI создала игру с разрушаемым городом и продолжает обновлять её, пока автор спит",
+      "dzen_url": "https://dzen.ru/a/ayOWmtpA9EOJ_fY0",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-18T06:40:45+00:00",
+      "excerpt": "За четыре дня браузерная игра Aftershock набрала более 600 тысяч запусков и получила 541 обновление. 11 декабря американский предприниматель Мэтт Шумер представил трёхмерную игру, первую версию которой, по его словам, GPT-6..."
     },
     {
       "dzen_id": "6b237a50c77e7d324b40dd49",
@@ -7463,11 +7485,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 687,
-    "fully_titled_from_archived_public_feed": 632,
+    "total_cataloged_editorial_publications": 689,
+    "fully_titled_from_archived_public_feed": 634,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-18",
-  "coverage": "687 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "689 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
