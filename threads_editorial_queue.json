@@ -2626,8 +2626,11 @@
       "id": "gpt-63-astra-cyberpunk-honor-of-kings-20261212",
       "dzen_title": "Новой нейросети OpenAI понадобилось всего 12 часов, чтобы создать игровой город в духе Cyberpunk 2077",
       "threads_text": "GPT-6.3 Astra взялась за ВИДЕОИГРЫ.\n\nОдин энтузиаст за 12 часов создал с её помощью игровой город в духе Cyberpunk 2077. Другой за 20 минут получил браузерный прототип Honor of Kings с героями, способностями и сражениями.\n\nДо полноценных коммерческих игр ещё далеко, но скорость разработки уже впечатляет.\n\nЖдём первую студию, в которой перекур сотрудников длится дольше создания прототипа.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2469a47bff5b088d210cb5",
+      "dzen_url": "https://dzen.ru/a/ayRppHv_WwiNIQy1",
+      "threads_post_id": "17999346336073554"
     },
     {
       "id": "graphon-labs-persistent-memory-35m-20261110",
