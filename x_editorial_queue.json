@@ -460,6 +460,13 @@
       "with_image": false
     },
     {
+      "id": "amd-moat-cuda-rocm-ai-agents-20261211",
+      "dzen_title": "ИИ перенёс 127 проектов с CUDA на видеокарты AMD. Среди них есть даже проекты NVIDIA",
+      "x_text": "ИИ-агенты AMD перенесли 127 проектов с CUDA на свои видеокарты. Из 119 предложенных правок приняли 38, в том числе поддержку Radeon в рендерере Barney от NVIDIA.",
+      "status": "approved",
+      "include_dzen_link": false
+    },
+    {
       "id": "andon-labs-ai-business-mmm-bench-20261205",
       "dzen_title": "Нейросетям доверили бизнес и выяснили, какие из них лучше обращаются с деньгами",
       "x_text": "Claude от @AnthropicAI, GPT от @OpenAI и Gemini от @GoogleDeepMind получили $15 000 на запуск 15 предприятий. За 77 часов все ушли в минус. Победила GPT-6.2 Astra, которая ничего не продала, но потеряла меньше конкурентов.",
@@ -4547,13 +4554,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "amd-moat-cuda-rocm-ai-agents-20261211",
-      "dzen_title": "ИИ перенёс 127 проектов с CUDA на видеокарты AMD. Среди них есть даже проекты NVIDIA",
-      "x_text": "ИИ-агенты AMD перенесли 127 проектов с CUDA на свои видеокарты. Из 119 предложенных правок приняли 38, в том числе поддержку Radeon в рендерере Barney от NVIDIA.",
-      "status": "approved",
-      "include_dzen_link": false
     }
   ]
 }
