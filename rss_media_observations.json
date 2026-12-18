@@ -602,6 +602,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ibm-ai-peer-pressure-20261210/cover.jpg",
+      "sha256": "a65c57e155b96b332e8fc8cbb03dfdabb5a4f2c560c53b023953cced0e2db80d",
+      "confirmed_at_utc": "2026-12-18T05:24:57Z",
+      "publication_url": "https://dzen.ru/a/ayNbLcd-fTJLQBlS",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b235b2dc77e7d324b401952_6b235b2d20b7d6526f7c3b78/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/icecat-openai-lawsuit-155m-20261202/cover.jpg",
       "sha256": "7308f2920b32cd7e2f7f6dec3be4c3eb004d287b04b454113aa0593b8baa842e",
       "confirmed_at_utc": "2026-12-10T03:03:34Z",
