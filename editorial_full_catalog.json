@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b244a22da40f44389006053",
+      "title": "Новая нейросеть OpenAI начала самостоятельно снимать фильмы. Сколько времени ей на это требуется?",
+      "dzen_url": "https://dzen.ru/a/ayRKItpA9EOJAGBT",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-18T12:53:22+00:00",
+      "excerpt": "38 минут и 9 секунд понадобилось GPT-6.3 Astra, чтобы создать шестиминутный научно-популярный фильм и интерактивное приложение к нему. 12 декабря автор проекта Signal & Noise под псевдонимом Synthia Cipher представил результаты эксперимента. Нейросети поручили подготовить видеоэссе по книге Дугласа Хофштадтера «Гёдель, Эшер, Бах», посвящённой математике, искусству и природе человеческого мышления. Выбор художественно"
+    },
+    {
       "dzen_id": "6b242a4dc77e7d324b4572ae",
       "title": "Учёные восстановили фрагменты фильма по активности мозга зрителей",
       "dzen_url": "https://dzen.ru/a/ayQqTcd-fTJLRXKu",
@@ -7507,11 +7518,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 691,
-    "fully_titled_from_archived_public_feed": 636,
+    "total_cataloged_editorial_publications": 692,
+    "fully_titled_from_archived_public_feed": 637,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-18",
-  "coverage": "691 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "692 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
