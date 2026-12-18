@@ -1686,8 +1686,12 @@
       "id": "github-russia-international-traffic-20261214",
       "dzen_title": "GitHub под угрозой блокировки, зарубежный интернет хотят сделать платным. Как в России теперь работать с ИИ?",
       "x_text": "21 декабря российский суд рассмотрит дело против @github из-за локализации персональных данных. Одновременно Минцифры обсуждает плату за международный трафик.\n\nОба решения пока не приняты. Разбираемся, чем это грозит разработчикам и пользователям ИИ.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b2124adc869a865ec5cd16e",
+      "dzen_url": "https://dzen.ru/a/ayEkrchpqGXsXNFu",
+      "buffer_post_id": "6b247be29ad967ec1edd6a96",
+      "with_image": true
     },
     {
       "id": "gitlab-hidden-ai-instructions-20261210",
