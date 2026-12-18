@@ -4540,6 +4540,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "shakespeare-ai-court-debt-20261216",
+      "dzen_title": "На Шекспира подали в суд из-за 40 фунтов. Иск 1593 года нашла нейросеть",
+      "x_text": "ИИ помог найти иск 1593 года к Шекспиру на 40 фунтов. Вместе с ним в суд вызвали Ричарда Бёрбеджа, будущего исполнителя роли Гамлета. Обычный поиск по Shakespeare выдавал дела отца драматурга.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
