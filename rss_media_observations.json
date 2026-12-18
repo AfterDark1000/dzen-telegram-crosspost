@@ -682,6 +682,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/maryland-ai-cyberattacks-emergency-20261211/cover.jpg",
+      "sha256": "f6ac6b74dd33880b8f33994be617bd5547ed923baada5ae0d13fceac6065bf8a",
+      "confirmed_at_utc": "2026-12-18T12:47:03Z",
+      "publication_url": "https://dzen.ru/a/ayN6UMd-fTJLQN1J",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b237a50c77e7d324b40dd49_6b237a50a0e9c15ea275fe02/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/mazda-openai-automotive-design-20261209/cover.jpg",
       "sha256": "b0c2ebe39456c3404482a55490d87e5d04b25f0de1fdf1cd72ed8b7ee4f735d2",
       "confirmed_at_utc": "2026-12-16T21:05:58Z",
