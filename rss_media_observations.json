@@ -530,6 +530,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/gitlab-hidden-ai-instructions-20261210/cover.jpg",
+      "sha256": "0fd745c39514aa424e8ca2b5b3c26a8b46197b06581b6debaea530f1c3dab9b3",
+      "confirmed_at_utc": "2026-12-18T22:00:33Z",
+      "publication_url": "https://dzen.ru/a/ayQOsq5KbFLOC6Od",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b240eb2ae4a6c52ce0ba39d_6b240eb2d48ca10b64a6670f/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/google-cellgemma-cancer-immunotherapy-20261201/cover.jpg",
       "sha256": "142f1568d62870cd9aa6a57111e39efd6b2a0f2bb3cf7843ba4eb0179dc746ba",
       "confirmed_at_utc": "2026-12-09T11:24:12Z",
@@ -575,6 +583,30 @@
       "confirmed_at_utc": "2026-12-08T02:01:23Z",
       "publication_url": "https://dzen.ru/a/axThj8d-fTJL6bVX",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b14e18fc77e7d324be9b557_6b14e18f87851a5c7de369c6/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/gpt-63-astra-aftershock-game-20261211/cover.jpg",
+      "sha256": "ed7df21f2ac1bb6a03219cad2b91d1dbee5d62c570d83e62a53fe909782cdf9e",
+      "confirmed_at_utc": "2026-12-18T22:00:33Z",
+      "publication_url": "https://dzen.ru/a/ayOWmtpA9EOJ_fY0",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b23969ada40f44389fdf634_6b23969a9d327f0eb04b05bc/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/gpt-63-astra-autonomous-films-20261212/cover.jpg",
+      "sha256": "a6f1db3a03b51fac90bc36e90fbcad616701ab668c4e50d98db7b5e6402581a8",
+      "confirmed_at_utc": "2026-12-18T22:00:33Z",
+      "publication_url": "https://dzen.ru/a/ayRKItpA9EOJAGBT",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b244a22da40f44389006053_6b244a23a0e9c15ea2763276/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/gpt-63-astra-cyberpunk-honor-of-kings-20261212/cover.jpg",
+      "sha256": "1d49e0183830f4afd3f2eb0bf62b09baad768d3ae55675d04eb595143579651a",
+      "confirmed_at_utc": "2026-12-18T22:00:33Z",
+      "publication_url": "https://dzen.ru/a/ayRppHv_WwiNIQy1",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2469a47bff5b088d210cb5_6b2469a49d327f0eb04b348d/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -730,6 +762,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/meta-brain-perception-decoder-20261210/cover.jpg",
+      "sha256": "0c9186f64c24e52b5912e2226d5073d45b03171c41843ac51c3efd7bfa2d6c66",
+      "confirmed_at_utc": "2026-12-18T22:00:33Z",
+      "publication_url": "https://dzen.ru/a/ayQqTcd-fTJLRXKu",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b242a4dc77e7d324b4572ae_6b242a4d670c6f3420cbc0bf/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/michael-caine-ai-voice-digital-legacy-20261201/cover.jpg",
       "sha256": "b8180fc3d7ef59776a3417e88d48c3e1af1c14c6ec8f2edd261b9ff266d434f9",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -783,6 +823,14 @@
       "confirmed_at_utc": "2026-12-08T02:01:23Z",
       "publication_url": "https://dzen.ru/a/axR32NpA9EOJ0L9W",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1477d8da40f44389d0bf56_6b1477d8d48ca10b64a3b3c2/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/monochord-ai-music-python-20261210/cover.jpg",
+      "sha256": "5b8eaf72c1a33277ec1704a2a5b3bfd8a9037f96d103a651da794aa49712eb7f",
+      "confirmed_at_utc": "2026-12-18T22:00:33Z",
+      "publication_url": "https://dzen.ru/a/ayPuwsd-fTJLQ-n9",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b23eec2c77e7d324b43e9fd_6b23eec287851a5c7de61108/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
