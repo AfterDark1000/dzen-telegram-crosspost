@@ -2616,8 +2616,11 @@
       "id": "gpt-63-astra-autonomous-films-20261212",
       "dzen_title": "Новая нейросеть OpenAI начала самостоятельно снимать фильмы. Сколько времени ей на это требуется?",
       "threads_text": "38 минут и $10,12 — столько понадобилось НЕЙРОСЕТИ GPT-6.3 Astra для создания шестиминутного научно-популярного фильма.\n\nОна сама написала сценарий, отрисовала кадры программным кодом, сочинила музыку и разработала интерактивное приложение.\n\nА создатель Black Myth: Wukong получил от неё мультфильм за 53 минуты.\n\nБез единой человеческой правки.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b244a22da40f44389006053",
+      "dzen_url": "https://dzen.ru/a/ayRKItpA9EOJAGBT",
+      "threads_post_id": "18142278811655851"
     },
     {
       "id": "gpt-63-astra-cyberpunk-honor-of-kings-20261212",
