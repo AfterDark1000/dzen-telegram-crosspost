@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b2469a47bff5b088d210cb5",
+      "title": "Новой нейросети OpenAI понадобилось всего 12 часов, чтобы создать игровой город в духе Cyberpunk 2077",
+      "dzen_url": "https://dzen.ru/a/ayRppHv_WwiNIQy1",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-18T15:08:36+00:00",
+      "excerpt": "По улицам футуристического мегаполиса уже можно гулять и ездить на автомобиле. 12 декабря инженер платформы fal, известный под ником xikhar, опубликовал видеоролик с результатами своего эксперимента с GPT-6.3 Astra. Высотные здания, огромные рекламные экраны, пешеходы, автомобильные дороги. Персонаж свободно перемещается по городу с видом от третьего лица. Для создания игрового мира инженер использовал движок Unreal"
+    },
+    {
       "dzen_id": "6b244a22da40f44389006053",
       "title": "Новая нейросеть OpenAI начала самостоятельно снимать фильмы. Сколько времени ей на это требуется?",
       "dzen_url": "https://dzen.ru/a/ayRKItpA9EOJAGBT",
@@ -7518,11 +7529,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 692,
-    "fully_titled_from_archived_public_feed": 637,
+    "total_cataloged_editorial_publications": 693,
+    "fully_titled_from_archived_public_feed": 638,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-18",
-  "coverage": "692 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "693 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
