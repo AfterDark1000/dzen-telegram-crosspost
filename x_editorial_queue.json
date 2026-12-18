@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1797509917
+    "verified_at": 1797596278
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -222,8 +222,12 @@
       "id": "ai-models-day-20261215",
       "dzen_title": "Нейросети дня, 15 декабря 2026 г.: минута кино за один запрос, редактирование песен и ещё 10 новинок",
       "x_text": "PixVerse V7 генерирует минутные видео, Google Lyria 4 переделывает отдельные куплеты, Suno выпускает музыкальную модель wild, а GitHub создаёт рабочие пространства для людей и ИИ.\n\n12 новинок в очередном выпуске «Нейросетей дня».",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b2272dbc77e7d324b3a7ed3",
+      "dzen_url": "https://dzen.ru/a/ayJy28d-fTJLOn7T",
+      "buffer_post_id": "6b25247b18f908a548d1224b",
+      "with_image": false
     },
     {
       "id": "ai-models-of-day-20261201-03",
