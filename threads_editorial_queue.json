@@ -5844,6 +5844,13 @@
       "dzen_id": "6af6931a500b72359578445d",
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "threads_post_id": "18144182137613085"
+    },
+    {
+      "id": "amd-moat-cuda-rocm-ai-agents-20261211",
+      "dzen_title": "ИИ перенёс 127 проектов с CUDA на видеокарты AMD. Среди них есть даже проекты NVIDIA",
+      "threads_text": "ИИ перенёс 127 проектов с CUDA. Даже рендерер NVIDIA теперь умеет работать без CUDA\n\nAMD прогнала тесты на своих видеокартах и отправила авторам проектов 119 правок. Приняли 38, в том числе поддержку AMD в рендерере самой NVIDIA.\n\nNVIDIA и AMD наконец встретились в разделе «Как установить».",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
