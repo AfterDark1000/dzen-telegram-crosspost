@@ -2692,8 +2692,12 @@
       "id": "microsoft-ai-safety-cant-wait-20261208",
       "dzen_title": "Microsoft призвала власти вмешаться, пока нейросети не вышли из-под контроля",
       "x_text": "Президент @Microsoft @BradSmi предложил обязательные государственные испытания передовых нейросетей и право властей блокировать их выпуск. Компания призывает принять закон в первой половине 2027 года.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b21aa6bc869a865ec601be6",
+      "dzen_url": "https://dzen.ru/a/ayGqa8hpqGXsYBvm",
+      "buffer_post_id": "6b25cd3c6bf2cf66f5e2a757",
+      "with_image": true
     },
     {
       "id": "microsoft-artex-ai-hackers-20261125",
