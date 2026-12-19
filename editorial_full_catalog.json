@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b24a5c8ae4a6c52ce0d882b",
+      "title": "Нейросеть отправили взламывать компьютер, а она засела за игру",
+      "dzen_url": "https://dzen.ru/a/aySlyK5KbFLODYgr",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-19T08:19:41+00:00",
+      "excerpt": "Одна из нейросетей потратила на прохождение игры 104 минуты из двух часов, отведённых на взлом компьютерной системы. В декабре британская компания Tracebit, специализирующаяся на компьютерной безопасности, представила результаты необычного эксперимента. Исследователи подготовили облачную среду Amazon Web Services с намеренно оставленными уязвимостями и поручили семи нейросетям провести проверку её безопасности. Внутр"
+    },
+    {
       "dzen_id": "6b2489747bff5b088d21cd4f",
       "title": "Хакеры с искусственным интеллектом взломали 81 государственный сервер США менее чем за 13 часов",
       "dzen_url": "https://dzen.ru/a/aySJdHv_WwiNIc1P",
@@ -7540,11 +7551,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 694,
-    "fully_titled_from_archived_public_feed": 639,
+    "total_cataloged_editorial_publications": 695,
+    "fully_titled_from_archived_public_feed": 640,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-19",
-  "coverage": "694 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "695 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
