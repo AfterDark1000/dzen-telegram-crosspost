@@ -5668,8 +5668,11 @@
       "id": "unitree-robotskills-claude-sandwich-20261211",
       "dzen_title": "Китайцы доверили Claude управление роботом и подсчитали, сколько стоит приготовить бутерброд",
       "threads_text": "Китайцы поручили Claude приготовить БУТЕРБРОД при помощи настоящего робота Unitree.\n\nДва ломтика хлеба и лист салата. В пяти завершённых попытках приготовление занимало от 27 до 69 минут, а расходы на нейросеть составили от $8 до $32.\n\nВ одном из испытаний даже перегрелся двигатель плеча робота.\n\nКажется, доставку еды пока рановато отменять. 🥪",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b24c86bae4a6c52ce0df9bc",
+      "dzen_url": "https://dzen.ru/a/ayTIa65KbFLODfm8",
+      "threads_post_id": "18423318337158108"
     },
     {
       "id": "us-879868-ai-chips-china-licenses-20261119",
