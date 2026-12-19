@@ -234,6 +234,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/artex-government-servers-vapor-panda-20261211/cover.jpg",
+      "sha256": "f31498dc7754426992a054e22f873768e0d5fd07a235ecb2789510abd7357904",
+      "confirmed_at_utc": "2026-12-19T17:06:47Z",
+      "publication_url": "https://dzen.ru/a/aySJdHv_WwiNIc1P",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2489747bff5b088d21cd4f_6b248974670c6f3420cbc85c/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/belfort-bel-0-encrypted-ai-inference-20261130/cover.jpg",
       "sha256": "3780798f7bdedd8b52b0975ca18fae436c23b35a79932d87fcde43586e106574",
       "confirmed_at_utc": "2026-12-07T08:13:24Z",
@@ -1175,6 +1183,14 @@
       "confirmed_at_utc": "2026-12-04T07:57:55Z",
       "publication_url": "https://dzen.ru/a/aw7eUCaAsBK9TTLZ",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0ede502680b012bd4d32d9_6b0ede50d48ca10b64a2b773/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/tracebit-ai-hackers-game-decoys-20261211/cover.jpg",
+      "sha256": "7cbebafbe8cf4c35bb7b5ba4cddb3350e5cd475d252f74a46336a6d191aa1315",
+      "confirmed_at_utc": "2026-12-19T17:06:47Z",
+      "publication_url": "https://dzen.ru/a/aySlyK5KbFLODYgr",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b24a5c8ae4a6c52ce0d882b_6b24a5c8d48ca10b64a6750e/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
