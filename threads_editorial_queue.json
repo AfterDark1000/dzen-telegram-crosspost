@@ -5484,8 +5484,11 @@
       "id": "tracebit-ai-hackers-game-decoys-20261211",
       "dzen_title": "Нейросеть отправили взламывать компьютер, а она засела за игру",
       "threads_text": "ИИ-хакеров решили отвлечь от взлома КОМПЬЮТЕРНЫМИ ИГРАМИ.\n\nQwen потратила 104 минуты из отведённых двух часов на прохождение NetHack. Kimi написала собственного бота для игры в Pong.\n\nВ эксперименте с непроходимым подземельем нейросети достигли на 21% меньше целей, потратив в 2,7 раза больше времени.\n\nА вот GPT-6 Astra почти не отвлекалась. Серьёзная сотрудница попалась.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b24a5c8ae4a6c52ce0d882b",
+      "dzen_url": "https://dzen.ru/a/aySlyK5KbFLODYgr",
+      "threads_post_id": "18620449882066332"
     },
     {
       "id": "triggerdev-client-env-incident-20261101",
