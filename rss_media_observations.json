@@ -1218,6 +1218,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/unitree-robotskills-claude-sandwich-20261211/cover.jpg",
+      "sha256": "b0a1f416cad4ca638c7f90bc873598ed6c654a5908e350bb18225809acb65e89",
+      "confirmed_at_utc": "2026-12-19T21:19:57Z",
+      "publication_url": "https://dzen.ru/a/ayTIa65KbFLODfm8",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b24c86bae4a6c52ce0df9bc_6b24c86b7b92a35b7f33f65e/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/vibeos-claude-four-days-20261204/cover.jpg",
       "sha256": "992a141453c9d449085d79f99e0a668d9e67ca46f5ca419f139045140ea12e88",
       "confirmed_at_utc": "2026-12-11T15:11:30Z",
