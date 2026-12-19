@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b24db4cf134cb42b1a59a79",
+      "title": "Неделя под управлением нейросети: как я доверил искусственному интеллекту свою жизнь и едва не сошел с ума",
+      "dzen_url": "https://dzen.ru/a/ayTbTPE0y0KxpZp5",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-19T13:03:05+00:00",
+      "excerpt": "Умные алгоритмы уже пишут за нас тексты, рисуют картинки и выбирают музыку. А что если отдать им полный контроль над собственной жизнью, включая меню, бюджет и распорядок дня? В последнее время все вокруг только и говорят, что про нейросети. Они заменяют программистов, пишут дипломы и спорят о высоком искусстве. Мне стало до боли интересно, справятся ли эти цифровые гении с бытовой рутиной обычного человека. Я решил"
+    },
+    {
       "dzen_id": "6b24a5c8ae4a6c52ce0d882b",
       "title": "Нейросеть отправили взламывать компьютер, а она засела за игру",
       "dzen_url": "https://dzen.ru/a/aySlyK5KbFLODYgr",
@@ -7551,11 +7562,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 695,
-    "fully_titled_from_archived_public_feed": 640,
+    "total_cataloged_editorial_publications": 696,
+    "fully_titled_from_archived_public_feed": 641,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-19",
-  "coverage": "695 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "696 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
