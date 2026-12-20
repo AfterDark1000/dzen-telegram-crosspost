@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b257c3fcfab582458b48cfc",
+      "title": "OpenAI опубликовала 12 математических работ, а проверять доказательства пришлось при помощи другой нейросети",
+      "dzen_url": "https://dzen.ru/a/ayV8P8-rWCRYtIz8",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-20T15:15:51+00:00",
+      "excerpt": "Для проверки одного только нового доказательства гипотезы Римана математикам понадобилось обработать около 200 тысяч строк программного кода. 12 декабря OpenAI опубликовала двенадцать научных работ, подготовленных её экспериментальной нейросетью, название которой компания пока не раскрывает. Среди заявленных результатов оказались доказательства нескольких фундаментальных гипотез: Восемь из двенадцати работ опираются"
+    },
+    {
       "dzen_id": "6b255fe8df70010ccac27561",
       "title": "Бум искусственного интеллекта в 3 раза увеличил расходы Википедии на оборудование",
       "dzen_url": "https://dzen.ru/a/ayVf6N9wAQzKwnVh",
@@ -7606,11 +7617,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 700,
-    "fully_titled_from_archived_public_feed": 645,
+    "total_cataloged_editorial_publications": 701,
+    "fully_titled_from_archived_public_feed": 646,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-20",
-  "coverage": "700 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "701 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
