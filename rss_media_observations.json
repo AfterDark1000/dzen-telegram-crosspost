@@ -250,6 +250,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/brox-ai-doctor-clones-20261214/cover.jpg",
+      "sha256": "946898f27786dbe8d8d0e4b3c124b2aea4788ec264b3c0e7a8d18f62af216284",
+      "confirmed_at_utc": "2026-12-20T17:26:06Z",
+      "publication_url": "https://dzen.ru/a/ayTkuMd-fTJLSh9X",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b24e4b8c77e7d324b4a1f57_6b24e4b8670c6f3420cbd8a3/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/bytedance-seed-audio-1-5-capcut-20261130/cover.jpg",
       "sha256": "b4a3ba2b7e4d66cc123a8d9428e4868ea265ad6bf625dd49371af291ce9245f2",
       "confirmed_at_utc": "2026-12-06T07:34:56Z",
@@ -359,6 +367,14 @@
       "confirmed_at_utc": "2026-12-15T13:58:03Z",
       "publication_url": "https://dzen.ru/a/ax8EUcd-fTJLJTGS",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1f0451c77e7d324b253192_6b1f0451d48ca10b64a563f8/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/claude-code-kindle-drm-files-20261210/cover.jpg",
+      "sha256": "9d1705cfdf6f83a59795866accbeda98defbec64ad8fd1f0780d01f4f8445748",
+      "confirmed_at_utc": "2026-12-20T17:26:06Z",
+      "publication_url": "https://dzen.ru/a/ayVAFCFpR2Zli403",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b25401421694766658b8d37_6b25401487851a5c7de653ac/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -1231,6 +1247,14 @@
       "confirmed_at_utc": "2026-12-11T15:11:30Z",
       "publication_url": "https://dzen.ru/a/axpU6CaAsBK9kyDx",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1a54e82680b012bd9320f1_6b1a54e89d327f0eb04970db/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/wikimedia-ai-hardware-costs-20261211/cover.jpg",
+      "sha256": "07be80fac53f4ec0b37f95240d06c51d14d52c9c6a09178fe7769c99a05d91c4",
+      "confirmed_at_utc": "2026-12-20T17:26:06Z",
+      "publication_url": "https://dzen.ru/a/ayVf6N9wAQzKwnVh",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b255fe8df70010ccac27561_6b255fe8a0e9c15ea2766bc3/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
