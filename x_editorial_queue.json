@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1797682698
+    "verified_at": 1797769114
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -4007,8 +4007,12 @@
       "id": "silverfort-ai-attack-lab-20261207",
       "dzen_title": "Исследователи выяснили, сколько минут нужно нейросети для захвата сети целой компании",
       "x_text": "Silverfort провела более 200 испытаний ИИ-хакеров. Получив ограниченный доступ к тестовой сети, нейросеть самостоятельно захватывала полный контроль за 11 минут 38 секунд (медиана). Дополнительные проверки прав доступа остановили все атаки в защитных тестах.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b22fbadc869a865ec68661a",
+      "dzen_url": "https://dzen.ru/a/ayL7rchpqGXsaGYa",
+      "buffer_post_id": "6b27c7a2544619e16007be98",
+      "with_image": false
     },
     {
       "id": "skyfall-sky-001-20261019",
