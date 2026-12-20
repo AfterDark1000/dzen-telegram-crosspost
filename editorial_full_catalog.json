@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b25401421694766658b8d37",
+      "title": "Claude заподозрил владельца электронной библиотеки в пиратстве и заглянул в его личные файлы",
+      "dzen_url": "https://dzen.ru/a/ayVAFCFpR2Zli403",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-20T08:41:47+00:00",
+      "excerpt": "Пользователь Claude обнаружил, что нейросеть интересуется содержимым папок, которые он не просил проверять. 10 декабря писатель Джош Сентерс рассказал в социальной сети X о неожиданном поведении ИИ-помощника Claude Code во время работы с электронными книгами Kindle. Нейросеть обнаружила в папке «Загрузки» инструменты для снятия DRM — цифровой защиты от копирования электронных книг. После этого Claude отказался конвер"
+    },
+    {
       "dzen_id": "6b24e4b8c77e7d324b4a1f57",
       "title": "Американские врачи зарабатывают на создании собственных ИИ-клонов. Покупатели уже нашлись",
       "dzen_url": "https://dzen.ru/a/ayTkuMd-fTJLSh9X",
@@ -7584,11 +7595,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 698,
-    "fully_titled_from_archived_public_feed": 643,
+    "total_cataloged_editorial_publications": 699,
+    "fully_titled_from_archived_public_feed": 644,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-20",
-  "coverage": "698 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "699 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
