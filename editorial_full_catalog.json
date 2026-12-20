@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b255fe8df70010ccac27561",
+      "title": "Бум искусственного интеллекта в 3 раза увеличил расходы Википедии на оборудование",
+      "dzen_url": "https://dzen.ru/a/ayVf6N9wAQzKwnVh",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-20T11:27:05+00:00",
+      "excerpt": "В этом финансовом году на закупку оборудования для Википедии и родственных проектов уйдёт 13 миллионов долларов. 11 декабря фонд Wikimedia Foundation сообщил, что в предыдущие годы укладывался в 4–5 миллионов долларов ежегодно. У фонда около 2500 собственных серверов, на которых работают Википедия, Викисклад и другие проекты. Содержание собственной инфраструктуры долгое время позволяло экономить деньги и обеспечивать"
+    },
+    {
       "dzen_id": "6b25401421694766658b8d37",
       "title": "Claude заподозрил владельца электронной библиотеки в пиратстве и заглянул в его личные файлы",
       "dzen_url": "https://dzen.ru/a/ayVAFCFpR2Zli403",
@@ -7595,11 +7606,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 699,
-    "fully_titled_from_archived_public_feed": 644,
+    "total_cataloged_editorial_publications": 700,
+    "fully_titled_from_archived_public_feed": 645,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-20",
-  "coverage": "699 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "700 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
