@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b24e4b8c77e7d324b4a1f57",
+      "title": "Американские врачи зарабатывают на создании собственных ИИ-клонов. Покупатели уже нашлись",
+      "dzen_url": "https://dzen.ru/a/ayTkuMd-fTJLSh9X",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-20T04:17:03+00:00",
+      "excerpt": "Доступ к цифровым копиям врачей обходится фармацевтическим компаниям в сумму до двух миллионов долларов в год. 14 декабря MIT Technology Review рассказало о необычном бизнесе американского стартапа Brox, которому удалось привлечь уже более тысячи врачей, преимущественно онкологов и дерматологов. Каждому предлагают создать собственную цифровую копию. За участие онколог может получить около трёх тысяч долларов. Пока бр"
+    },
+    {
       "dzen_id": "6b24db4cf134cb42b1a59a79",
       "title": "Неделя под управлением нейросети: как я доверил искусственному интеллекту свою жизнь и едва не сошел с ума",
       "dzen_url": "https://dzen.ru/a/ayTbTPE0y0KxpZp5",
@@ -7573,11 +7584,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 697,
-    "fully_titled_from_archived_public_feed": 642,
+    "total_cataloged_editorial_publications": 698,
+    "fully_titled_from_archived_public_feed": 643,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-19",
-  "coverage": "697 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-20",
+  "coverage": "698 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
