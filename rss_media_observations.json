@@ -202,6 +202,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/anthropic-scaling-agents-20261215/cover.jpg",
+      "sha256": "a4ef4368b61d5dcfffd60100dec2ab1787a35ba1780d0a5bf0d53111892b0870",
+      "confirmed_at_utc": "2026-12-20T21:38:09Z",
+      "publication_url": "https://dzen.ru/a/ayW3rhU2Vkj6ABhM",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b25b7ae15365648fa00184c_6b25b7aeeba75d30aa763eb7/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/anything-ai-app-builder-shutdown-20261206/cover.jpg",
       "sha256": "dd9e46140313dfbb13d18d087c53df53aa40311f7bfa0f8aaaf67ce1c38fc97f",
       "confirmed_at_utc": "2026-12-12T09:36:43Z",
@@ -903,6 +911,14 @@
       "confirmed_at_utc": "2026-12-10T22:45:33Z",
       "publication_url": "https://dzen.ru/a/axnWssd-fTJLB33n",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b19d6b2c77e7d324b077de7_6b19d6b29450671536b4af6c/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/openai-12-math-papers-20261212/cover.jpg",
+      "sha256": "2c882413db095b6abd36d27135086705955fb5e5864c904a0225d9c7b94430f4",
+      "confirmed_at_utc": "2026-12-20T21:38:09Z",
+      "publication_url": "https://dzen.ru/a/ayV8P8-rWCRYtIz8",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b257c3fcfab582458b48cfc_6b257c4087851a5c7de65e82/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
