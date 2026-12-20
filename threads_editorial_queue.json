@@ -733,8 +733,11 @@
       "id": "anthropic-scaling-agents-20261215",
       "dzen_title": "В Anthropic ИИ-агентов стало в восемь раз больше, чем людей",
       "threads_text": "В Anthropic на 5300 человек приходится уже 43 тысячи ИИ-АГЕНТОВ.\n\nОдна из команд Claude самостоятельно придумала настолько сложную процедуру согласования простых поручений, что за сутки 61 435 раз запросила разрешение у другой нейросети.\n\nДля обработки документации пришлось привлечь ещё 11 агентов.\n\nИскусственный интеллект изобрёл чиновников. 📋",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b25b7ae15365648fa00184c",
+      "dzen_url": "https://dzen.ru/a/ayW3rhU2Vkj6ABhM",
+      "threads_post_id": "18119291983845574"
     },
     {
       "id": "anthropic-self-hosted-managed-agents-20261112",
