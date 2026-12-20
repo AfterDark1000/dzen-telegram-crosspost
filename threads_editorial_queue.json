@@ -4052,8 +4052,11 @@
       "id": "openai-12-math-papers-20261212",
       "dzen_title": "OpenAI опубликовала 12 математических работ, а проверять доказательства пришлось при помощи другой нейросети",
       "threads_text": "OpenAI выложила сразу 12 МАТЕМАТИЧЕСКИХ работ с доказательствами фундаментальных гипотез.\n\nПроверять их математик из MIT взялся при помощи Claude Code. Расширенная гипотеза Римана прошла все машинные проверки.\n\nА у самих разработчиков Claude уже проверили 41 математическое утверждение.\n\nКажется, у нейросетей начинается своя научная конкуренция. 🧮",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b257c3fcfab582458b48cfc",
+      "dzen_url": "https://dzen.ru/a/ayV8P8-rWCRYtIz8",
+      "threads_post_id": "17930610447202330"
     },
     {
       "id": "openai-agents-monitoring-incidents-20261022",
