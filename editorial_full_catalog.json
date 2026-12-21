@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b25d726cfab582458b59b43",
+      "title": "Американцы придумали, как греть воду двумя RTX 4090 и получать за это деньги",
+      "dzen_url": "https://dzen.ru/a/ayXXJs-rWCRYtZtD",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-21T02:01:58+00:00",
+      "excerpt": "За пользование необычным водонагревателем предлагают платить $799 в месяц, из которых до $600 можно будет вернуть, сдавая вычислительные мощности в аренду. Американский стартап Superheat разработал прототип домашнего водонагревателя I2C со встроенным ИИ-сервером. Внутри устройства разместили две видеокарты NVIDIA GeForce RTX 4090, процессор AMD Ryzen 9 9950X3D, 128 ГБ оперативной памяти и накопители общим объёмом 6,5"
+    },
+    {
       "dzen_id": "6b25b7ae15365648fa00184c",
       "title": "В Anthropic ИИ-агентов стало в восемь раз больше, чем людей",
       "dzen_url": "https://dzen.ru/a/ayW3rhU2Vkj6ABhM",
@@ -7628,11 +7639,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 702,
-    "fully_titled_from_archived_public_feed": 647,
+    "total_cataloged_editorial_publications": 703,
+    "fully_titled_from_archived_public_feed": 648,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-20",
-  "coverage": "702 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-21",
+  "coverage": "703 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
