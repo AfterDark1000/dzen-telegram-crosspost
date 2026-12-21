@@ -10,6 +10,28 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b28ffd315365648fa130075",
+      "title": "Нейросети недели: модель из 1999-го и голос, который весит 11,5 МБ",
+      "dzen_url": "https://dzen.ru/a/ayj_0xU2Vkj6EwB1",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-21T13:08:46+00:00",
+      "excerpt": "Нейросеть учили на текстах до 2000 года. Теперь её можно спросить, каким она видит будущее, и сразу проверить, угадала ли. Собрали 25 новинок. Среди них озвучка без интернета в 11,5 МБ, распознавание русской речи на устройстве и агент, который продолжает работу после заполнения контекста..."
+    },
+    {
+      "dzen_id": "6b26327c21694766658e7a52",
+      "title": "На Шекспира подали в суд из-за 40 фунтов. Иск 1593 года нашла нейросеть",
+      "dzen_url": "https://dzen.ru/a/ayYyfCFpR2ZljnpS",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-21T13:02:13+00:00",
+      "excerpt": "В иске на 40 фунтов историк заметил имя Уильяма Шекспира. Но фамилия ещё ничего не доказывала: гораздо интереснее были люди, которых вызвали в суд вместе с ним. Американский историк Бенджамин Брин искал старые судебные дела в Glyph Machina. Это цифровой архив, где можно искать по машинной расшифровке рукописей. Он наткнулся на запись за осень 1593 года: двое истцов требовали с семерых ответчиков 40 фунтов. Шекспиру т"
+    },
+    {
       "dzen_id": "6b2616d1cfab582458b655ea",
       "title": "Российский разработчик доверил умный дом 15 нейросетям. Кто лучше понимает команды на русском?",
       "dzen_url": "https://dzen.ru/a/ayYW0c-rWCRYtlXq",
@@ -7661,11 +7683,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 705,
-    "fully_titled_from_archived_public_feed": 650,
+    "total_cataloged_editorial_publications": 707,
+    "fully_titled_from_archived_public_feed": 652,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-21",
-  "coverage": "705 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "707 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
