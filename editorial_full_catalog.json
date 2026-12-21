@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b25f6fc15365648fa0195f0",
+      "title": "Американец поручил нейросети отучиться за него в колледже и получил настоящий диплом",
+      "dzen_url": "https://dzen.ru/a/ayX2_BU2Vkj6AZXw",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-21T07:02:04+00:00",
+      "excerpt": "Одну из написанных искусственным интеллектом студенческих работ преподавательница похвалила за человечность изложения. В мае 2025 года американский программист Райли Уолз поступил в Newlane University, аккредитованное учебное заведение в штате Юта, где можно получить высшее образование дистанционно. Учиться самостоятельно он не собирался. Уолз хотел выяснить, способен ли искусственный интеллект пройти всю образовател"
+    },
+    {
       "dzen_id": "6b25d726cfab582458b59b43",
       "title": "Американцы придумали, как греть воду двумя RTX 4090 и получать за это деньги",
       "dzen_url": "https://dzen.ru/a/ayXXJs-rWCRYtZtD",
@@ -7639,11 +7650,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 703,
-    "fully_titled_from_archived_public_feed": 648,
+    "total_cataloged_editorial_publications": 704,
+    "fully_titled_from_archived_public_feed": 649,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-21",
-  "coverage": "703 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "704 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
