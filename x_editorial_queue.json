@@ -2507,8 +2507,12 @@
       "id": "maryland-ai-cyberattacks-emergency-20261211",
       "dzen_title": "Кибератаки с применением ИИ затронули 17 американских штатов. В Мэриленде объявили чрезвычайное положение",
       "x_text": "По данным AP, кибератаки с применением ИИ затронули системы пособий в 17 штатах США. Губернатор Мэриленда @GovWesMoore объявил чрезвычайное положение. К защите государственных систем подключили Национальную гвардию.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b237a50c77e7d324b40dd49",
+      "dzen_url": "https://dzen.ru/a/ayN6UMd-fTJLQN1J",
+      "buffer_post_id": "6b2870450a2e7b2b42a95904",
+      "with_image": true
     },
     {
       "id": "mattt-anyspeechrecognizer-anydecisionmodel-20261029",
