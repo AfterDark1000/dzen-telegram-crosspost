@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1797769114
+    "verified_at": 1797855474
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -2107,8 +2107,12 @@
       "id": "gpt-63-astra-autonomous-films-20261212",
       "dzen_title": "Новая нейросеть OpenAI начала самостоятельно снимать фильмы. Сколько времени ей на это требуется?",
       "x_text": "GPT-6.3 Astra от @OpenAI за 38 минут создала научно-популярный фильм и интерактивное пособие. Расходы через OpenRouter — $10,12. Основатель Game Science отдельно продемонстрировал мультфильм, созданный той же моделью за 53 минуты с помощью Blender.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b244a22da40f44389006053",
+      "dzen_url": "https://dzen.ru/a/ayRKItpA9EOJAGBT",
+      "buffer_post_id": "6b2918f9ef20f70279ae536a",
+      "with_image": false
     },
     {
       "id": "gpt-63-astra-cyberpunk-honor-of-kings-20261212",
