@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b2616d1cfab582458b655ea",
+      "title": "Российский разработчик доверил умный дом 15 нейросетям. Кто лучше понимает команды на русском?",
+      "dzen_url": "https://dzen.ru/a/ayYW0c-rWCRYtlXq",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-21T10:02:53+00:00",
+      "excerpt": "Включить свет в виртуальной квартире при помощи китайской нейросети оказалось примерно в 150 раз дешевле, чем при помощи YandexGPT. 14 декабря автор под псевдонимом dreamer2000 опубликовал на Хабре результаты любопытного эксперимента. Он собрал в системе Home Assistant виртуальную квартиру из восьми комнат с 23 устройствами: от светильников и кондиционера до робота-пылесоса и электронного замка входной двери. Управле"
+    },
+    {
       "dzen_id": "6b25f6fc15365648fa0195f0",
       "title": "Американец поручил нейросети отучиться за него в колледже и получил настоящий диплом",
       "dzen_url": "https://dzen.ru/a/ayX2_BU2Vkj6AZXw",
@@ -7650,11 +7661,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 704,
-    "fully_titled_from_archived_public_feed": 649,
+    "total_cataloged_editorial_publications": 705,
+    "fully_titled_from_archived_public_feed": 650,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-21",
-  "coverage": "704 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "705 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
