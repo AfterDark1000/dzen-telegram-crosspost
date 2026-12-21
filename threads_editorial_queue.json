@@ -243,8 +243,11 @@
       "id": "ai-models-day-20261216",
       "dzen_title": "Нейросети недели: модель из 1999-го и голос, который весит 11,5 МБ",
       "threads_text": "НЕЙРОСЕТЬ из 1999-го и ГОЛОС на 11,5 МБ\n\nRelic‑Y2K училась на текстах до 2000 года. Phonon читает текст без интернета, а TinyASR распознаёт русскую речь на устройстве. Всего 25 новинок.\n\nИнтернет из 1999-го наконец-то загрузился.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b28ffd315365648fa130075",
+      "dzen_url": "https://dzen.ru/a/ayj_0xU2Vkj6EwB1",
+      "threads_post_id": "18184950580453393"
     },
     {
       "id": "ai-models-of-day-20261201-03",
@@ -5181,8 +5184,11 @@
       "id": "shakespeare-ai-court-debt-20261216",
       "dzen_title": "На Шекспира подали в суд из-за 40 фунтов. Иск 1593 года нашла нейросеть",
       "threads_text": "ИИ нашёл ИСК к Шекспиру на 40 фунтов. В ИСКЕ засветился будущий Гамлет\n\nВ рукописи 1593 года рядом с Шекспиром числился Ричард Бёрбедж. Чтобы найти этот лист, Claude перебрала сотни вариантов фамилии: обычный поиск выдавал дела отца драматурга.\n\nБыть или не быть — сначала верните сорок фунтов.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b26327c21694766658e7a52",
+      "dzen_url": "https://dzen.ru/a/ayYyfCFpR2ZljnpS",
+      "threads_post_id": "18204874201389882"
     },
     {
       "id": "shruti-22-indian-languages-offline-asr-20261108",
