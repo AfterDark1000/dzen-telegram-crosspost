@@ -5375,8 +5375,11 @@
       "id": "superheat-i2c-rtx4090-water-heater-20261215",
       "dzen_title": "Американцы придумали, как греть воду двумя RTX 4090 и получать за это деньги",
       "threads_text": "Американцы засунули две RTX 4090 в ВОДОНАГРЕВАТЕЛЬ.\n\nSuperheat I2C использует тепло от работы нейросетей для нагрева 189 литров воды до 60 °C.\n\nПодписка стоит $799 в месяц. До $600 разработчики рассчитывают компенсировать за счёт сдачи вычислительных мощностей в аренду.\n\nТеперь главное, чтобы горячую воду не отключили за превышение лимита токенов. 🚿",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b25d726cfab582458b59b43",
+      "dzen_url": "https://dzen.ru/a/ayXXJs-rWCRYtZtD",
+      "threads_post_id": "18587691268077987"
     },
     {
       "id": "tacit-silent-speech-headphones-20261201",
