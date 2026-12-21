@@ -1186,6 +1186,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/superheat-i2c-rtx4090-water-heater-20261215/cover.jpg",
+      "sha256": "116c03489cf4a0c638be649fd32a0a6d1f9e326cc9cce1612fb5a6d68b76140d",
+      "confirmed_at_utc": "2026-12-21T15:23:27Z",
+      "publication_url": "https://dzen.ru/a/ayXXJs-rWCRYtZtD",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b25d726cfab582458b59b43_6b25d7279450671536b6cca3/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/tacit-silent-speech-headphones-20261201/cover.jpg",
       "sha256": "bd74308701df0e61be4dde2fe99ea61e5c80df2ee90efc4aff1297d4a470f756",
       "confirmed_at_utc": "2026-12-15T13:58:03Z",
