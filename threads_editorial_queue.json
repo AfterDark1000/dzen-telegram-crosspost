@@ -5973,6 +5973,13 @@
       "dzen_id": "6af6931a500b72359578445d",
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "threads_post_id": "18144182137613085"
+    },
+    {
+      "id": "anthropic-claude-opus-pretraining-restrictions-20261218",
+      "dzen_title": "Anthropic запретит следующей Claude Opus учить другие нейросети.",
+      "threads_text": "Следующей CLAUDE OPUS ограничат помощь в обучении новых нейросетей\n\nВ приложениях Anthropic чат покажет ограничение и переключит задачу на более раннюю Claude. Компания приняла решение после того, как изменила оценку рисков автоматизации исследований с низкой на неопределённую.\n\nClaude, сегодня младших не учим.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
