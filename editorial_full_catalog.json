@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b2a58d315365648fa1b62de",
+      "title": "Пока пользователи ChatGPT отменяют подписки, Claude удвоила лимиты",
+      "dzen_url": "https://dzen.ru/a/aypY0xU2Vkj6G2Le",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-22T11:44:22+00:00",
+      "excerpt": "Подписчики ChatGPT считают, сколько процентов лимита съест следующий вопрос, а у подписчиков Claude счётчик теперь движется вдвое медленнее. 21 декабря Anthropic представила две новые модели, Claude Opus 5..."
+    },
+    {
       "dzen_id": "6b2a4387cfab582458c23ef8",
       "title": "Нейросети дня, 16–22 декабря: новая Claude 5.6 доступна бесплатно, а Kimi выпустила бюджетную модель",
       "dzen_url": "https://dzen.ru/a/aypDh8-rWCRYwj74",
@@ -19,6 +30,17 @@
       "url_evidence": "recorded_in_editorial_archive",
       "published_at_utc": "2026-12-22T09:47:31+00:00",
       "excerpt": "На праздники Anthropic увеличила лимиты до двух раз. А китайская Moonshot AI назвала цену, при которой миллион входных токенов будет стоить всего 30 центов. 21 декабря Anthropic выпустила Claude Opus 5.6 и Claude Sonnet 5.6. Младшую Sonnet поставили по умолчанию на бесплатном тарифе. Обе версии подтянули программирование, анализ документов и работу с изображениями. Старшая Opus стала лучше строить трёхмерные объекты,"
+    },
+    {
+      "dzen_id": "6b29c40bdf70010ccadc40a0",
+      "title": "ИИ-стартап отказался от сделки с оценкой в $10 млрд после чужого эксперимента",
+      "dzen_url": "https://dzen.ru/a/aynEC99wAQzK3ECg",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-22T12:01:39+00:00",
+      "excerpt": "Из Magic ушла примерно треть команды, а компания свернула разработку своих самых мощных нейросетей. 10 миллиардов долларов — оценка всего стартапа при предложенной сделке. По словам гендиректора и сооснователя Эрика Штайнбергера, годом раньше компания привлекала деньги при оценке в 2,75 миллиарда. От нового предложения отказались: оно привязывало команду к прежней работе. Компания объявила о развороте 9 декабря. Штай"
     },
     {
       "dzen_id": "6b298cda2169476665985938",
@@ -7716,11 +7738,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 710,
-    "fully_titled_from_archived_public_feed": 655,
+    "total_cataloged_editorial_publications": 712,
+    "fully_titled_from_archived_public_feed": 657,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-22",
-  "coverage": "710 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "712 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
