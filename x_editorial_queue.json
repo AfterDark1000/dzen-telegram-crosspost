@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1797855474
+    "verified_at": 1797898683
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -723,8 +723,12 @@
       "id": "artex-government-servers-vapor-panda-20261211",
       "dzen_title": "Хакеры с искусственным интеллектом взломали 81 государственный сервер США менее чем за 13 часов",
       "x_text": "По данным Infrawatch, хакеры взломали 81 государственный сервер США менее чем за 13 часов, предположительно используя ИИ-инструмент ARTEX. CrowdStrike отдельно сообщает об атаках с ARTEX на 290 организаций в почти 60 странах и территориях.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b2489747bff5b088d21cd4f",
+      "dzen_url": "https://dzen.ru/a/aySJdHv_WwiNIc1P",
+      "buffer_post_id": "6b29c1c3b73269c5660a2ba1",
+      "with_image": true
     },
     {
       "id": "asahi-linux-gpl-llm-code-laundering-20261107",
