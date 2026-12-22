@@ -3463,6 +3463,14 @@
       "include_dzen_link": false
     },
     {
+      "id": "openai-gpt-ada-voyager-20261221",
+      "dzen_title": "70 ИИ-агентов за два дня написали движок JavaScript. OpenAI представила GPT-Ada",
+      "x_text": "@OpenAI представила GPT-Ada: около 70 агентов за двое суток создали движок JavaScript, прошедший 98% выбранных тестов. Модель спроектировала ядро RISC-V и решила 25 из 68 задач Эрдёша. Доступ по приглашениям через программу Voyager.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
+    },
+    {
       "id": "openai-gpt-hidden-reasoning-defense-20261120",
       "dzen_title": "OpenAI научила GPT молчать о своих «мыслях»",
       "x_text": "У GPT есть «мысли», которые она не показывает. Их пытались вытягивать хитрыми запросами, чтобы обучать другие модели. @OpenAI обновила защиту: успешность таких атак в её тестах упала с 54% у GPT-6 Astra до 0,2% у GPT-6.2 Astra.",
