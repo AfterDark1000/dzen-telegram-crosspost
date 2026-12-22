@@ -636,8 +636,11 @@
       "id": "anthropic-claude-holiday-limits-chatgpt-20261221",
       "dzen_title": "Пока пользователи ChatGPT отменяют подписки, Claude удвоила лимиты",
       "threads_text": "Пока подписчики CHATGPT возмущаются общими лимитами, CLAUDE удвоила свои.\n\nAnthropic на две недели вдвое замедлила расход лимитов платных подписчиков, включая Claude Code. Даже старый бесплатный аккаунт подходит для акции, если оформлена подписка. А тем, кто оплатил тариф до старта акции, дали ещё и разовый сброс.\n\nAnthropic даже не пришлось упоминать OpenAI.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2a58d315365648fa1b62de",
+      "dzen_url": "https://dzen.ru/a/aypY0xU2Vkj6G2Le",
+      "threads_post_id": "18139907423507752"
     },
     {
       "id": "anthropic-claude-meetings-20261110",
@@ -3178,8 +3181,11 @@
       "id": "magic-longrun-ai-alignment-pivot-20261209",
       "dzen_title": "ИИ-стартап отказался от сделки с оценкой в $10 млрд после чужого эксперимента",
       "threads_text": "Стартап вышел из ГОНКИ ИИ после эксперимента OpenAI.\n\nMagic отказалась от сделки с оценкой в $10 млрд и свернула разработку самых мощных моделей. Теперь после ГОНКИ за рекордами команда будет разбираться, как отучить ИИ гнаться за баллами в обход задачи.\n\nВ этот раз краш-тест прошла бизнес-модель.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b29c40bdf70010ccadc40a0",
+      "dzen_url": "https://dzen.ru/a/aynEC99wAQzK3ECg",
+      "threads_post_id": "18134487887512579"
     },
     {
       "id": "mansa-ai-zombie-series-no-actors-20261113",

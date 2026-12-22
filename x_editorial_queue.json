@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1797898683
+    "verified_at": 1797941899
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -4477,8 +4477,12 @@
       "id": "unitree-robotskills-claude-sandwich-20261211",
       "dzen_title": "Китайцы доверили Claude управление роботом и подсчитали, сколько стоит приготовить бутерброд",
       "x_text": "Роботы @UnitreeRobotics теперь управляются через Claude Code от @AnthropicAI и Codex от @OpenAI. Приготовление бутерброда с Claude в испытаниях заняло 27–69 минут и обошлось в $8–32 за работу нейросети. Ингредиенты отдельно. 🥪",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b24c86bae4a6c52ce0df9bc",
+      "dzen_url": "https://dzen.ru/a/ayTIa65KbFLODfm8",
+      "buffer_post_id": "6b2a6a91567320170e766181",
+      "with_image": false
     },
     {
       "id": "us-879868-ai-chips-china-licenses-20261119",
