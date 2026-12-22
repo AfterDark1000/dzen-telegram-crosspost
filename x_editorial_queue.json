@@ -552,6 +552,14 @@
       "with_image": false
     },
     {
+      "id": "anthropic-claude-holiday-limits-chatgpt-20261221",
+      "dzen_title": "Пока пользователи ChatGPT отменяют подписки, Claude удвоила лимиты",
+      "x_text": "Anthropic удвоила лимиты Claude до 3 января по Тихоокеанскому времени. Акция действует даже для старых бесплатных аккаунтов после оформления платной подписки. В это же время обсуждение общих лимитов ChatGPT и Codex на форуме OpenAI дошло до №5486.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
+    },
+    {
       "id": "anthropic-claude-meetings-20261110",
       "dzen_title": "Claude выполняет поручения, пока коллеги совещаются",
       "x_text": "Claude записали в участники совещания. Anthropic представила Claude Meetings: помощник будет готовить планы и работать с документами прямо во время звонка в Google Meet. В официальном анонсе дата появления функции пока не названа.",
