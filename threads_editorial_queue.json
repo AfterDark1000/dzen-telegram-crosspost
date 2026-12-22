@@ -1470,8 +1470,11 @@
       "id": "claude-code-post-quantum-protection-20261209",
       "dzen_title": "Claude взялся усилить защиту сервера и отключил то, что уже работало",
       "threads_text": "Claude попросили усилить ШИФРОВАНИЕ. ИИ взял и убрал постквантовое ШИФРОВАНИЕ.\n\nВ 17 из 56 проверок Claude Code заменил настройки по умолчанию, и новая защита исчезла. Сервер при этом продолжал работать.\n\n«Я починил», сказал ИИ и вынул батарейки из сигнализации.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b298cda2169476665985938",
+      "dzen_url": "https://dzen.ru/a/aymM2iFpR2ZlmFk4",
+      "threads_post_id": "18005504646048254"
     },
     {
       "id": "claude-dwarf-planet-tess-tno-2-20261208",
