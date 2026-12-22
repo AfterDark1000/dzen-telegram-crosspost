@@ -1,12 +1,12 @@
 {
   "instagram": {
-    "last_success": "2026-12-01T02:17:44+00:00",
-    "last_attempt": "2026-12-01T02:17:44+00:00",
+    "last_success": "2026-12-22T02:17:57+00:00",
+    "last_attempt": "2026-12-22T02:17:57+00:00",
     "last_expires_in_seconds": 5184000
   },
   "threads": {
-    "last_success": "2026-12-01T02:17:44+00:00",
-    "last_attempt": "2026-12-01T02:17:44+00:00",
+    "last_success": "2026-12-22T02:17:57+00:00",
+    "last_attempt": "2026-12-22T02:17:57+00:00",
     "last_expires_in_seconds": 5184000
   }
 }
