@@ -82,6 +82,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ai-models-day-20261216/cover.jpg",
+      "sha256": "bbe70bf6e29637cd50987fdf69fa5e4fb28bd5b444927a42ef112d2050e37f00",
+      "confirmed_at_utc": "2026-12-22T00:37:53Z",
+      "publication_url": "https://dzen.ru/a/ayj_0xU2Vkj6EwB1",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b28ffd315365648fa130075_6b28ffd387851a5c7de6c837/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-models-of-day-20261201-03/cover.jpg",
       "sha256": "36734383cd5f15b3369005678a3006fea3a11a9d15f54970c8ca8e41f9c30f4b",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -666,6 +674,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/home-assistant-15-ai-voice-benchmark-20261214/cover.jpg",
+      "sha256": "efb71140a506c211b680a1cca1fe1fabb05157aeffb34198adf49c90f7464ad4",
+      "confirmed_at_utc": "2026-12-22T00:37:53Z",
+      "publication_url": "https://dzen.ru/a/ayYW0c-rWCRYtlXq",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2616d1cfab582458b655ea_6b2616d1a0e9c15ea2767a8f/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ibm-ai-peer-pressure-20261210/cover.jpg",
       "sha256": "a65c57e155b96b332e8fc8cbb03dfdabb5a4f2c560c53b023953cced0e2db80d",
       "confirmed_at_utc": "2026-12-18T05:24:57Z",
@@ -1082,6 +1098,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/riley-walz-newlane-ai-college-degree-20261217/cover.jpg",
+      "sha256": "a75a738ede3e3daffe78168b85c3ca3f9d386a6243d8143398ffa445dc3ba787",
+      "confirmed_at_utc": "2026-12-22T00:37:53Z",
+      "publication_url": "https://dzen.ru/a/ayX2_BU2Vkj6AZXw",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b25f6fc15365648fa0195f0_6b25f6fc9450671536b6ce88/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/russia-sovereign-ai-models-20261127/cover.jpg",
       "sha256": "c4fcbe52f5928d125267b73276a8bc0e04b087893c5fbc8ddbd8c5202872e77d",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -1151,6 +1175,14 @@
       "confirmed_at_utc": "2026-12-14T14:07:34Z",
       "publication_url": "https://dzen.ru/a/ax4_YMd-fTJLISrL",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1e3f60c77e7d324b212acb_6b1e3f60d48ca10b64a54c3e/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/shakespeare-ai-court-debt-20261216/cover.jpg",
+      "sha256": "6133e9761f9c639119c20b1e6ea4fe7d0c09107dbcaa8f41d044898f3d9f0970",
+      "confirmed_at_utc": "2026-12-22T00:37:53Z",
+      "publication_url": "https://dzen.ru/a/ayYyfCFpR2ZljnpS",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b26327c21694766658e7a52_6b26327c9d327f0eb04b7f25/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
