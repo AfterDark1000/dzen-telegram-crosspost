@@ -178,6 +178,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/amd-moat-cuda-rocm-ai-agents-20261211/cover.jpg",
+      "sha256": "9e1e0462adf8c3d2baaa154d102559c9445f3d7234d21173b07b94fe28b2c9fb",
+      "confirmed_at_utc": "2026-12-22T14:02:14Z",
+      "publication_url": "https://dzen.ru/a/ayls-8-rWCRYv7Ff",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b296cfbcfab582458bfb15f_6b296cfc670c6f3420cc8c9f/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/andon-labs-ai-business-mmm-bench-20261205/cover.jpg",
       "sha256": "9a38df20c7ccd4231a629de87e9c782c38e5ebcf49acb61997ebc656b69edc15",
       "confirmed_at_utc": "2026-12-15T13:58:03Z",
