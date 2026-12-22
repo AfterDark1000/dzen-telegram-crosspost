@@ -4937,8 +4937,11 @@
       "id": "radar-rare-disease-doctor-trial-20261209",
       "dzen_title": "Врачи с ИИ стали точнее распознавать редкие болезни. Что случилось, когда они ошибались?",
       "threads_text": "В тесте ИИ помог врачам чаще попадать в ДИАГНОЗ. \n\nНо когда ДИАГНОЗ был неверным, врачи с RaDaR ставили себе высокую уверенность в 66% таких случаев против 27% у коллег с поиском.\n\nУверенность, как выяснилось, тоже умеет галлюцинировать.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b29e4a515365648fa186925",
+      "dzen_url": "https://dzen.ru/a/aynkpRU2Vkj6GGkl",
+      "threads_post_id": "17964888216269610"
     },
     {
       "id": "railway-primcloud-ai-agents-20261103",
