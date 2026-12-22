@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b2a4387cfab582458c23ef8",
+      "title": "Нейросети дня, 16–22 декабря: новая Claude 5.6 доступна бесплатно, а Kimi выпустила бюджетную модель",
+      "dzen_url": "https://dzen.ru/a/aypDh8-rWCRYwj74",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-22T09:47:31+00:00",
+      "excerpt": "На праздники Anthropic увеличила лимиты до двух раз. А китайская Moonshot AI назвала цену, при которой миллион входных токенов будет стоить всего 30 центов. 21 декабря Anthropic выпустила Claude Opus 5.6 и Claude Sonnet 5.6. Младшую Sonnet поставили по умолчанию на бесплатном тарифе. Обе версии подтянули программирование, анализ документов и работу с изображениями. Старшая Opus стала лучше строить трёхмерные объекты,"
+    },
+    {
       "dzen_id": "6b298cda2169476665985938",
       "title": "Claude взялся усилить защиту сервера и отключил то, что уже работало",
       "dzen_url": "https://dzen.ru/a/aymM2iFpR2ZlmFk4",
@@ -7705,11 +7716,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 709,
-    "fully_titled_from_archived_public_feed": 654,
+    "total_cataloged_editorial_publications": 710,
+    "fully_titled_from_archived_public_feed": 655,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-22",
-  "coverage": "709 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "710 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
