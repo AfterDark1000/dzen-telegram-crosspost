@@ -90,6 +90,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ai-models-day-20261222/cover.jpg",
+      "sha256": "c4bfe3352e4fe6647f5b0653f7a4926d2873beeeefce27364b92ea6f83053ed9",
+      "confirmed_at_utc": "2026-12-22T23:08:28Z",
+      "publication_url": "https://dzen.ru/a/aypDh8-rWCRYwj74",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2a4387cfab582458c23ef8_6b2a438787851a5c7de706e4/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-models-of-day-20261201-03/cover.jpg",
       "sha256": "36734383cd5f15b3369005678a3006fea3a11a9d15f54970c8ca8e41f9c30f4b",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -207,6 +215,14 @@
       "confirmed_at_utc": "2026-12-17T05:53:56Z",
       "publication_url": "https://dzen.ru/a/ayHtJnv_WwiNFwUW",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b21ed267bff5b088d170516_6b21ed2687851a5c7de5a14e/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/anthropic-claude-holiday-limits-chatgpt-20261221/cover.jpg",
+      "sha256": "45326fd32f99aa0daa134b5331b0d41974d152e3ae24f07c3e7bba3226027c78",
+      "confirmed_at_utc": "2026-12-22T23:08:28Z",
+      "publication_url": "https://dzen.ru/a/aypY0xU2Vkj6G2Le",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2a58d315365648fa1b62de_6b2a58d39450671536b774c7/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -399,6 +415,14 @@
       "confirmed_at_utc": "2026-12-20T17:26:06Z",
       "publication_url": "https://dzen.ru/a/ayVAFCFpR2Zli403",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b25401421694766658b8d37_6b25401487851a5c7de653ac/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/claude-code-post-quantum-protection-20261209/cover.jpg",
+      "sha256": "455fea437b2ecb4fb1e94f2c56bb3c0e2beb6b60c5c4b9413bfd43ff408a973b",
+      "confirmed_at_utc": "2026-12-22T23:08:28Z",
+      "publication_url": "https://dzen.ru/a/aymM2iFpR2ZlmFk4",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b298cda2169476665985938_6b298cdaa0e9c15ea276f9f7/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -770,6 +794,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/magic-longrun-ai-alignment-pivot-20261209/cover.jpg",
+      "sha256": "215bc484bde9a2c8be78cf8bbd25617d13e0096f67ea43f2810ff99b43570d1b",
+      "confirmed_at_utc": "2026-12-22T23:08:28Z",
+      "publication_url": "https://dzen.ru/a/aynEC99wAQzK3ECg",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b29c40bdf70010ccadc40a0_6b29c40b7b92a35b7f34b78c/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/maryland-ai-cyberattacks-emergency-20261211/cover.jpg",
       "sha256": "f6ac6b74dd33880b8f33994be617bd5547ed923baada5ae0d13fceac6065bf8a",
       "confirmed_at_utc": "2026-12-18T12:47:03Z",
@@ -1095,6 +1127,14 @@
       "confirmed_at_utc": "2026-12-11T15:11:30Z",
       "publication_url": "https://dzen.ru/a/axoSetpA9EOJ4ZxH",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1a127ada40f44389e19c47_6b1a127a20b7d6526f7aa2b6/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/radar-rare-disease-doctor-trial-20261209/cover.jpg",
+      "sha256": "bb4a5c116a0e9fa1024e63ececac687bbe635c022d735cc0be64815c7380bbd6",
+      "confirmed_at_utc": "2026-12-22T23:08:28Z",
+      "publication_url": "https://dzen.ru/a/aynkpRU2Vkj6GGkl",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b29e4a515365648fa186925_6b29e4a59d327f0eb04bffdd/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
