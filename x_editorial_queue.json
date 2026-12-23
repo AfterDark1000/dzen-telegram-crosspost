@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1797941899
+    "verified_at": 1798028274
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -3208,8 +3208,12 @@
       "id": "openai-12-math-papers-20261212",
       "dzen_title": "OpenAI опубликовала 12 математических работ, а проверять доказательства пришлось при помощи другой нейросети",
       "x_text": "@OpenAI опубликовала 12 математических работ. Доказательство расширенной гипотезы Римана прошло независимые машинные проверки, организованные математиком из MIT при помощи Claude Code. Нейросети уже проверяют научные достижения друг друга.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b257c3fcfab582458b48cfc",
+      "dzen_url": "https://dzen.ru/a/ayV8P8-rWCRYtIz8",
+      "buffer_post_id": "6b2bbc151d44d1146362218d",
+      "with_image": false
     },
     {
       "id": "openai-altman-adipec-scientists-office-work-20261102",
