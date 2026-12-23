@@ -3,6 +3,17 @@
   "scope": "public Dzen feed + prepared Instagram covers; not private Dzen schedule",
   "entries": [
     {
+      "key": "dzen:6b2b71ebdf70010ccae75c2b",
+      "dzen_id": "6b2b71ebdf70010ccae75c2b",
+      "title": "DeepSeek станет платным",
+      "title_normalized": "deepseek станет платным",
+      "status": "published",
+      "dzen_url": "https://dzen.ru/a/aytx699wAQzK51wr",
+      "published_at_utc": "2026-12-23T15:53:58+00:00",
+      "first_recorded_at_utc": "2026-12-23T16:17:57+00:00",
+      "excerpt": "У каждого ответа нейросети DeepSeek уже есть ценник. Следующим шагом компания собирается превратить этот счётчик в настоящую кассу. 21 декабря китайское издание LatePost сообщило, что DeepSeek готовит платный режим для своего сайта и приложения..."
+    },
+    {
       "key": "dzen:6b2a2018df70010ccade711c",
       "dzen_id": "6b2a2018df70010ccade711c",
       "title": "Google согласилась заплатить $1 млрд за Gemini, который родители не могли полностью отключить",
@@ -7374,6 +7385,6 @@
       "excerpt": "GitHub объявил о полноценном запуске AI Scan — инструмента, который проверяет изменения программного кода на потенциальные уязвимости. В отличие от традиционного анализатора CodeQL, новая система охватывает дополнительные языки и технологии, включая PHP, Bash, Terraform и Dockerfile. Когда разработчик предлагает изменения в проекте, AI Scan может автоматически проверить их, объяснить обнаруженную проблему и предложит"
     }
   ],
-  "updated_at_utc": "2026-12-23T08:17:59+00:00",
+  "updated_at_utc": "2026-12-23T16:17:57+00:00",
   "legacy_seen_ids_count": 714
 }

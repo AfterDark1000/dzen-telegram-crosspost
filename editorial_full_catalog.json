@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b2b71ebdf70010ccae75c2b",
+      "title": "DeepSeek станет платным",
+      "dzen_url": "https://dzen.ru/a/aytx699wAQzK51wr",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-23T15:53:58+00:00",
+      "excerpt": "У каждого ответа нейросети DeepSeek уже есть ценник. Следующим шагом компания собирается превратить этот счётчик в настоящую кассу. 21 декабря китайское издание LatePost сообщило, что DeepSeek готовит платный режим для своего сайта и приложения..."
+    },
+    {
       "dzen_id": "6b2a58d315365648fa1b62de",
       "title": "Пока пользователи ChatGPT отменяют подписки, Claude удвоила лимиты",
       "dzen_url": "https://dzen.ru/a/aypY0xU2Vkj6G2Le",
@@ -7771,11 +7782,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 715,
-    "fully_titled_from_archived_public_feed": 660,
+    "total_cataloged_editorial_publications": 716,
+    "fully_titled_from_archived_public_feed": 661,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-23",
-  "coverage": "715 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "716 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
