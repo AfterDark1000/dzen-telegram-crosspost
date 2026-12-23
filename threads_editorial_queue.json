@@ -4748,8 +4748,11 @@
       "id": "opencode-clickfix-fake-captcha-20261208",
       "dzen_title": "Мошенники спрятали ИИ-программиста за проверкой «Я не робот»",
       "threads_text": "«Я не РОБОТ», нажал человек. Через поддельную капчу на компьютере оказался РОБОТ-программист.\n\nMicrosoft нашла кампанию, где легальный OpenCode выполнял чужие задания на заражённых компьютерах. Если капча просит выполнять команды в Windows, закрывайте вкладку.\n\nКапча приняла на работу не того.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2a03cc216947666599cc83",
+      "dzen_url": "https://dzen.ru/a/ayoDzCFpR2ZlmcyD",
+      "threads_post_id": "18007882548035538"
     },
     {
       "id": "openface-torrent-ai-archive-20261211",
