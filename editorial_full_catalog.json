@@ -32,6 +32,17 @@
       "excerpt": "На праздники Anthropic увеличила лимиты до двух раз. А китайская Moonshot AI назвала цену, при которой миллион входных токенов будет стоить всего 30 центов. 21 декабря Anthropic выпустила Claude Opus 5.6 и Claude Sonnet 5.6. Младшую Sonnet поставили по умолчанию на бесплатном тарифе. Обе версии подтянули программирование, анализ документов и работу с изображениями. Старшая Opus стала лучше строить трёхмерные объекты,"
     },
     {
+      "dzen_id": "6b2a03cc216947666599cc83",
+      "title": "Мошенники спрятали ИИ-программиста за проверкой «Я не робот»",
+      "dzen_url": "https://dzen.ru/a/ayoDzCFpR2ZlmcyD",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-23T04:01:57+00:00",
+      "excerpt": "На заражённых компьютерах с Windows нашли обычный ИИ-инструмент для работы с кодом. Задания ему давали мошенники. Кампания была нацелена на людей, которые интересуются ценами на криптовалюту. У посетителя сайта появлялась поддельная капча. В какой-то момент «проверка» предлагала выполнить действие за пределами браузера. На этом и строится ClickFix: человек сам запускает то, чего сайт не может запустить без его участи"
+    },
+    {
       "dzen_id": "6b29e4a515365648fa186925",
       "title": "Врачи с ИИ стали точнее распознавать редкие болезни. Что случилось, когда они ошибались?",
       "dzen_url": "https://dzen.ru/a/aynkpRU2Vkj6GGkl",
@@ -7749,11 +7760,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 713,
-    "fully_titled_from_archived_public_feed": 658,
+    "total_cataloged_editorial_publications": 714,
+    "fully_titled_from_archived_public_feed": 659,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-22",
-  "coverage": "713 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-23",
+  "coverage": "714 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
