@@ -1784,8 +1784,11 @@
       "id": "deepseek-paid-chat-token-billing-20261221",
       "dzen_title": "DeepSeek станет платным",
       "threads_text": "DEEPSEEK готовит ПЛАТНЫЙ чат. Вечеринка с бесплатной нейросетью заканчивается?\n\nПо данным LatePost, бесплатный лимит останется. Когда запас исчерпан, можно будет включить оплату по токенам. Чат уже показывает стоимость каждого ответа по ценам API. При этом даже размышления нейросети входят в расход.\n\nКит таки нашёл кнопку «Оплатить».",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2b71ebdf70010ccae75c2b",
+      "dzen_url": "https://dzen.ru/a/aytx699wAQzK51wr",
+      "threads_post_id": "18121249745078942"
     },
     {
       "id": "deepshard-truffle-home-ai-computer-20261130",
