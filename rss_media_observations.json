@@ -618,6 +618,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/google-gemini-ftc-child-privacy-20261216/cover.jpg",
+      "sha256": "08461900d846cb8ad5defad887792e5dc33422f07caddd2abbd6749e651f4550",
+      "confirmed_at_utc": "2026-12-23T13:52:49Z",
+      "publication_url": "https://dzen.ru/a/ayogGN9wAQzK3nEc",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2a2018df70010ccade711c_6b2a20199d327f0eb04c0b78/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/google-gemini-school-parents-lawsuit-20261201/cover.jpg",
       "sha256": "13e9c28d0fd8451937ebe250fac3562b8e2a04cdaf3965f461c8f69a21b418be",
       "confirmed_at_utc": "2026-12-10T03:03:34Z",
@@ -1071,6 +1079,14 @@
       "confirmed_at_utc": "2026-12-17T22:08:29Z",
       "publication_url": "https://dzen.ru/a/ayKdg8d-fTJLO4sg",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b229d83c77e7d324b3b8b20_6b229d83eba75d30aa75aa0d/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/opencode-clickfix-fake-captcha-20261208/cover.jpg",
+      "sha256": "703487ac3045f0294fa1e93fb91138f36cc73cdf299694524cd49d95592a5d89",
+      "confirmed_at_utc": "2026-12-23T13:52:49Z",
+      "publication_url": "https://dzen.ru/a/ayoDzCFpR2ZlmcyD",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2a03cc216947666599cc83_6b2a03cc20b7d6526f7d4892/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
