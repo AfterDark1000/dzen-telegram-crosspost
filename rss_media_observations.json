@@ -474,6 +474,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/deepseek-paid-chat-token-billing-20261221/cover.jpg",
+      "sha256": "4c3aa036f6c5ef08d5d5bc44d7da86bcbfedd97d125cbcbf18fffa0b5d4b2df6",
+      "confirmed_at_utc": "2026-12-23T23:00:25Z",
+      "publication_url": "https://dzen.ru/a/aytx699wAQzK51wr",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2b71ebdf70010ccae75c2b_6b2b71ec9d327f0eb04c5332/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/deepshard-truffle-home-ai-computer-20261130/cover.jpg",
       "sha256": "bd411741925a2e236355c4e17a2f94359b14a20c903f0c8aab9ad889d5667381",
       "confirmed_at_utc": "2026-12-07T08:13:24Z",
