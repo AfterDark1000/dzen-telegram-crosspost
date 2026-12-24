@@ -4774,6 +4774,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "ai-models-day-20261224",
+      "dzen_title": "Нейросети дня, 21–23 декабря: ИИ на 780 ГБ, виртуальные миры на заказ и ещё шесть новинок",
+      "x_text": "Нейросети дня: @Zai_org открыла GLM-5.4 (780 ГБ), @NVIDIAAI выпустила Dory2.0 4B с четырьмя проходами, @OpenAI представила GPT-6.2 Cyber. Tencent показала редактируемые 3D-миры Hy World 3. Ещё четыре новинки в выпуске.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
