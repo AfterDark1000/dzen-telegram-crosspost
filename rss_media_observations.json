@@ -1202,6 +1202,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/sakana-autosim-physical-simulators-20261209/cover.jpg",
+      "sha256": "b9f65ad0b8378cd7752e90274fcf8857500ceb90633189fba686f0c16def0663",
+      "confirmed_at_utc": "2026-12-24T13:55:08Z",
+      "publication_url": "https://dzen.ru/a/ayql999wAQzK4ic9",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2aa5f7df70010ccae2273d_6b2aa5f720b7d6526f7d7958/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/sam-altman-singularity-ai-limits-20261206/cover.jpg",
       "sha256": "c8dc184d337ca212c9553f8753f15b4b6369a19759c5283c5425018a10d5f2c1",
       "confirmed_at_utc": "2026-12-10T03:03:34Z",
@@ -1370,6 +1378,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/us-four-states-high-risk-ai-lawsuit-20261216/cover.jpg",
+      "sha256": "142411ac843c88c600f31a5da5c64c9d25d6d48bc67ea8a78df479bd1e46fcb3",
+      "confirmed_at_utc": "2026-12-24T13:55:08Z",
+      "publication_url": "https://dzen.ru/a/ayqGGhU2Vkj6HK43",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2a861a15365648fa1cae37_6b2a861a670c6f3420ccc31b/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/vibeos-claude-four-days-20261204/cover.jpg",
       "sha256": "992a141453c9d449085d79f99e0a668d9e67ca46f5ca419f139045140ea12e88",
       "confirmed_at_utc": "2026-12-11T15:11:30Z",
@@ -1391,6 +1407,14 @@
       "confirmed_at_utc": "2026-12-10T03:03:34Z",
       "publication_url": "https://dzen.ru/a/axieV9pA9EOJ3Q6m",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b189e57da40f44389dd0ea6_6b189e5720b7d6526f7a5d97/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/yandex-alice-ai-smart-home-diagnostics-20261217/cover.jpg",
+      "sha256": "548ea93cb5f52ef16a1987e6322fd502a4f60bc47af6b39aa680b81e4c8ceaa9",
+      "confirmed_at_utc": "2026-12-24T13:55:08Z",
+      "publication_url": "https://dzen.ru/a/aysdq8-rWCRYxR4A",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2b1dabcfab582458c51e00_6b2b1dabd48ca10b64a781bb/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
