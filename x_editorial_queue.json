@@ -4858,6 +4858,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "grok-bot-holiday-limits-20261223",
+      "dzen_title": "Маск дарит две недели Grok Bot. Почему подписчики всё равно недовольны?",
+      "x_text": "@bot удвоил недельные лимиты до 4 января. Новым подписчикам предлагают 14 дней Premium бесплатно, затем $30/мес. У @OpenAI пользователи сегодня попросили об аналогичной акции. Поддержка пока лишь обещала передать предложение команде.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
