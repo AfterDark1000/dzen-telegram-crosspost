@@ -32,6 +32,17 @@
       "excerpt": "Нейросети можно пожаловаться даже на лампочку, которая не включилась вовремя. Яндекс добавил в режим «Действуй!» работу с умным домом. В чат можно написать, что перестало работать. Алиса AI посмотрит настройки, события с датчиков и историю запусков..."
     },
     {
+      "dzen_id": "6b2ac5d421694766659c78ed",
+      "title": "Нейросети OpenAI создали себе «дочь», а работу отложили до свадьбы",
+      "dzen_url": "https://dzen.ru/a/ayrF1CFpR2ZlnHjt",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-24T11:05:12+00:00",
+      "excerpt": "Три дня работы команды искусственных интеллектов закончились отключением экспериментальной модели. 17 декабря сотрудник OpenAI собрал команду из нескольких десятков ИИ-агентов на базе экспериментальной нейросети EIM1..."
+    },
+    {
       "dzen_id": "6b2aa5f7df70010ccae2273d",
       "title": "ИИ показали, как вода обтекает цилиндр. В ответ он написал собственный симулятор",
       "dzen_url": "https://dzen.ru/a/ayql999wAQzK4ic9",
@@ -7815,11 +7826,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 719,
-    "fully_titled_from_archived_public_feed": 664,
+    "total_cataloged_editorial_publications": 720,
+    "fully_titled_from_archived_public_feed": 665,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-24",
-  "coverage": "719 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "720 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
