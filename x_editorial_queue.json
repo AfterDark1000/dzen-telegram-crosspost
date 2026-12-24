@@ -4782,6 +4782,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "mistral-vibe-max-weekly-limits-20261223",
+      "dzen_title": "Mistral запустила подписку за $75. Даже на ней есть недельный лимит",
+      "x_text": "@MistralAI предложила Vibe Max за $74,99 в месяц (Pro — $14,99). В 5 раз больше использования Vibe и отдельной квоты API. Недельный лимит действует на обоих тарифах. После его исчерпания можно продолжить работу за платные кредиты.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
