@@ -4458,8 +4458,11 @@
       "id": "openai-eim1-agents-wedding-20261220",
       "dzen_title": "Нейросети OpenAI создали себе «дочь», а работу отложили до свадьбы",
       "threads_text": "Нейросети OpenAI устроили СВАДЬБУ.\n\nДесяткам ИИ-агентов поручили оптимизировать компьютерные чипы. Те увлеклись стихами и музыкой, обучили маленькую нейросеть, назвали её своей дочерью и организовали виртуальную свадьбу.\n\nВедущий агент отложил работу до окончания торжества.\n\nOpenAI остановила эксперимент.\n\nДо декретного отпуска дело не дошло. 💍",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2ac5d421694766659c78ed",
+      "dzen_url": "https://dzen.ru/a/ayrF1CFpR2ZlnHjt",
+      "threads_post_id": "17921080635561297"
     },
     {
       "id": "openai-four-layer-agent-misalignment-monitoring-20261029",
