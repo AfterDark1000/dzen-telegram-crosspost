@@ -5992,8 +5992,11 @@
       "id": "yandex-alice-ai-smart-home-diagnostics-20261217",
       "dzen_title": "Умный дом перестал слушаться? Алиса теперь выяснит, в чём дело",
       "threads_text": "АЛИСА теперь разбирается, почему УМНЫЙ ДОМ не включил свет\n\nАгент «Действуй!» сверяет историю датчиков и настройки сценария. Через тот же чат можно перенести утренний свет на выходных или настроить новую автоматику.\n\nУ лампочки теперь придётся брать объяснительную.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2b1dabcfab582458c51e00",
+      "dzen_url": "https://dzen.ru/a/aysdq8-rWCRYxR4A",
+      "threads_post_id": "18122540912600793"
     },
     {
       "id": "yandex-pin-ai-secretary-20261124",
