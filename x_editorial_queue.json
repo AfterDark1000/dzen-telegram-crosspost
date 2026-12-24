@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1798071474
+    "verified_at": 1798114684
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -4127,8 +4127,12 @@
       "id": "shakespeare-ai-court-debt-20261216",
       "dzen_title": "На Шекспира подали в суд из-за 40 фунтов. Иск 1593 года нашла нейросеть",
       "x_text": "ИИ помог найти иск 1593 года к Шекспиру на 40 фунтов. Вместе с ним в суд вызвали Ричарда Бёрбеджа, будущего исполнителя роли Гамлета. Обычный поиск по Shakespeare выдавал дела отца драматурга.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b26327c21694766658e7a52",
+      "dzen_url": "https://dzen.ru/a/ayYyfCFpR2ZljnpS",
+      "buffer_post_id": "6b2d0d8519ced2050ab35de6",
+      "with_image": false
     },
     {
       "id": "shruti-22-indian-languages-offline-asr-20261108",
