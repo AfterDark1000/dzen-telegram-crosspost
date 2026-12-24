@@ -4790,6 +4790,14 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "openai-chatgpt-codex-sound-generation-20261223",
+      "dzen_title": "ChatGPT научился озвучивать фильмы и игры. Музыканты уже просят вернуть старые возможности",
+      "x_text": "@OpenAIDevs добавила генерацию звука в ChatGPT и Codex: стереоэффекты, фоновую музыку и речь для видео и игр. В тесте девять звуков попали в заданное время с погрешностью менее 0,2 с. Пользователи Codex уже жалуются на отказ создавать MIDI.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
