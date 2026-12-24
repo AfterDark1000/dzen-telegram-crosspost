@@ -4866,6 +4866,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "amazon-artificial-altman-film-20261224",
+      "dzen_title": "Amazon сняла фильм про Сэма Альтмана за $45 млн. А потом отказалась его выпускать",
+      "x_text": "Amazon отказалась выпускать $45-миллионный фильм Artificial про Сэма Альтмана после просмотра главы компании, сообщает WSJ. У Amazon и @OpenAI уже было крупное партнёрство. Картину с Эндрю Гарфилдом и Юрой Борисовым выпускает @neonrated.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
