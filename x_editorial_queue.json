@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1798028274
+    "verified_at": 1798071474
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -4235,8 +4235,12 @@
       "id": "superheat-i2c-rtx4090-water-heater-20261215",
       "dzen_title": "Американцы придумали, как греть воду двумя RTX 4090 и получать за это деньги",
       "x_text": "Стартап @superheat_xyz встроил две RTX 4090 в прототип водонагревателя. Тепло от работы ИИ нагревает 189 литров воды до 60 °C. Подписка стоит $799 в месяц, до $600 рассчитывают вернуть за счёт аренды вычислительных мощностей.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b25d726cfab582458b59b43",
+      "dzen_url": "https://dzen.ru/a/ayXXJs-rWCRYtZtD",
+      "buffer_post_id": "6b2c64b9f4651c6202c3aafe",
+      "with_image": true
     },
     {
       "id": "tacit-silent-speech-headphones-20261201",
