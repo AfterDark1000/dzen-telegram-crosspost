@@ -4818,6 +4818,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "grammarly-expert-review-settlement-20261222",
+      "dzen_title": "Нейросеть устроила Стивена Кинга на работу без его согласия",
+      "x_text": "Владелец @Grammarly согласился на мировое соглашение до $3,5 млн из-за Expert Review: сервис оформлял ИИ-советы именами реальных авторов и экспертов. За семь месяцев — около 802 тыс. проверок. Требуется одобрение суда.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
