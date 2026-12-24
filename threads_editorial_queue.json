@@ -5134,8 +5134,11 @@
       "id": "sakana-autosim-physical-simulators-20261209",
       "dzen_title": "ИИ показали, как вода обтекает цилиндр. В ответ он написал собственный симулятор",
       "threads_text": "ИИ показали ПОТОК воды. Он написал программу, которая воспроизвела вихри за цилиндром. А в двух других проверках по баллам никто не обошёл неподвижный кадр с ПОТОКОМ воды.\n\nСтоп-кадр опять ничего не сделал и прошёл тест.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2aa5f7df70010ccae2273d",
+      "dzen_url": "https://dzen.ru/a/ayql999wAQzK4ic9",
+      "threads_post_id": "18150065074514381"
     },
     {
       "id": "salesforce-sfr-autord-ai-model-improvement-20261111",
