@@ -4766,6 +4766,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "arcay-ai-game-tournament-20261218",
+      "dzen_title": "Шесть нейросетей создали 36 игр. В одну из них геймер залип на 10 часов",
+      "x_text": "Турнир Arcay: 6 моделей @AnthropicAI, @OpenAI и @GoogleDeepMind создали 36 браузерных игр. Fable 5.2 победила с 25 ч 18 мин активной игры. Один геймер провёл в её Shardfall 10 ч 33 мин. GPT-6.2 Sol выиграла в жанре Tower Defense.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
