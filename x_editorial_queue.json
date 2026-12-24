@@ -4826,6 +4826,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "us-ai-chip-export-tracking-20261221",
+      "dzen_title": "США хотят следить за ИИ-чипами по всему миру. Даже после их продажи",
+      "x_text": "Конгресс США одобрил S. 6088: проверка местоположения экспортированных ИИ-чипов, контроль удалённой аренды GPU и ужесточение лицензирования. @nvidia уже анонсировала расширение Fleet Intelligence. Законопроект ждёт решения Трампа.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
