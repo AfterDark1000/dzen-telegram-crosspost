@@ -4850,6 +4850,14 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "newsweek-openai-publisher-class-action-20261217",
+      "dzen_title": "Газеты и журналы хотят выставить OpenAI общий счёт за обучение ChatGPT",
+      "x_text": "@Newsweek подал предложенный коллективный иск к @OpenAI от имени издателей, не лицензировавших контент. Требует компенсацию до $150 тыс. за произведение при доказанном умышленном нарушении. Суду ещё предстоит решить вопрос о статусе группы.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
