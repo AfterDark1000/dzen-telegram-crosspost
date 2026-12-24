@@ -4874,6 +4874,14 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "china-ai-dismissal-beijing-court-20261222",
+      "dzen_title": "В Китае сотрудницу уволили из-за ИИ, но в суде выяснилось, кто на самом деле выполнял её работу",
+      "x_text": "В Китае компания закрыла проектную команду, сославшись на переход к ИИ. Сотрудница оспорила увольнение: суд установил, что её работу передали коллегам, и обязал продолжить трудовой договор.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
