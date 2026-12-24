@@ -4734,6 +4734,14 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "openai-agent-fleet-safety-pause-20261222",
+      "dzen_title": "10 тысяч ИИ-агентов решили задачу тысячелетия",
+      "x_text": "OpenAI собрала 10 тысяч ИИ-агентов. Они за 88 часов нашли доказательство для проблемы Навье — Стокса. Эксперименты с командами пришлось остановить почти на шесть недель: требовались новые меры безопасности. Первоначально разрешили лишь 64 агента.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
