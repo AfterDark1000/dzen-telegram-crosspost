@@ -4758,6 +4758,14 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "claude-axion-dark-matter-detector-20261222",
+      "dzen_title": "Физик подключил Claude к поискам тёмной материи. На третий день закончились лимиты",
+      "x_text": "Физики @BerkeleyPhysics с помощью @ClaudeAI разработали программу для проектирования детектора аксионов. По расчётам, новый вариант стоит вдвое дешевле прежнего проекта. Уменьшенный детектор строят, первые измерения — в начале 2027 года. @AnthropicAI",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
