@@ -263,8 +263,11 @@
       "id": "ai-models-day-20261224",
       "dzen_title": "Нейросети дня, 21–23 декабря: ИИ на 780 ГБ, виртуальные миры на заказ и ещё шесть новинок",
       "threads_text": "НЕЙРОСЕТИ ДНЯ: одна модель весит 780 ГБ, другая думает в четыре прохода.\n\nZ.ai открыла GLM-5.4, NVIDIA выпустила Dory2.0 на 4 млрд параметров, Tencent показала редактируемые 3D-миры. Ещё пять НОВЫХ НЕЙРОСЕТЕЙ: от GPT-6.2 Cyber до говорящей ZONOS3-Small.\n\nЖёсткий диск уже начал тяжело дышать.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2d4c022169476665a51755",
+      "dzen_url": "https://dzen.ru/a/ay1MAiFpR2ZlpRdV",
+      "threads_post_id": "18505146115111099"
     },
     {
       "id": "ai-models-of-day-20261201-03",
