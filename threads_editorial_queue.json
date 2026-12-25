@@ -536,8 +536,11 @@
       "id": "amd-deepseek-v41-flash-local-pc-20261218",
       "dzen_title": "AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты",
       "threads_text": "Один ПК запустил DEEPSEEK на 763 млрд параметров\n\nAMD получила до 32 токенов в секунду на машине со 192 ГБ общей памяти. Часть модели сжали, а огромную таблицу вынесли на SSD. Отдельной видеокарты в тесте не было.\n\nУ DeepSeek теперь свой ящик в столе.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2ae50815365648fa1f3952",
+      "dzen_url": "https://dzen.ru/a/ayrlCBU2Vkj6HzlS",
+      "threads_post_id": "18170470093492963"
     },
     {
       "id": "amd-moat-cuda-rocm-ai-agents-20261211",
