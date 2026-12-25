@@ -4594,8 +4594,11 @@
       "id": "openai-gpt-ada-voyager-20261221",
       "dzen_title": "70 ИИ-агентов за два дня написали движок JavaScript. OpenAI представила GPT-Ada",
       "threads_text": "70 ИИ-АГЕНТОВ написали движок JavaScript за ДВОЕ СУТОК\n\nНовая GPT-Ada от OpenAI работала командой агентов, пока инженер отправил 88 сообщений. Движок прошёл больше 98% выбранных тестов. Ещё модель спроектировала процессор, помогла создать две игры и решила 25 из 68 задач Эрдёша.\n\nGPT-Ada открыли только партнёрам Voyager. Вот это я понимаю: закрытая бета.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2b55a0df70010ccae6a2ec",
+      "dzen_url": "https://dzen.ru/a/aytVoN9wAQzK5qLs",
+      "threads_post_id": "18141558397639074"
     },
     {
       "id": "openai-gpt-hidden-reasoning-defense-20261120",
