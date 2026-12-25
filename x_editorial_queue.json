@@ -513,8 +513,12 @@
       "id": "amd-moat-cuda-rocm-ai-agents-20261211",
       "dzen_title": "ИИ перенёс 127 проектов с CUDA на видеокарты AMD. Среди них есть даже проекты NVIDIA",
       "x_text": "ИИ-агенты AMD перенесли 127 проектов с CUDA на свои видеокарты. Из 119 предложенных правок приняли 38, в том числе поддержку Radeon в рендерере Barney от NVIDIA.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b296cfbcfab582458bfb15f",
+      "dzen_url": "https://dzen.ru/a/ayls-8-rWCRYv7Ff",
+      "buffer_post_id": "6b2db6432b0a8710749b41a7",
+      "with_image": true
     },
     {
       "id": "andon-labs-ai-business-mmm-bench-20261205",
