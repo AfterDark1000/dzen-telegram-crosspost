@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1798114684
+    "verified_at": 1798201098
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -4004,8 +4004,12 @@
       "id": "radar-rare-disease-doctor-trial-20261209",
       "dzen_title": "Врачи с ИИ стали точнее распознавать редкие болезни. Что случилось, когда они ошибались?",
       "x_text": "В тесте на редких болезнях врачи с RaDaR набрали 49,4% верных или близких ответов против 28% с поиском. Но среди ошибок с ИИ высокую уверенность ставили в 66% случаев, а без него в 27%.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b29e4a515365648fa186925",
+      "dzen_url": "https://dzen.ru/a/aynkpRU2Vkj6GGkl",
+      "buffer_post_id": "6b2e5f0f9150bd720a3b7262",
+      "with_image": false
     },
     {
       "id": "railway-primcloud-ai-agents-20261103",
