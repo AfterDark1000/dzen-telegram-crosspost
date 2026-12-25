@@ -6123,8 +6123,11 @@
       "id": "wikitv-wikipedia-live-shows-20261216",
       "dzen_title": "Википедию превратили в телевизор. Нейросети снимают шоу по любой статье",
       "threads_text": "ВИКИПЕДИЮ превратили в ТЕЛЕВИЗОР\n\nWikiTV снимает передачи по статьям энциклопедии. Первые кадры через 15 секунд, дальше ИИ снимает прямо во время просмотра. На выбор 22 жанра, от документалки до ужастика. DeepSeek пишет сценарий, Pika генерирует видео со звуком.\n\nТеперь даже статья про садового гнома достойна собственного сериала.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2ddc242169476665a70dac",
+      "dzen_url": "https://dzen.ru/a/ay3cJCFpR2Zlpw2s",
+      "threads_post_id": "18482838943136691"
     },
     {
       "id": "will-wright-mymems-ai-memory-game-20261118",
