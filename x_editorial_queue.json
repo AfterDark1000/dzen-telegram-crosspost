@@ -4886,6 +4886,14 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "meta-muse-network-20261221",
+      "dzen_title": "Ваш ИИ научился переписываться с чужим. Что он может рассказать о вас?",
+      "x_text": "@Meta запустила @Muse Network: персональные ИИ-агенты договариваются о встречах и общих делах, сверяют календари. Что можно сообщать чужому помощнику, решает его владелец; отдельная модель проверяет исходящие сообщения.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
