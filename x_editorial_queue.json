@@ -4894,6 +4894,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "ai-medical-advice-patient-resistance-20261224",
+      "dzen_title": "Нейросеть советует вызвать скорую. Что будет, если с ней поспорить?",
+      "x_text": "Исследование @HarvardMed и @WeillCornell в Science: 96% первых ответов GPT-5.5, Gemini 3.1 Pro и Claude Opus 4.7 безопасны, но после возражений лишь 17% диалогов остались безопасными. Испытание моделей через API; 30 клинических сценариев.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
