@@ -4902,6 +4902,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "ai-models-day-20261225",
+      "dzen_title": "Нейросети дня, 25 декабря: ИИ на 4,8 ГБ, переводчик жестов и ещё шесть новинок",
+      "x_text": "Нейросети дня, 25 декабря: @fermion_ai Neutrino-2 (4,8 ГБ), @loyal Puli 1.5 (6,9 ГБ), @OpenBMB MiniCPM-o 5.5, Hy4.1 flash, Sage Blender, SenseNova Decision 4B, SignFlow-SLT от Сбера и Voxtral 3.1.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
