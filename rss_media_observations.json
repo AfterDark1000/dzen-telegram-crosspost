@@ -106,6 +106,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ai-models-day-20261225/cover.jpg",
+      "sha256": "6bc04a85444149c701070b77139baec5c3ce34a4a28e02bdfa3cd066274648cd",
+      "confirmed_at_utc": "2026-12-25T22:57:12Z",
+      "publication_url": "https://dzen.ru/a/ay5JON9wAQzK-qCP",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2e4938df70010ccafaa08f_6b2e4938670c6f3420cd7c89/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-models-of-day-20261201-03/cover.jpg",
       "sha256": "36734383cd5f15b3369005678a3006fea3a11a9d15f54970c8ca8e41f9c30f4b",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -239,6 +247,14 @@
       "confirmed_at_utc": "2026-12-22T23:08:28Z",
       "publication_url": "https://dzen.ru/a/aypY0xU2Vkj6G2Le",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2a58d315365648fa1b62de_6b2a58d39450671536b774c7/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/anthropic-claude-opus-pretraining-restrictions-20261218/cover.jpg",
+      "sha256": "50cbd5dc9c53388f97326a54fc4ad861f72e001f43b998f6461c35f73a13712d",
+      "confirmed_at_utc": "2026-12-25T22:57:12Z",
+      "publication_url": "https://dzen.ru/a/ays5oRU2Vkj6IWhJ",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2b39a115365648fa216849_6b2b39a29450671536b79b32/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -722,6 +738,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/grok-bot-holiday-limits-20261223/cover.jpg",
+      "sha256": "e7d772bfff17466725f05130e0f0cbffc0369350cd021a76d0291d637a7e0f8a",
+      "confirmed_at_utc": "2026-12-25T22:57:12Z",
+      "publication_url": "https://dzen.ru/a/ay4qDRU2Vkj6NgJm",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2e2a0d15365648fa360266_6b2e2a0da0e9c15ea277e2db/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/gtx-1080-ti-local-ai-benchmark-20261205/cover.jpg",
       "sha256": "e287fe39485a84095959d55e3e34e7cddff8e64cccba89d3ffca315ba77179d4",
       "confirmed_at_utc": "2026-12-15T13:58:03Z",
@@ -887,6 +911,14 @@
       "confirmed_at_utc": "2026-12-18T22:00:33Z",
       "publication_url": "https://dzen.ru/a/ayQqTcd-fTJLRXKu",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b242a4dc77e7d324b4572ae_6b242a4d670c6f3420cbc0bf/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/meta-muse-interests-ad-targeting-20261218/cover.jpg",
+      "sha256": "2c941c5e6a7c83bf3bfce4a2120446fb9c3c235fd41dd2a57e2e3ec480f63390",
+      "confirmed_at_utc": "2026-12-25T22:57:12Z",
+      "publication_url": "https://dzen.ru/a/ay2jy99wAQzK9kv8",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2da3cbdf70010ccaf64bfc_6b2da3cb87851a5c7de7b46e/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -1431,6 +1463,14 @@
       "confirmed_at_utc": "2026-12-20T17:26:06Z",
       "publication_url": "https://dzen.ru/a/ayVf6N9wAQzKwnVh",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b255fe8df70010ccac27561_6b255fe8a0e9c15ea2766bc3/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/wikitv-wikipedia-live-shows-20261216/cover.jpg",
+      "sha256": "652f831f0a2477821cfc5056b4f001bf1ce2b30691704fcb4a9e53c24de040e8",
+      "confirmed_at_utc": "2026-12-25T22:57:12Z",
+      "publication_url": "https://dzen.ru/a/ay3cJCFpR2Zlpw2s",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2ddc242169476665a70dac_6b2ddc2420b7d6526f7e165b/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
