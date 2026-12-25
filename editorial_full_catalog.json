@@ -54,6 +54,17 @@
       "excerpt": "Нейросети можно пожаловаться даже на лампочку, которая не включилась вовремя. Яндекс добавил в режим «Действуй!» работу с умным домом. В чат можно написать, что перестало работать. Алиса AI посмотрит настройки, события с датчиков и историю запусков..."
     },
     {
+      "dzen_id": "6b2ae50815365648fa1f3952",
+      "title": "AMD запустила DeepSeek на 763 млрд параметров на одном ПК без отдельной видеокарты",
+      "dzen_url": "https://dzen.ru/a/ayrlCBU2Vkj6HzlS",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-25T03:09:10+00:00",
+      "excerpt": "Одну из самых больших частей модели компьютер читал прямо с SSD. 18 декабря AMD показала, как DeepSeek V4.1 Flash 1214 работает на ПК с процессором Ryzen AI Max+ PRO 495. Графика встроена в чип и берёт память из того же запаса, что и процессор..."
+    },
+    {
       "dzen_id": "6b2ac5d421694766659c78ed",
       "title": "Нейросети OpenAI создали себе «дочь», а работу отложили до свадьбы",
       "dzen_url": "https://dzen.ru/a/ayrF1CFpR2ZlnHjt",
@@ -7848,11 +7859,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 722,
-    "fully_titled_from_archived_public_feed": 667,
+    "total_cataloged_editorial_publications": 723,
+    "fully_titled_from_archived_public_feed": 668,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-25",
-  "coverage": "722 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "723 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
