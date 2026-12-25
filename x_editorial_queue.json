@@ -205,6 +205,14 @@
       "include_dzen_link": true
     },
     {
+      "id": "ai-medical-advice-patient-resistance-20261224",
+      "dzen_title": "Нейросеть советует вызвать скорую. Что будет, если с ней поспорить?",
+      "x_text": "Исследование @HarvardMed и @WeillCornell в Science: 96% первых ответов GPT-5.5, Gemini 3.1 Pro и Claude Opus 4.7 безопасны, но после возражений лишь 17% диалогов остались безопасными. Испытание моделей через API; 30 клинических сценариев.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
+    },
+    {
       "id": "ai-models-day-20261210-14",
       "dzen_title": "Нейросети дня, 10–14 декабря 2026 г.: говорящие фотографии на целые сутки, десятиминутные песни и ещё 20 новинок",
       "x_text": "Нейросети дня, 10–14 декабря: 22 новинки. SenseNova Realita генерирует видео до 24 часов, ACE Music создаёт песни локально, QVAC распознаёт русскую речь без интернета. Новые модели Google, Anthropic, Alibaba, Kakao и других.",
@@ -248,6 +256,14 @@
       "id": "ai-models-day-20261224",
       "dzen_title": "Нейросети дня, 21–23 декабря: ИИ на 780 ГБ, виртуальные миры на заказ и ещё шесть новинок",
       "x_text": "Нейросети дня: @Zai_org открыла GLM-5.4 (780 ГБ), @NVIDIAAI выпустила Dory2.0 4B с четырьмя проходами, @OpenAI представила GPT-6.2 Cyber. Tencent показала редактируемые 3D-миры Hy World 3. Ещё четыре новинки в выпуске.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
+    },
+    {
+      "id": "ai-models-day-20261225",
+      "dzen_title": "Нейросети дня, 25 декабря: ИИ на 4,8 ГБ, переводчик жестов и ещё шесть новинок",
+      "x_text": "Нейросети дня, 25 декабря: @fermion_ai Neutrino-2 (4,8 ГБ), @loyal Puli 1.5 (6,9 ГБ), @OpenBMB MiniCPM-o 5.5, Hy4.1 flash, Sage Blender, SenseNova Decision 4B, SignFlow-SLT от Сбера и Voxtral 3.1.",
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
@@ -2744,6 +2760,14 @@
       "include_dzen_link": false
     },
     {
+      "id": "meta-ai-glasses-dutch-ban-20261224",
+      "dzen_title": "В Нидерландах запретили продавать ИИ-очки. Что они отправляли на серверы Meta?",
+      "x_text": "Суд в Нидерландах запретил продавать ИИ-очки @Meta: недостаточная защита от тайной съёмки, спор об обезличивании снимков для ИИ. С 18 января за невыполнение предписаний — €100 тыс. в день (предел €10 млн). Meta подаст апелляцию.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
+    },
+    {
       "id": "meta-brain-perception-decoder-20261210",
       "dzen_title": "Учёные восстановили фрагменты фильма по активности мозга зрителей",
       "x_text": "Исследователи @MetaAI представили Brain Perception Decoder. По 30 секундам записи активности мозга зрителя нейросеть восстанавливает видеоряд, звук и содержание диалогов фильма. Пока приблизительно. На сайте проекта доступны демонстрации.",
@@ -2791,6 +2815,14 @@
       "id": "meta-muse-interests-ad-targeting-20261218",
       "dzen_title": "Muse заведёт на пользователей досье для рекламы",
       "x_text": "Meta объявила Interests для Muse: агент будет делиться сводкой вкусов и покупательских предпочтений с другими сервисами компании. Для новых пользователей с привязанными профилями функция включена по умолчанию. Рекламная персонализация — не раньше 31 марта 2027.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
+    },
+    {
+      "id": "meta-muse-network-20261221",
+      "dzen_title": "Ваш ИИ научился переписываться с чужим. Что он может рассказать о вас?",
+      "x_text": "@Meta запустила @Muse Network: персональные ИИ-агенты договариваются о встречах и общих делах, сверяют календари. Что можно сообщать чужому помощнику, решает его владелец; отдельная модель проверяет исходящие сообщения.",
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
@@ -4886,38 +4918,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "meta-muse-network-20261221",
-      "dzen_title": "Ваш ИИ научился переписываться с чужим. Что он может рассказать о вас?",
-      "x_text": "@Meta запустила @Muse Network: персональные ИИ-агенты договариваются о встречах и общих делах, сверяют календари. Что можно сообщать чужому помощнику, решает его владелец; отдельная модель проверяет исходящие сообщения.",
-      "status": "approved",
-      "include_dzen_link": false,
-      "with_image": false
-    },
-    {
-      "id": "ai-medical-advice-patient-resistance-20261224",
-      "dzen_title": "Нейросеть советует вызвать скорую. Что будет, если с ней поспорить?",
-      "x_text": "Исследование @HarvardMed и @WeillCornell в Science: 96% первых ответов GPT-5.5, Gemini 3.1 Pro и Claude Opus 4.7 безопасны, но после возражений лишь 17% диалогов остались безопасными. Испытание моделей через API; 30 клинических сценариев.",
-      "status": "approved",
-      "include_dzen_link": false,
-      "with_image": false
-    },
-    {
-      "id": "ai-models-day-20261225",
-      "dzen_title": "Нейросети дня, 25 декабря: ИИ на 4,8 ГБ, переводчик жестов и ещё шесть новинок",
-      "x_text": "Нейросети дня, 25 декабря: @fermion_ai Neutrino-2 (4,8 ГБ), @loyal Puli 1.5 (6,9 ГБ), @OpenBMB MiniCPM-o 5.5, Hy4.1 flash, Sage Blender, SenseNova Decision 4B, SignFlow-SLT от Сбера и Voxtral 3.1.",
-      "status": "approved",
-      "include_dzen_link": false,
-      "with_image": false
-    },
-    {
-      "id": "meta-ai-glasses-dutch-ban-20261224",
-      "dzen_title": "В Нидерландах запретили продавать ИИ-очки. Что они отправляли на серверы Meta?",
-      "x_text": "Суд в Нидерландах запретил продавать ИИ-очки @Meta: недостаточная защита от тайной съёмки, спор об обезличивании снимков для ИИ. С 18 января за невыполнение предписаний — €100 тыс. в день (предел €10 млн). Meta подаст апелляцию.",
-      "status": "approved",
-      "include_dzen_link": false,
-      "with_image": false
     }
   ]
 }
