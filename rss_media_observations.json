@@ -98,6 +98,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ai-models-day-20261224/cover.jpg",
+      "sha256": "8e8e1c60bf3bdabab2e73731e1935c45e2fc0d5ff5b3ed5efed7261d977b53e9",
+      "confirmed_at_utc": "2026-12-25T13:48:56Z",
+      "publication_url": "https://dzen.ru/a/ay1MAiFpR2ZlpRdV",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2d4c022169476665a51755_6b2d4c02670c6f3420cd53b8/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-models-of-day-20261201-03/cover.jpg",
       "sha256": "36734383cd5f15b3369005678a3006fea3a11a9d15f54970c8ca8e41f9c30f4b",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -183,6 +191,14 @@
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
       "publication_url": "https://dzen.ru/a/axMKXCaAsBK9Z0dy",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b130a5c2680b012bd674772_6b130a5da422dc17e0fc701f/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/amd-deepseek-v41-flash-local-pc-20261218/cover.jpg",
+      "sha256": "b70a33df3cf5c4bb64f39f2bd6f1a1c1c2f5a29bbe6db1d4245c7e4473a27066",
+      "confirmed_at_utc": "2026-12-25T13:48:56Z",
+      "publication_url": "https://dzen.ru/a/ayrlCBU2Vkj6HzlS",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2ae50815365648fa1f3952_6b2ae508670c6f3420ccd3ed/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -1071,6 +1087,14 @@
       "confirmed_at_utc": "2026-12-13T04:28:51Z",
       "publication_url": "https://dzen.ru/a/axzi5iaAsBK9ojo_",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1ce2e62680b012bda23a3f_6b1ce2e79d327f0eb049ef86/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/openai-gpt-ada-voyager-20261221/cover.jpg",
+      "sha256": "15d592a1a92f6295c6a4da47fea3bd29ad5fff1d304ff55ca72af960f6e089af",
+      "confirmed_at_utc": "2026-12-25T13:48:56Z",
+      "publication_url": "https://dzen.ru/a/aytVoN9wAQzK5qLs",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2b55a0df70010ccae6a2ec_6b2b55a0d48ca10b64a78808/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
