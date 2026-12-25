@@ -32,6 +32,17 @@
       "excerpt": "Команда Grok Bot решила сделать пользователям два подарка на Новый год: новым подписчикам предлагают две недели бесплатного доступа, а тем, кто уже пользуется ИИ-агентом, увеличили недельные лимиты вдвое. 23 декабря компания разослала письма с предложением бесплатно попробовать тариф Premium. Акция продлится до 4 января. Получить 14 дней бесплатного доступа могут новые подписчики, но при регистрации придётся указать"
     },
     {
+      "dzen_id": "6b2da3cbdf70010ccaf64bfc",
+      "title": "Muse заведёт на пользователей досье для рекламы",
+      "dzen_url": "https://dzen.ru/a/ay2jy99wAQzK9kv8",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-25T12:13:33+00:00",
+      "excerpt": "С 22 декабря новым владельцам ИИ-помощника Muse с привязанными соцсетями автоматически подключают сбор интересов для рекламы. Ещё 7 декабря компания Meta* выпустила своего персонального агента Muse в Евросоюзе. Его создатели подчеркнули, что разговоры с помощником и данные из его виртуального компьютера не передаются в рекламные системы компании. Спустя 11 дней Meta представила функцию Interests, которая даст рекламн"
+    },
+    {
       "dzen_id": "6b2d4c022169476665a51755",
       "title": "Нейросети дня, 21–23 декабря: ИИ на 780 ГБ, виртуальные миры на заказ и ещё шесть новинок",
       "dzen_url": "https://dzen.ru/a/ay1MAiFpR2ZlpRdV",
@@ -7892,11 +7903,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 726,
-    "fully_titled_from_archived_public_feed": 671,
+    "total_cataloged_editorial_publications": 727,
+    "fully_titled_from_archived_public_feed": 672,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-25",
-  "coverage": "726 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "727 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
