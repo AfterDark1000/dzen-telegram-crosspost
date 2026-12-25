@@ -4926,6 +4926,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "martin-casado-grokbot-smart-home-20261220",
+      "dzen_title": "Инвестор дал нейросети $20 тысяч на создание собственного тела",
+      "x_text": "Инвестор @martin_casado из @a16z выделил Grok Bot $20 тыс. на физическое воплощение ИИ. Агент заказывает детали умного дома, а Касадо устанавливает их по инструкциям. Пока система периодически сбоит. Второй проект — игра с самостоятельно живущими ИИ-персонажами.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
