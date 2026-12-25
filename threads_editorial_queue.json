@@ -287,8 +287,11 @@
       "id": "ai-models-day-20261225",
       "dzen_title": "Нейросети дня, 25 декабря: ИИ на 4,8 ГБ, переводчик жестов и ещё шесть новинок",
       "threads_text": "ИИ на 26 МИЛЛИАРДОВ параметров занимает 4,8 ГБ.\n\nВ новых «Нейросетях дня»: Neutrino-2 и Loyal Puli 1.5 для локального запуска, голосовой MiniCPM-o 5.5 с инструментами, офисная Hy4.1 flash, генератор объектов Blender, видеоаналитика SenseNova, переводчик РЖЯ от Сбера и Voxtral 3.1.\n\nНа этот раз жёсткий диск можно не менять.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2e4938df70010ccafaa08f",
+      "dzen_url": "https://dzen.ru/a/ay5JON9wAQzK-qCP",
+      "threads_post_id": "17999255727117629"
     },
     {
       "id": "ai-models-of-day-20261201-03",
@@ -2865,8 +2868,11 @@
       "id": "grok-bot-holiday-limits-20261223",
       "dzen_title": "Маск дарит две недели Grok Bot. Почему подписчики всё равно недовольны?",
       "threads_text": "GROK BOT — ДВЕ НЕДЕЛИ бесплатно.\n\nМаск удвоил недельные лимиты агента до 4 января и предлагает новым подписчикам 14 дней Premium за $0. Но исчерпавшие лимит жалуются, что им всё равно приходится ждать сброса.\n\nПраздник по расписанию счётчика.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2e2a0d15365648fa360266",
+      "dzen_url": "https://dzen.ru/a/ay4qDRU2Vkj6NgJm",
+      "threads_post_id": "18126301123949202"
     },
     {
       "id": "grok-build-ghostshares-exposed-apps-20261110",
