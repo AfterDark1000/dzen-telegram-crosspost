@@ -21,6 +21,17 @@
       "excerpt": "Нейросеть уже готова сходить за вас на Госуслуги, заполнить заявление и выяснить, какие коммунальные счета остались неоплаченными. 24 декабря Яндекс выпустил режим «Действуй на сайтах». Алиса AI получила возможность управлять Яндекс Браузером на компьютере человека..."
     },
     {
+      "dzen_id": "6b2e966e2169476665a99200",
+      "title": "Физик подключил Claude к поискам тёмной материи. На третий день закончились лимиты",
+      "dzen_url": "https://dzen.ru/a/ay6WbiFpR2ZlqZIA",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-26T13:28:02+00:00",
+      "excerpt": "На разработку программы для расчётов ушли десятки миллиардов токенов, а недельный лимит Claude у учёного закончился уже на третий день. 22 декабря физик из Калифорнийского университета в Беркли Бен Сафди рассказал, как вместе с коллегами проектирует установку для обнаружения тёмной материи..."
+    },
+    {
       "dzen_id": "6b2e7acccfab582458d0dcec",
       "title": "400 роботов собрали под одной крышей и заставили круглосуточно мыть посуду",
       "dzen_url": "https://dzen.ru/a/ay56zM-rWCRY0Nzs",
@@ -7947,11 +7958,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 731,
-    "fully_titled_from_archived_public_feed": 676,
+    "total_cataloged_editorial_publications": 732,
+    "fully_titled_from_archived_public_feed": 677,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-26",
-  "coverage": "731 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "732 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
