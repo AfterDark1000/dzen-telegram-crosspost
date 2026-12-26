@@ -1042,6 +1042,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/openai-agent-fleet-safety-pause-20261222/cover.jpg",
+      "sha256": "fead08ff950d2bea0b96d7933247a2336e112c4b3a55690469fbcc957ba09b2a",
+      "confirmed_at_utc": "2026-12-26T13:04:48Z",
+      "publication_url": "https://dzen.ru/a/ay4UzCFpR2Zlp9op",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2e14cc2169476665a7da29_6b2e14cc59d9795dfcb16d12/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/openai-anthropic-cryptography-binance-20261208/cover.jpg",
       "sha256": "9896a1c6e2121cc52be52e17e559997d185398f95165b9f6f5401536c31ae777",
       "confirmed_at_utc": "2026-12-13T04:28:51Z",
