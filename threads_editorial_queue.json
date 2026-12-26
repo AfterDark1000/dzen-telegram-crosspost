@@ -932,8 +932,11 @@
       "id": "arcay-ai-game-tournament-20261218",
       "dzen_title": "Шесть нейросетей создали 36 игр. В одну из них геймер залип на 10 часов",
       "threads_text": "6 нейросетей сделали 36 ИГР. Победителя выбрали по времени, которое геймеры провели за ИГРАМИ.\n\nClaude Fable 5.2 набрала 25 часов 18 минут. Один игрок залип в её Shardfall на 10 часов 33 минуты. В жанре защиты башнями победила GPT-6.2 Sol, которая в среднем в 66 раз дешевле Fable по оценке стоимости API.\n\nНейросети освоили главный принцип геймдева: ещё пять минуточек.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2eb64415365648fa39a82b",
+      "dzen_url": "https://dzen.ru/a/ay62RBU2Vkj6Oagr",
+      "threads_post_id": "18680745946024273"
     },
     {
       "id": "architect-labs-frostbite-ai-cpu-20261118",
