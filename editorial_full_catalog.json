@@ -32,6 +32,17 @@
       "excerpt": "Команда Grok Bot решила сделать пользователям два подарка на Новый год: новым подписчикам предлагают две недели бесплатного доступа, а тем, кто уже пользуется ИИ-агентом, увеличили недельные лимиты вдвое. 23 декабря компания разослала письма с предложением бесплатно попробовать тариф Premium. Акция продлится до 4 января. Получить 14 дней бесплатного доступа могут новые подписчики, но при регистрации придётся указать"
     },
     {
+      "dzen_id": "6b2e14cc2169476665a7da29",
+      "title": "10 тысяч ИИ-агентов решили задачу тысячелетия",
+      "dzen_url": "https://dzen.ru/a/ay4UzCFpR2Zlp9op",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-26T04:00:57+00:00",
+      "excerpt": "На решение ушло меньше четырёх суток, а на проверку безопасности такой команды — почти шесть недель. 22 декабря OpenAI рассказала о том, что произошло внутри компании после сентябрьского математического прорыва. Исследователи запустили около 10 тысяч ИИ-агентов одновременно, дали им доступ к общей переписке и предложили решить одну из самых сложных задач математики. Результат удалось получить. Через два дня после его"
+    },
+    {
       "dzen_id": "6b2ddc242169476665a70dac",
       "title": "Википедию превратили в телевизор. Нейросети снимают шоу по любой статье",
       "dzen_url": "https://dzen.ru/a/ay3cJCFpR2Zlpw2s",
@@ -7914,11 +7925,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 728,
-    "fully_titled_from_archived_public_feed": 673,
+    "total_cataloged_editorial_publications": 729,
+    "fully_titled_from_archived_public_feed": 674,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-25",
-  "coverage": "728 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-26",
+  "coverage": "729 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
