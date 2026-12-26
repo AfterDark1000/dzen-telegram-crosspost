@@ -306,6 +306,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/arcay-ai-game-tournament-20261218/cover.jpg",
+      "sha256": "05d974bc0cda6ddd870df049eb765ac4f0ebcab46c428372bc261e0ab5cbab14",
+      "confirmed_at_utc": "2026-12-26T21:52:03Z",
+      "publication_url": "https://dzen.ru/a/ay62RBU2Vkj6Oagr",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2eb64415365648fa39a82b_6b2eb6447b92a35b7f35bc6e/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/artex-government-servers-vapor-panda-20261211/cover.jpg",
       "sha256": "f31498dc7754426992a054e22f873768e0d5fd07a235ecb2789510abd7357904",
       "confirmed_at_utc": "2026-12-19T17:06:47Z",
@@ -431,6 +439,14 @@
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
       "publication_url": "https://dzen.ru/a/axLgdSaAsBK9ZkTv",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b12e0752680b012bd6644ef_6b12e075d48ca10b64a384ff/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/claude-axion-dark-matter-detector-20261222/cover.jpg",
+      "sha256": "cc5a58f5ab5f34a7e566fa08b86a2fd0685a7c36715f6196fb6065a72449e2f3",
+      "confirmed_at_utc": "2026-12-26T21:52:03Z",
+      "publication_url": "https://dzen.ru/a/ay6WbiFpR2ZlqZIA",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2e966e2169476665a99200_6b2e966e7b92a35b7f35b838/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -575,6 +591,14 @@
       "confirmed_at_utc": "2026-12-16T08:35:52Z",
       "publication_url": "https://dzen.ru/a/ayDbdsd-fTJLMLse",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b20db76c77e7d324b30bb1e_6b20db76670c6f3420cb073a/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/figure-the-loop-400-robots-20261222/cover.jpg",
+      "sha256": "db5c3d9a7da5c42cdd4ab2cae50cccc4132093f102fcc8b035bebfea08cd53f4",
+      "confirmed_at_utc": "2026-12-26T21:52:03Z",
+      "publication_url": "https://dzen.ru/a/ay56zM-rWCRY0Nzs",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2e7acccfab582458d0dcec_6b2e7acd9450671536b84a13/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -1495,6 +1519,14 @@
       "confirmed_at_utc": "2026-12-24T13:55:08Z",
       "publication_url": "https://dzen.ru/a/aysdq8-rWCRYxR4A",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2b1dabcfab582458c51e00_6b2b1dabd48ca10b64a781bb/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/yandex-alice-browser-agent-20261224/cover.jpg",
+      "sha256": "9e6198b9df5733fa07b3d7816bdd77e2610680fc00e22856b6033598e51b203c",
+      "confirmed_at_utc": "2026-12-26T21:52:03Z",
+      "publication_url": "https://dzen.ru/a/ay9KQc-rWCRY015a",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2f4a41cfab582458d35e5a_6b2f4a4159d9795dfcb1a204/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
