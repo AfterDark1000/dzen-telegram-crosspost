@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1798201098
+    "verified_at": 1798287478
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -1500,9 +1500,12 @@
       "id": "deepseek-paid-chat-token-billing-20261221",
       "dzen_title": "DeepSeek станет платным",
       "x_text": "DeepSeek готовит оплату веб-чата и приложения по расходу токенов, пишет LatePost. Бесплатный лимит сохранится, платный режим можно будет включать по желанию. Чат уже показывает расчётную стоимость каждого ответа по тарифам API.",
-      "status": "approved",
+      "status": "queued",
       "include_dzen_link": false,
-      "with_image": false
+      "with_image": false,
+      "dzen_id": "6b2b71ebdf70010ccae75c2b",
+      "dzen_url": "https://dzen.ru/a/aytx699wAQzK51wr",
+      "buffer_post_id": "6b2fb07b20526577bbc63954"
     },
     {
       "id": "deepshard-truffle-home-ai-computer-20261130",
