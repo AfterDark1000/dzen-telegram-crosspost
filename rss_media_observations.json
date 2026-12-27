@@ -258,6 +258,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/anthropic-metr-agent-control-audit-20261222/cover.jpg",
+      "sha256": "1fef69be0ef3b17f97fb4b37abad1d2571eda6d4327a68c2cc3f2f21f04ad960",
+      "confirmed_at_utc": "2026-12-27T22:17:28Z",
+      "publication_url": "https://dzen.ru/a/ay7u499wAQzK_sHb",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2eeee3df70010ccafec1db_6b2eeee3d48ca10b64a83daa/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/anthropic-metr-report-uk-parliament-20261127/cover.jpg",
       "sha256": "b65222fad586dad46c59df323779aa126838d6446c5a030b559280b76b4fde2b",
       "confirmed_at_utc": "2026-12-07T08:13:24Z",
@@ -754,6 +762,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/grammarly-expert-review-settlement-20261222/cover.jpg",
+      "sha256": "3a710e42902cd0cc6ed34befe03fdc672737f396057b443b63d5cd9d3c65d5ad",
+      "confirmed_at_utc": "2026-12-27T22:17:28Z",
+      "publication_url": "https://dzen.ru/a/ay_MLt9wAQzKA7zZ",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2fcc2edf70010cca03bcd9_6b2fcc2e59d9795dfcb1b632/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/gray-swan-frontier-hazard-sycophancy-20261201/cover.jpg",
       "sha256": "db3500a0591a5a1917c3d49ae08e282303d98122f384cdb52626e7565dc3b40a",
       "confirmed_at_utc": "2026-12-13T04:28:51Z",
@@ -1111,6 +1127,14 @@
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
       "publication_url": "https://dzen.ru/a/aw2EGyzF_HhsPv5q",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0d841b2cc5fc786c3efe6a_6b0d8428312d167dc9b6b09f/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/openai-chatgpt-codex-sound-generation-20261223/cover.jpg",
+      "sha256": "f1fcf16cede63411eb6d07a5d5db7fad908ecd32e3d0e666029eec23e4f37742",
+      "confirmed_at_utc": "2026-12-27T22:17:28Z",
+      "publication_url": "https://dzen.ru/a/ay8tOt9wAQzKADMH",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2f2d3adf70010cca003307_6b2f2d3b20b7d6526f7e5426/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -1543,6 +1567,14 @@
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
       "publication_url": "https://dzen.ru/a/aw2CMux-mh1gQswp",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0d8232ec7e9a1d6042cc29_6b0d823b1ab9aa13bf632454/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/yandex-search-fusion-20261222/cover.jpg",
+      "sha256": "7fdde32f4500d2d2ab984f27649635fcfd39728aec0beaa0b2e35f5f75b4f604",
+      "confirmed_at_utc": "2026-12-27T22:17:28Z",
+      "publication_url": "https://dzen.ru/a/ay9pwRU2Vkj6Ped3",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2f69c115365648fa3de777_6b2f69c120b7d6526f7e5be7/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
