@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b2fcc2edf70010cca03bcd9",
+      "title": "Нейросеть устроила Стивена Кинга на работу без его согласия",
+      "dzen_url": "https://dzen.ru/a/ay_MLt9wAQzKA7zZ",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-27T16:37:55+00:00",
+      "excerpt": "За $12 в месяц пользователи сервиса получали советы по тексту от имени знаменитых писателей и журналистов. Многие из этих людей даже не подозревали, что у них появилась вторая работа. 22 декабря стало известно, что Superhuman, владелец текстового редактора Grammarly, согласилась выделить от $3 до $3,5 млн для урегулирования коллективного иска. Условия соглашения предстоит утвердить федеральному суду в Нью-Йорке. В ав"
+    },
+    {
       "dzen_id": "6b2f69c115365648fa3de777",
       "title": "Яндекс придумал, как удержать пользователей в поиске. Владельцам сайтов это вряд ли понравится",
       "dzen_url": "https://dzen.ru/a/ay9pwRU2Vkj6Ped3",
@@ -8013,11 +8024,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 737,
-    "fully_titled_from_archived_public_feed": 682,
+    "total_cataloged_editorial_publications": 738,
+    "fully_titled_from_archived_public_feed": 683,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-27",
-  "coverage": "737 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "738 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
