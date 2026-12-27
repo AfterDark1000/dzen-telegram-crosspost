@@ -2826,8 +2826,11 @@
       "id": "grammarly-expert-review-settlement-20261222",
       "dzen_title": "Нейросеть устроила Стивена Кинга на работу без его согласия",
       "threads_text": "ИИ-РЕДАКТОР за $12 раздавал советы от имени СТИВЕНА КИНГА.\n\nGrammarly использовала имена известных писателей, журналистов и учёных в Expert Review. Теперь её владелец согласился на мировое соглашение на сумму до $3,5 млн. Суд ещё должен его утвердить.\n\nКинг-то на работу не устраивался.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2fcc2edf70010cca03bcd9",
+      "dzen_url": "https://dzen.ru/a/ay_MLt9wAQzKA7zZ",
+      "threads_post_id": "18112478555347528"
     },
     {
       "id": "graphon-labs-persistent-memory-35m-20261110",
