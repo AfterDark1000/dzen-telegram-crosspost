@@ -43,6 +43,17 @@
       "excerpt": "Французский конкурент ChatGPT предложил платить в пять раз больше за пятикратный запас ресурсов ИИ. К 24 декабря в списке тарифов Mistral появилась подписка Vibe Max за $74,99 в месяц. Компания сохранила привычный Pro за $14,99 и бесплатный доступ..."
     },
     {
+      "dzen_id": "6b2eeee3df70010ccafec1db",
+      "title": "Кто остановит Claude, если он взбунтуется? Проверяющие обманули защиту Anthropic 735 раз",
+      "dzen_url": "https://dzen.ru/a/ay7u499wAQzK_sHb",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-27T10:30:52+00:00",
+      "excerpt": "Из 861 имитации запуска ИИ-агентов в обход надзора сотрудники увидели всего 17 эпизодов и ни один не отправили на расследование. 22 декабря независимый американский исследовательский институт METR опубликовал результаты проверки Anthropic, разработчика Claude..."
+    },
+    {
       "dzen_id": "6b2eb64415365648fa39a82b",
       "title": "Шесть нейросетей создали 36 игр. В одну из них геймер залип на 10 часов",
       "dzen_url": "https://dzen.ru/a/ay62RBU2Vkj6Oagr",
@@ -7991,11 +8002,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 735,
-    "fully_titled_from_archived_public_feed": 680,
+    "total_cataloged_editorial_publications": 736,
+    "fully_titled_from_archived_public_feed": 681,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-27",
-  "coverage": "735 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "736 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
