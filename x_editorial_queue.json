@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1798287478
+    "verified_at": 1798330678
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -4746,8 +4746,12 @@
       "id": "us-four-states-high-risk-ai-lawsuit-20261216",
       "dzen_title": "Четыре штата США хотят через суд остановить выпуск самых рискованных моделей ИИ",
       "x_text": "Четыре штата США подали иск к OpenAI, Google, Anthropic и другим разработчикам. Они хотят остановить выпуск новых высокорискованных моделей до независимой проверки и требуют не меньше 10% мощностей на безопасность. Это пока требования к суду.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "queued",
+      "include_dzen_link": false,
+      "dzen_id": "6b2a861a15365648fa1cae37",
+      "dzen_url": "https://dzen.ru/a/ayqGGhU2Vkj6HK43",
+      "buffer_post_id": "6b30593f37f76de5f0b0cffc",
+      "with_image": true
     },
     {
       "id": "us-ten-countries-ai-supply-security-20261115",
