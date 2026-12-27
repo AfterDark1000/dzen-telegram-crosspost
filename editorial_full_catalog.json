@@ -21,6 +21,17 @@
       "excerpt": "Нейросеть уже готова сходить за вас на Госуслуги, заполнить заявление и выяснить, какие коммунальные счета остались неоплаченными. 24 декабря Яндекс выпустил режим «Действуй на сайтах». Алиса AI получила возможность управлять Яндекс Браузером на компьютере человека..."
     },
     {
+      "dzen_id": "6b2f2d3adf70010cca003307",
+      "title": "ChatGPT научился озвучивать фильмы и игры. Музыканты уже просят вернуть старые возможности",
+      "dzen_url": "https://dzen.ru/a/ay8tOt9wAQzKADMH",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-27T06:30:28+00:00",
+      "excerpt": "Нейросети достаточно показать немой ролик: она сама подберёт звуки, расставит их по кадрам и подправит громкость. 23 декабря OpenAI представила отдельную модель для генерации звука. Она работает в ChatGPT..."
+    },
+    {
       "dzen_id": "6b2f0e0e15365648fa3bc901",
       "title": "Mistral запустила подписку за $75. Даже на ней есть недельный лимит",
       "dzen_url": "https://dzen.ru/a/ay8ODhU2Vkj6O8kB",
@@ -7980,11 +7991,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 734,
-    "fully_titled_from_archived_public_feed": 679,
+    "total_cataloged_editorial_publications": 735,
+    "fully_titled_from_archived_public_feed": 680,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-27",
-  "coverage": "734 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "735 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
