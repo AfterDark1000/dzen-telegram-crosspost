@@ -3822,8 +3822,11 @@
       "id": "mistral-vibe-max-weekly-limits-20261223",
       "dzen_title": "Mistral запустила подписку за $75. Даже на ней есть недельный лимит",
       "threads_text": "ЛИМИТЫ добрались и до подписки за $75. У Mistral появился Vibe Max.\n\n$74,99 против $14,99 за Pro. В пять раз больше работы в Vibe и запросов через отдельную квоту API. Но недельные ЛИМИТЫ остаются. Если запас закончился, продолжать можно за дополнительные деньги.\n\nИИ пишет код, пользователь считает остаток.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2f0e0e15365648fa3bc901",
+      "dzen_url": "https://dzen.ru/a/ay8ODhU2Vkj6O8kB",
+      "threads_post_id": "18202458400388562"
     },
     {
       "id": "mistral-voxtral-3-20261021",
