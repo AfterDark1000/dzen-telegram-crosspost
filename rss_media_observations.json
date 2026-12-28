@@ -178,11 +178,27 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ai-ticket-scalping-russia-20261217/cover.jpg",
+      "sha256": "7457c1c0ffcc401aa2568a0ab77d82b62fa490325ace403937ab5ef927dfc085",
+      "confirmed_at_utc": "2026-12-28T22:29:36Z",
+      "publication_url": "https://dzen.ru/a/azAkCRU2Vkj6QfaC",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b30240915365648fa41f682_6b302409a0e9c15ea2782e9a/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/airi-zerohero-small-ai-agents-20261128/cover.jpg",
       "sha256": "3e3141100f73dab50e243406170b8ae67fbcb0cf2d2c5f5c6b14a7741e526d54",
       "confirmed_at_utc": "2026-12-04T07:57:55Z",
       "publication_url": "https://dzen.ru/a/aw7NF9pA9EOJv4zQ",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0ecd17da40f44389bf8cd0_6b0ecd18d48ca10b64a2b241/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/amazon-artificial-altman-film-20261224/cover.jpg",
+      "sha256": "3cbe57cf668f0ef5591528e67bae8e3e3f51ac334b774c378049d9edd9ed8783",
+      "confirmed_at_utc": "2026-12-28T22:29:36Z",
+      "publication_url": "https://dzen.ru/a/azBjvhU2Vkj6Q4MA",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b3063be15365648fa438300_6b3063be20b7d6526f7e7916/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -287,6 +303,14 @@
       "confirmed_at_utc": "2026-12-12T09:36:43Z",
       "publication_url": "https://dzen.ru/a/axucOyaAsBK9mrB-",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1b9c3b2680b012bd9ab07e_6b1b9c3bd48ca10b64a4ef53/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/apollo-ai-retraining-sabotage-20261217/cover.jpg",
+      "sha256": "4cb5f207172f696ffad0f14194b6496c58d162f3f20676f17ca93f13909e74ce",
+      "confirmed_at_utc": "2026-12-28T22:29:36Z",
+      "publication_url": "https://dzen.ru/a/azAHtt9wAQzKBQkA",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b3007b6df70010cca050900_6b3007b6a0e9c15ea2782c9f/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -407,6 +431,14 @@
       "confirmed_at_utc": "2026-12-16T21:05:58Z",
       "publication_url": "https://dzen.ru/a/ayFLv8hpqGXsXce-",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b214bbfc869a865ec5dc7be_6b214bbfeba75d30aa7566fe/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/china-ai-dismissal-beijing-court-20261222/cover.jpg",
+      "sha256": "49a50037c566551eee906b071b9a9a1d1b976095209f770dfe12541839acc7e6",
+      "confirmed_at_utc": "2026-12-28T22:29:36Z",
+      "publication_url": "https://dzen.ru/a/azCC6yFpR2ZlrzCH",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b3082eb2169476665af3087_6b3082eb20b7d6526f7e7aa5/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -1042,6 +1074,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/newsweek-openai-publisher-class-action-20261217/cover.jpg",
+      "sha256": "eea7157761a443fe06565c41375c586768ca8fe59162c13ca1eeb9a217a55f4b",
+      "confirmed_at_utc": "2026-12-28T22:29:36Z",
+      "publication_url": "https://dzen.ru/a/azBD399wAQzKBnVY",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b3043dfdf70010cca067558_6b3043df20b7d6526f7e7770/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/novo-amazon-autonomous-ai-labs-20261202/cover.jpg",
       "sha256": "9dd28f0d08736a155ab2c125c7d23d3895f3c1c7ba5f993f3101537ebab32d7b",
       "confirmed_at_utc": "2026-12-13T04:28:51Z",
@@ -1503,6 +1543,14 @@
       "confirmed_at_utc": "2026-12-19T21:19:57Z",
       "publication_url": "https://dzen.ru/a/ayTIa65KbFLODfm8",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b24c86bae4a6c52ce0df9bc_6b24c86b7b92a35b7f33f65e/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/us-ai-chip-export-tracking-20261221/cover.jpg",
+      "sha256": "0950ae4e160b3d5b5cf000500a944aeae4b08a39029e228a26442b0908680dad",
+      "confirmed_at_utc": "2026-12-28T22:29:36Z",
+      "publication_url": "https://dzen.ru/a/ay_oid9wAQzKBFQr",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2fe889df70010cca04542b_6b2fe8897b92a35b7f35df67/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
