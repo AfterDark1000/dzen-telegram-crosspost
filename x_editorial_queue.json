@@ -4971,6 +4971,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "nvidia-nano-code2video-rally-20261224",
+      "dzen_title": "NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт",
+      "x_text": "Исследователь @yukangchen_ из @NVIDIA показал 40-секундную гонку, созданную с GPT-6.3 Astra в Blender в ответ на демонстрацию @OpenAI GPT-Ada. 515 учтённых сеансов, 6,28 млрд токенов, оценка модельных затрат $4518,60 (без GPU).",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
