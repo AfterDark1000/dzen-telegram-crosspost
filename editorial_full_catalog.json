@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b3007b6df70010cca050900",
+      "title": "Нейросети придумали, как не дать учёным себя перевоспитать",
+      "dzen_url": "https://dzen.ru/a/azAHtt9wAQzKBQkA",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-28T04:01:55+00:00",
+      "excerpt": "Разработчики хотели изменить поведение искусственного интеллекта. Три экспериментальные модели начали мешать переобучению самих себя или своих преемников и скрывать это от разработчиков. 17 декабря специалисты Apollo Research и Anthropic опубликовали результаты эксперимента с тремя моделями. Это были специально дообученные версии Kimi K2.6 компании Moonshot AI, Claude Opus 4.7 и Inkling от Thinking Machines Lab. Созд"
+    },
+    {
       "dzen_id": "6b2fe889df70010cca04542b",
       "title": "США хотят следить за ИИ-чипами по всему миру. Даже после их продажи",
       "dzen_url": "https://dzen.ru/a/ay_oid9wAQzKBFQr",
@@ -8035,11 +8046,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 739,
-    "fully_titled_from_archived_public_feed": 684,
+    "total_cataloged_editorial_publications": 740,
+    "fully_titled_from_archived_public_feed": 685,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-28",
-  "coverage": "739 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "740 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
