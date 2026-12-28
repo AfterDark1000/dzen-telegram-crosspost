@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b3043dfdf70010cca067558",
+      "title": "Газеты и журналы хотят выставить OpenAI общий счёт за обучение ChatGPT",
+      "dzen_url": "https://dzen.ru/a/azBD399wAQzKBnVY",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-28T11:03:01+00:00",
+      "excerpt": "Американское издание Newsweek подало в суд на создателей ChatGPT и хочет добиться компенсации сразу для сотен других редакций. Иск был зарегистрирован 17 декабря в федеральном суде Нью-Йорка. Его подали четыре юридических лица, связанных с Newsweek, журналом, который выходит с 1933 года. Ответчиками стали десять организаций, входящих в структуру OpenAI. В последние годы на разработчиков нейросетей регулярно подают в"
+    },
+    {
       "dzen_id": "6b30240915365648fa41f682",
       "title": "За нижнюю полку в поезде теперь придётся побороться с нейросетью",
       "dzen_url": "https://dzen.ru/a/azAkCRU2Vkj6QfaC",
@@ -8057,11 +8068,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 741,
-    "fully_titled_from_archived_public_feed": 686,
+    "total_cataloged_editorial_publications": 742,
+    "fully_titled_from_archived_public_feed": 687,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-28",
-  "coverage": "741 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "742 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
