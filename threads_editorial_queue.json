@@ -6003,8 +6003,11 @@
       "id": "us-ai-chip-export-tracking-20261221",
       "dzen_title": "США хотят следить за ИИ-чипами по всему миру. Даже после их продажи",
       "threads_text": "США хотят проверять МЕСТОПОЛОЖЕНИЕ проданных ИИ-ЧИПОВ.\n\nКонгресс одобрил требования к контролю серверных ускорителей в зарубежных дата-центрах. NVIDIA уже запустила систему, охватывающую больше 100 тысяч GPU. Законопроект ждёт решения президента.\n\nУ чипов намечается прописка.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b2fe889df70010cca04542b",
+      "dzen_url": "https://dzen.ru/a/ay_oid9wAQzKBFQr",
+      "threads_post_id": "18086957630348272"
     },
     {
       "id": "us-china-ai-chip-distillation-curbs-20261126",
