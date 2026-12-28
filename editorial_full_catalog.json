@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b2fe889df70010cca04542b",
+      "title": "США хотят следить за ИИ-чипами по всему миру. Даже после их продажи",
+      "dzen_url": "https://dzen.ru/a/ay_oid9wAQzKBFQr",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-28T03:02:35+00:00",
+      "excerpt": "У процессоров для нейросетей вскоре может появиться механизм проверки местоположения. Покупателю придётся доказывать, что оборудование работает именно там, куда его разрешили продать. 21 декабря Палата представителей США приняла законопроект о модернизации экспортного контроля S. 6088. За проголосовал 331 конгрессмен, против — ни одного. Накануне документ единогласно одобрил Сенат. Осталось решение Дональда Трампа. С"
+    },
+    {
       "dzen_id": "6b2fcc2edf70010cca03bcd9",
       "title": "Нейросеть устроила Стивена Кинга на работу без его согласия",
       "dzen_url": "https://dzen.ru/a/ay_MLt9wAQzKA7zZ",
@@ -8024,11 +8035,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 738,
-    "fully_titled_from_archived_public_feed": 683,
+    "total_cataloged_editorial_publications": 739,
+    "fully_titled_from_archived_public_feed": 684,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-27",
-  "coverage": "738 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-28",
+  "coverage": "739 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
