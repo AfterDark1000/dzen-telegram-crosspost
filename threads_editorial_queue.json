@@ -1405,8 +1405,11 @@
       "id": "china-ai-dismissal-beijing-court-20261222",
       "dzen_title": "В Китае сотрудницу уволили из-за ИИ, но в суде выяснилось, кто на самом деле выполнял её работу",
       "threads_text": "В Китае тестировщицу УВОЛИЛИ из-за ИИ. Почти два года спустя суд выяснил, что её работу просто раздали коллегам. Компания обязана продолжить трудовой договор.\n\nОптимизация штата окончилась ошибкой.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b3082eb2169476665af3087",
+      "dzen_url": "https://dzen.ru/a/azCC6yFpR2ZlrzCH",
+      "threads_post_id": "17980050411197627"
     },
     {
       "id": "china-ai-schools-20261116",
