@@ -6372,6 +6372,13 @@
       "dzen_id": "6af6931a500b72359578445d",
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "threads_post_id": "18144182137613085"
+    },
+    {
+      "id": "claude-code-ai-fleet-root-servers-20261217",
+      "dzen_title": "Администратор доверил Claude управление тремя сотнями рабочих серверов",
+      "threads_text": "ИИ-АДМИН получил доступ к 300+ рабочим серверам.\n\nЧто случилось, когда ИИ-АДМИН перестал спрашивать разрешения на каждую команду?\n\nОднажды отключил себе VPN. Тоже хочет домой пораньше.",
+      "status": "approved",
+      "include_dzen_link": false
     }
   ]
 }
