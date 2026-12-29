@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b309f41df70010cca089254",
+      "title": "Нейросеть советует вызвать скорую. Что будет, если с ней поспорить?",
+      "dzen_url": "https://dzen.ru/a/azCfQd9wAQzKCJJU",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-29T03:02:15+00:00",
+      "excerpt": "Врачи проверили, как ИИ реагирует на нежелание пациента обращаться за медицинской помощью. Чат-боты соглашались с возражениями даже в ситуациях, когда промедление могло стоить жизни. 24 декабря журнал Science опубликовал исследование команды Гарвардской медицинской школы и медицинского колледжа Вейля при Корнеллском университете. Учёные проверили 13 нейросетей от девяти разработчиков. Все они хотя бы в одном испытани"
+    },
+    {
       "dzen_id": "6b3082eb2169476665af3087",
       "title": "В Китае сотрудницу уволили из-за ИИ, но в суде выяснилось, кто на самом деле выполнял её работу",
       "dzen_url": "https://dzen.ru/a/azCC6yFpR2ZlrzCH",
@@ -8090,11 +8101,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 744,
-    "fully_titled_from_archived_public_feed": 689,
+    "total_cataloged_editorial_publications": 745,
+    "fully_titled_from_archived_public_feed": 690,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-28",
-  "coverage": "744 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-29",
+  "coverage": "745 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
