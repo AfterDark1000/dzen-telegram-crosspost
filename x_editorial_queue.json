@@ -5009,6 +5009,14 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "claude-kevin-xu-2027-predictions-20261227",
+      "dzen_title": "Claude предсказала 18 событий 2027 года с точностью до дня",
+      "x_text": "@kevinxu попросил @claudeai предсказать 2027 год. 18 будущих новостей с датами и шансами: IPO @OpenAI до июля — 54%, подтверждение жизни за пределами Земли — 1%. Календарь сохранили, теперь будем проверять.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
