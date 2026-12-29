@@ -21,6 +21,17 @@
       "excerpt": "Два личных ИИ-помощника теперь могут сами договориться о встрече своих хозяев. Для этого им придётся обмениваться информацией о владельцах. 21 декабря Meta* запустила Muse Network. Владельцы персональных агентов Muse могут объединять их в сеть: приглашать помощников друзей, родственников и коллег. Нейросети ведут переговоры в фоне, даже если люди заняты своими делами. Каждый из участников сохраняет собственного помощ"
     },
     {
+      "dzen_id": "6b3139adcfab582458d90c14",
+      "title": "Инвестор дал нейросети $20 тысяч на создание собственного тела",
+      "dzen_url": "https://dzen.ru/a/azE5rc-rWCRY2QwU",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-29T16:03:30+00:00",
+      "excerpt": "Американский инвестор Мартин Касадо выдал ИИ-агенту Grok Bot банковскую карту и бюджет в 20 тысяч долларов. Теперь к нему домой приезжают посылки с роботизированными руками, дисплеями и деталями, назначение которых хозяин не всегда понимает. Касадо, партнёр венчурного фонда Andreessen Horowitz (a16z), в декабре рассказал об эксперименте сразу в двух интервью. Он решил проверить, сумеет ли нейросеть самостоятельно обу"
+    },
+    {
       "dzen_id": "6b311d5e15365648fa47c8aa",
       "title": "Нейросети придумали научные работы, на которые теперь ссылаются учёные",
       "dzen_url": "https://dzen.ru/a/azEdXhU2Vkj6R8iq",
@@ -8134,11 +8145,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 748,
-    "fully_titled_from_archived_public_feed": 693,
+    "total_cataloged_editorial_publications": 749,
+    "fully_titled_from_archived_public_feed": 694,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-29",
-  "coverage": "748 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "749 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
