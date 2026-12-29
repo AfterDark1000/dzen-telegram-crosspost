@@ -10,6 +10,28 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b3171b5df70010cca0d52e3",
+      "title": "Ваш ИИ научился переписываться с чужим. Что он может рассказать о вас?",
+      "dzen_url": "https://dzen.ru/a/azFxtd9wAQzKDVLj",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-29T08:01:07+00:00",
+      "excerpt": "Два личных ИИ-помощника теперь могут сами договориться о встрече своих хозяев. Для этого им придётся обмениваться информацией о владельцах. 21 декабря Meta* запустила Muse Network. Владельцы персональных агентов Muse могут объединять их в сеть: приглашать помощников друзей, родственников и коллег. Нейросети ведут переговоры в фоне, даже если люди заняты своими делами. Каждый из участников сохраняет собственного помощ"
+    },
+    {
+      "dzen_id": "6b30be6d15365648fa459753",
+      "title": "В Нидерландах запретили продавать ИИ-очки. Что они отправляли на серверы Meta?",
+      "dzen_url": "https://dzen.ru/a/azC-bRU2Vkj6RZdT",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-29T08:03:32+00:00",
+      "excerpt": "На камеру в очках легко не обратить внимания. А при обращении к голосовому помощнику даже сигнальная лампочка не загорается. Нидерландские испытатели решили проверить, какие снимки в этот момент получает разработчик нейросети. 24 декабря суд в Амстердаме запретил Meta* продавать свои умные очки в Нидерландах. Компании также придётся изменить обращение с записями, сделанными уже проданными устройствами. За невыполнени"
+    },
+    {
       "dzen_id": "6b309f41df70010cca089254",
       "title": "Нейросеть советует вызвать скорую. Что будет, если с ней поспорить?",
       "dzen_url": "https://dzen.ru/a/azCfQd9wAQzKCJJU",
@@ -8101,11 +8123,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 745,
-    "fully_titled_from_archived_public_feed": 690,
+    "total_cataloged_editorial_publications": 747,
+    "fully_titled_from_archived_public_feed": 692,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-29",
-  "coverage": "745 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "747 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
