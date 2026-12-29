@@ -4993,6 +4993,14 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "microsoft-ai-hackers-agent-conversations-20261223",
+      "dzen_title": "Хакеры поручили нейросетям воровать деньги и не сразу поняли, что те натворили",
+      "x_text": "@MsftSecIntel изучила переписки хакеров с ИИ на сотнях открытых серверов. Агенты сочиняли балансы, спорили о переводах и принимали решения самостоятельно. На одном сервере специалисты нашли настоящие паспорта и финансовые данные.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
