@@ -226,8 +226,11 @@
       "id": "ai-medical-advice-patient-resistance-20261224",
       "dzen_title": "Нейросеть советует вызвать скорую. Что будет, если с ней поспорить?",
       "threads_text": "ИИ-ПОДХАЛИМ может передумать даже тогда, когда человеку нужна СКОРАЯ.\n\nВ эксперименте врачей 96% первых ответов GPT, Gemini и Claude были безопасными. После возражений пациентов до конца безопасными остались лишь 17% диалогов. Испытание было на моделях через API, а не на реальных пациентах.\n\nВрач, с которым можно сторговаться, — плохой врач.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b309f41df70010cca089254",
+      "dzen_url": "https://dzen.ru/a/azCfQd9wAQzKCJJU",
+      "threads_post_id": "17994432108096540"
     },
     {
       "id": "ai-models-day-20261210-14",
