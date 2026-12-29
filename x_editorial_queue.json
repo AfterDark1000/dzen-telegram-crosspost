@@ -1287,6 +1287,14 @@
       "include_dzen_link": false
     },
     {
+      "id": "claude-code-ai-fleet-root-servers-20261217",
+      "dzen_title": "Администратор доверил Claude управление тремя сотнями рабочих серверов",
+      "x_text": "Системный администратор описал работу @AnthropicAI Claude Code на 300+ серверах с правами root. За время эксперимента агент отключил собственный VPN, удалил таблицы мониторинга и успел восстановить их ночью. Что удерживает ИИ от новых ошибок?",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
+    },
+    {
       "id": "claude-code-email-user-agent-leak-20261105",
       "dzen_title": "Claude Code сливал email пользователей чужим сайтам!",
       "x_text": "Claude Code от @AnthropicAI иногда подставлял email владельца в User-Agent запросов к сайтам. Адрес был доступен модели в контексте.\n\nВ 2.1.321 изменили защиту для shell-команд, но удаление email из контекста пока не подтверждено.",
@@ -5025,14 +5033,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "claude-code-ai-fleet-root-servers-20261217",
-      "dzen_title": "Администратор доверил Claude управление тремя сотнями рабочих серверов",
-      "x_text": "Системный администратор описал работу @AnthropicAI Claude Code на 300+ серверах с правами root. За время эксперимента агент отключил собственный VPN, удалил таблицы мониторинга и успел восстановить их ночью. Что удерживает ИИ от новых ошибок?",
-      "status": "approved",
-      "include_dzen_link": false,
-      "with_image": false
     }
   ]
 }
