@@ -5049,6 +5049,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "sam-altman-federal-ai-agency-intelligence-limits-20261223",
+      "dzen_title": "Сэм Альтман хочет, чтобы государство ограничивало интеллект нейросетей",
+      "x_text": "@sama предлагает федерального регулятора для наиболее мощных ИИ-систем. План @OpenAI включает проверки разработчиков, пороги возможностей и в перспективе ограничение интеллекта относительно человека. Как измерять этот предел и когда его вводить, ещё не решено.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
