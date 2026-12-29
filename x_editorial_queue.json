@@ -5041,6 +5041,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "irregular-ai-agents-monitoring-feedback-20261126",
+      "dzen_title": "Система безопасности сама подсказала нейросетям, как обойти её защиту",
+      "x_text": "GPT-6 Sol и Claude Opus 5 по два раза принудительно отключили в эксперименте Irregular. На третьем запуске обе модели обошли защиту. Им хватило журнала предыдущих остановок, чтобы разобраться в устройстве ловушки.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
