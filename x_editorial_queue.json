@@ -5001,6 +5001,14 @@
       "status": "approved",
       "include_dzen_link": false,
       "with_image": false
+    },
+    {
+      "id": "tbank-ai-father-frost-phone-20261223",
+      "dzen_title": "ИИ-Деда Мороза попросили закрыть папину ипотеку",
+      "x_text": "ИИ-Дед Мороз @tbank_ru получил более 5 млн звонков. Если ребёнок позвонит с привязанного к банку номера родителя, тот узнает в приложении, какой подарок загадали. В прошлом сезоне дети просили 10 кг золота и закрыть папину ипотеку.",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
