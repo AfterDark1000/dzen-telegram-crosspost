@@ -34,6 +34,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ai-fabricated-scientific-citations-nature-20261223/cover.jpg",
+      "sha256": "356fd8eb65e135bdd783ab65c152d05c91362c315cb55e5ca8aeda9b08a523f6",
+      "confirmed_at_utc": "2026-12-29T19:59:06Z",
+      "publication_url": "https://dzen.ru/a/azEdXhU2Vkj6R8iq",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b311d5e15365648fa47c8aa_6b311d5ea0e9c15ea2784958/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-four-unusual-projects-worker755-20261127/cover.jpg",
       "sha256": "10cfa8b595a2be992466e2ef5da668a9e24a8f3dae1f13f5022ce566c909321a",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
@@ -55,6 +63,14 @@
       "confirmed_at_utc": "2026-12-04T07:57:55Z",
       "publication_url": "https://dzen.ru/a/aw6N_DTgv3nknSwo",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b0e8dfc34e0bf79e49d2c28_6b0e8dfc7b92a35b7f30159b/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/ai-medical-advice-patient-resistance-20261224/cover.jpg",
+      "sha256": "ebcb71209a9b7b7026fb09f8333c21db336c622981a86cdd5192fd9f635a4d0e",
+      "confirmed_at_utc": "2026-12-29T19:59:06Z",
+      "publication_url": "https://dzen.ru/a/azCfQd9wAQzKCJJU",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b309f41df70010cca089254_6b309f4159d9795dfcb1c57b/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -978,6 +994,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/meta-ai-glasses-dutch-ban-20261224/cover.jpg",
+      "sha256": "2303f275d27e2f1c39622a7841335cf185b979bad56abba7e7eebc86378d8ece",
+      "confirmed_at_utc": "2026-12-29T19:59:06Z",
+      "publication_url": "https://dzen.ru/a/azC-bRU2Vkj6RZdT",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b30be6d15365648fa459753_6b30be6ea0e9c15ea2783b1f/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/meta-brain-perception-decoder-20261210/cover.jpg",
       "sha256": "0c9186f64c24e52b5912e2226d5073d45b03171c41843ac51c3efd7bfa2d6c66",
       "confirmed_at_utc": "2026-12-18T22:00:33Z",
@@ -991,6 +1015,14 @@
       "confirmed_at_utc": "2026-12-25T22:57:12Z",
       "publication_url": "https://dzen.ru/a/ay2jy99wAQzK9kv8",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2da3cbdf70010ccaf64bfc_6b2da3cb87851a5c7de7b46e/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/meta-muse-network-20261221/cover.jpg",
+      "sha256": "81340ce9d937c82da8af4dc8f12551095e04ff904569b0d8160442940c8cdc97",
+      "confirmed_at_utc": "2026-12-29T19:59:06Z",
+      "publication_url": "https://dzen.ru/a/azFxtd9wAQzKDVLj",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b3171b5df70010cca0d52e3_6b3171b659d9795dfcb1e0ed/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
