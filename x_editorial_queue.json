@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1798503475
+    "verified_at": 1798546706
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -1268,9 +1268,12 @@
       "id": "claude-axion-dark-matter-detector-20261222",
       "dzen_title": "Физик подключил Claude к поискам тёмной материи. На третий день закончились лимиты",
       "x_text": "Физики @BerkeleyPhysics с помощью @ClaudeAI разработали программу для проектирования детектора аксионов. По расчётам, новый вариант стоит вдвое дешевле прежнего проекта. Уменьшенный детектор строят, первые измерения — в начале 2027 года. @AnthropicAI",
-      "status": "approved",
+      "status": "queued",
       "include_dzen_link": false,
-      "with_image": false
+      "with_image": false,
+      "dzen_id": "6b2e966e2169476665a99200",
+      "dzen_url": "https://dzen.ru/a/ay6WbiFpR2ZlqZIA",
+      "buffer_post_id": "6b33a518bb8c936338156548"
     },
     {
       "id": "claude-car-noise-diagnosis-20261203",
