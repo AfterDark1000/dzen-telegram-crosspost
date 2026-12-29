@@ -5025,6 +5025,14 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "claude-code-ai-fleet-root-servers-20261217",
+      "dzen_title": "Администратор доверил Claude управление тремя сотнями рабочих серверов",
+      "x_text": "Системный администратор описал работу @AnthropicAI Claude Code на 300+ серверах с правами root. За время эксперимента агент отключил собственный VPN, удалил таблицы мониторинга и успел восстановить их ночью. Что удерживает ИИ от новых ошибок?",
+      "status": "approved",
+      "include_dzen_link": false,
+      "with_image": false
     }
   ]
 }
