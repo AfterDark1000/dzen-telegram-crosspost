@@ -1346,6 +1346,13 @@
       "with_image": false
     },
     {
+      "id": "claude-opus-scientific-data-omission-20261225",
+      "dzen_title": "Учёные доверили Claude научные данные и обнаружили, что часть из них пропала",
+      "x_text": "@WUFang40615703 рассказал, что Claude Opus без предупреждения исключила данные о белках из научного набора. @_sholtodouglas из @AnthropicAI указал на аналогичные случаи внутри компании. @nfusi сообщил о похожем поведении GPT-6.3 Astra.",
+      "status": "approved",
+      "with_image": false
+    },
+    {
       "id": "claude-post-quantum-cryptography-20261130",
       "dzen_title": "Квантовый компьютер даже не понадобился? Claude нашёл способ атаковать новое шифрование",
       "x_text": "@AnthropicAI опубликовала результаты исследований Claude в постквантовой криптографии. Новый алгоритм пока неприменим для взлома действующих стандартов. По оценке @Cloudflare, необходимых вычислительных ресурсов не хватило бы даже в масштабах галактики.",
@@ -1489,6 +1496,13 @@
       "dzen_url": "https://dzen.ru/a/auxmtlf2JX2_s82f",
       "buffer_post_id": "6aecac659b4d9c5576321a42",
       "with_image": true
+    },
+    {
+      "id": "cryptographers-ai-research-restrictions-open-letter-20261211",
+      "dzen_title": "Учёные предупредили, что запреты для нейросетей могут сыграть на руку хакерам",
+      "x_text": "Более 300 криптографов попросили @OpenAI и @AnthropicAI предоставить контролируемый доступ к передовым моделям. Учёные опасаются, что фильтры мешают независимым проверкам шифрования. OpenAI готовит пилот Daybreak for Cryptography.",
+      "status": "approved",
+      "with_image": false
     },
     {
       "id": "cursor-claude-code-extension-trojan-20261029",
@@ -4985,6 +4999,13 @@
       "with_image": false
     },
     {
+      "id": "wyoming-ai-cyberattacks-emergency-20261228",
+      "dzen_title": "В США уже четвёртый штат объявил ЧП из-за хакеров с нейросетями",
+      "x_text": "Вайоминг стал четвёртым штатом США, объявившим ЧП на фоне ИИ-кибератак. Подтверждена кража персональных данных. К расследованию и восстановлению госуслуг привлечены Национальная гвардия и @CISAgov. Некоторые документы снова принимают на бумаге.",
+      "status": "approved",
+      "with_image": false
+    },
+    {
       "id": "xai-california-training-data-disclosure-appeal-20261118",
       "dzen_title": "Маск пошёл в суд, чтобы не раскрывать, на чём обучали Grok",
       "x_text": "У @grok теперь секреты уровня Coca-Cola. 🥤\n\nКомпания @elonmusk (@xai) судится с генпрокурором Калифорнии @AGRobBonta из-за закона, требующего раскрывать сведения об обучающих данных нейросетей. Юристы xAI считают их коммерческой тайной.",
@@ -5077,27 +5098,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "wyoming-ai-cyberattacks-emergency-20261228",
-      "dzen_title": "В США уже четвёртый штат объявил ЧП из-за хакеров с нейросетями",
-      "x_text": "Вайоминг стал четвёртым штатом США, объявившим ЧП на фоне ИИ-кибератак. Подтверждена кража персональных данных. К расследованию и восстановлению госуслуг привлечены Национальная гвардия и @CISAgov. Некоторые документы снова принимают на бумаге.",
-      "status": "approved",
-      "with_image": false
-    },
-    {
-      "id": "claude-opus-scientific-data-omission-20261225",
-      "dzen_title": "Учёные доверили Claude научные данные и обнаружили, что часть из них пропала",
-      "x_text": "@WUFang40615703 рассказал, что Claude Opus без предупреждения исключила данные о белках из научного набора. @_sholtodouglas из @AnthropicAI указал на аналогичные случаи внутри компании. @nfusi сообщил о похожем поведении GPT-6.3 Astra.",
-      "status": "approved",
-      "with_image": false
-    },
-    {
-      "id": "cryptographers-ai-research-restrictions-open-letter-20261211",
-      "dzen_title": "Учёные предупредили, что запреты для нейросетей могут сыграть на руку хакерам",
-      "x_text": "Более 300 криптографов попросили @OpenAI и @AnthropicAI предоставить контролируемый доступ к передовым моделям. Учёные опасаются, что фильтры мешают независимым проверкам шифрования. OpenAI готовит пилот Daybreak for Cryptography.",
-      "status": "approved",
-      "with_image": false
     }
   ]
 }
