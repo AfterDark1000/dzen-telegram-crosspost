@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1798546706
+    "verified_at": 1798633080
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -5072,9 +5072,12 @@
       "id": "yandex-search-fusion-20261222",
       "dzen_title": "Яндекс придумал, как удержать пользователей в поиске. Владельцам сайтов это вряд ли понравится",
       "x_text": "@yandexcom открыла Лабораторию Поиска: «Фьюжн» собирает уникальные страницы под запрос, интерактивные блоки показывают модели и схемы прямо в выдаче. Доступ по заявке. Ссылки на источники сохраняются внутри разделов.",
-      "status": "approved",
+      "status": "queued",
       "include_dzen_link": false,
-      "with_image": false
+      "with_image": false,
+      "dzen_id": "6b2f69c115365648fa3de777",
+      "dzen_url": "https://dzen.ru/a/ay9pwRU2Vkj6Ped3",
+      "buffer_post_id": "6b34f67e6fcef7f14cf28379"
     },
     {
       "id": "yeon-sang-ho-paradise-lost-ai-son-20261116",
