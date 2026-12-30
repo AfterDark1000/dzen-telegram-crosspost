@@ -32,6 +32,17 @@
       "excerpt": "В прошлом году российские дети просили Деда Мороза подарить им десять килограммов золота, центнер пельменей и сто тысяч порций эскимо. Для пап некоторые загадали закрытие ипотеки. Об этих желаниях стало известно благодаря искусственному интеллекту, который принимал звонки от детей..."
     },
     {
+      "dzen_id": "6b33c08bdf70010cca1cd751",
+      "title": "NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт",
+      "dzen_url": "https://dzen.ru/a/azPAi99wAQzKHNdR",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-30T11:02:30+00:00",
+      "excerpt": "Исследователи NVIDIA решили повторить гоночный ролик, которым OpenAI похвасталась при представлении GPT-Ada. По их расчётам, одни только обращения к нейросетям обошлись бы в $4518,60. 24 декабря разработчик проекта Юйкан Чэнь опубликовал результаты эксперимента Rally in the Rain. Вместо ещё недоступной широкой публике модели OpenAI команда воспользовалась GPT-6.3 Astra и системой управления ИИ-агентами Nano Code2Vide"
+    },
+    {
       "dzen_id": "6b33536ccfab582458dfe6a5",
       "title": "Она не умеет читать, зато учит роботов работать. В Китае появилась новая профессия",
       "dzen_url": "https://dzen.ru/a/azNTbM-rWCRY3-al",
@@ -8189,11 +8200,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 753,
-    "fully_titled_from_archived_public_feed": 698,
+    "total_cataloged_editorial_publications": 754,
+    "fully_titled_from_archived_public_feed": 699,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-30",
-  "coverage": "753 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "754 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
