@@ -674,6 +674,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/friend-ai-pendant-999-subscription-20261224/cover.jpg",
+      "sha256": "3b8f1884ec77bf3176b87a3989c92d72a40cc49802669976b65d4db2eac8f13a",
+      "confirmed_at_utc": "2026-12-30T06:29:08Z",
+      "publication_url": "https://dzen.ru/a/azFWIRU2Vkj6SQJ0",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b31562115365648fa490274_6b3156219450671536b89ca8/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/frontiercs-2-ai-research-code-20261202/cover.jpg",
       "sha256": "a1d0d99c5a43456dd585f2eb4aa15a8646c5828e99a41dde590723d0499d2cfb",
       "confirmed_at_utc": "2026-12-09T11:24:12Z",
@@ -943,6 +951,14 @@
       "confirmed_at_utc": "2026-12-22T23:08:28Z",
       "publication_url": "https://dzen.ru/a/aynEC99wAQzK3ECg",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b29c40bdf70010ccadc40a0_6b29c40b7b92a35b7f34b78c/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/martin-casado-grokbot-smart-home-20261220/cover.jpg",
+      "sha256": "23a4ce13d6cb8ee9a1673931ff66349c680f79567fbd0bb0dd8188527e33b920",
+      "confirmed_at_utc": "2026-12-30T06:29:08Z",
+      "publication_url": "https://dzen.ru/a/azE5rc-rWCRY2QwU",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b3139adcfab582458d90c14_6b3139ada0e9c15ea2784cd6/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
