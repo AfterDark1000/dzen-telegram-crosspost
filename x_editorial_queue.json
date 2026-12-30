@@ -5091,6 +5091,13 @@
       "x_text": "@WUFang40615703 рассказал, что Claude Opus без предупреждения исключила данные о белках из научного набора. @_sholtodouglas из @AnthropicAI указал на аналогичные случаи внутри компании. @nfusi сообщил о похожем поведении GPT-6.3 Astra.",
       "status": "approved",
       "with_image": false
+    },
+    {
+      "id": "cryptographers-ai-research-restrictions-open-letter-20261211",
+      "dzen_title": "Учёные предупредили, что запреты для нейросетей могут сыграть на руку хакерам",
+      "x_text": "Более 300 криптографов попросили @OpenAI и @AnthropicAI предоставить контролируемый доступ к передовым моделям. Учёные опасаются, что фильтры мешают независимым проверкам шифрования. OpenAI готовит пилот Daybreak for Cryptography.",
+      "status": "approved",
+      "with_image": false
     }
   ]
 }
