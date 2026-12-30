@@ -32,6 +32,17 @@
       "excerpt": "В прошлом году российские дети просили Деда Мороза подарить им десять килограммов золота, центнер пельменей и сто тысяч порций эскимо. Для пап некоторые загадали закрытие ипотеки. Об этих желаниях стало известно благодаря искусственному интеллекту, который принимал звонки от детей..."
     },
     {
+      "dzen_id": "6b33dce7df70010cca1db100",
+      "title": "Нейросеть превратила настольный хоккей в спортивную трансляцию с неожиданным финалом",
+      "dzen_url": "https://dzen.ru/a/azPc599wAQzKHbEA",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-30T15:01:39+00:00",
+      "excerpt": "Симон Эдвардссон обыграл сына в настольный хоккей со счётом 3:2. Однако электронный судья засчитал только шайбы ребёнка. 23 декабря сооснователь V7 рассказал, как проводит рождественские каникулы на севере Швеции. Из-за травмы ноги он не мог покататься на лыжах вместе с семьёй, поэтому занялся подаренным детям настольным хоккеем. После нескольких партий отец решил устроить им настоящую спортивную трансляцию с коммент"
+    },
+    {
       "dzen_id": "6b33c08bdf70010cca1cd751",
       "title": "NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт",
       "dzen_url": "https://dzen.ru/a/azPAi99wAQzKHNdR",
@@ -8200,11 +8211,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 754,
-    "fully_titled_from_archived_public_feed": 699,
+    "total_cataloged_editorial_publications": 755,
+    "fully_titled_from_archived_public_feed": 700,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-30",
-  "coverage": "754 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "755 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
