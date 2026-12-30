@@ -21,6 +21,17 @@
       "excerpt": "В прошлом году российские дети просили Деда Мороза подарить им десять килограммов золота, центнер пельменей и сто тысяч порций эскимо. Для пап некоторые загадали закрытие ипотеки. Об этих желаниях стало известно благодаря искусственному интеллекту, который принимал звонки от детей..."
     },
     {
+      "dzen_id": "6b33536ccfab582458dfe6a5",
+      "title": "Она не умеет читать, зато учит роботов работать. В Китае появилась новая профессия",
+      "dzen_url": "https://dzen.ru/a/azNTbM-rWCRY3-al",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-30T07:02:19+00:00",
+      "excerpt": "51-летняя Чжан Юньлин никогда не пользовалась искусственным интеллектом, а её телефон годится только для звонков. Она не умеет читать и писать. В середине декабря журналисты China Youth Daily встретили её в бильярдной уезда Дамин, в китайской провинции Хэбэй. Там женщина записывает обучающие видео для будущих роботов. За восьмичасовую смену ей платят 100 юаней. На голове у Чжан Юньлин закреплено устройство с пятью от"
+    },
+    {
       "dzen_id": "6b3171b5df70010cca0d52e3",
       "title": "Ваш ИИ научился переписываться с чужим. Что он может рассказать о вас?",
       "dzen_url": "https://dzen.ru/a/azFxtd9wAQzKDVLj",
@@ -8167,11 +8178,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 751,
-    "fully_titled_from_archived_public_feed": 696,
+    "total_cataloged_editorial_publications": 752,
+    "fully_titled_from_archived_public_feed": 697,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-30",
-  "coverage": "751 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "752 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
