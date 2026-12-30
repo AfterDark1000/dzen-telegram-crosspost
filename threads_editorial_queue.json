@@ -5946,8 +5946,11 @@
       "id": "tinyrink-ai-table-hockey-commentator-20261223",
       "dzen_title": "Нейросеть превратила настольный хоккей в спортивную трансляцию с неожиданным финалом",
       "threads_text": "ХОККЕЙ с ИИ-комментатором. Для домашнего ХОККЕЯ понадобилась нейросеть размером 19 КБ.\n\nОтец подвесил iPhone над детской игрой, обучил телефон следить за шайбой и подготовил 197 голосовых фрагментов. Правда, победу отца со счётом 3:2 программа превратила в поражение 0:2.\n\nКажется, сын уже определился с любимым судьёй.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b33dce7df70010cca1db100",
+      "dzen_url": "https://dzen.ru/a/azPc599wAQzKHbEA",
+      "threads_post_id": "18347921530260869"
     },
     {
       "id": "together-ai-agent-github-prompt-leak-20261121",
