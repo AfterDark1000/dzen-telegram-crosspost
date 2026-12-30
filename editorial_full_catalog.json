@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b34c813df70010cca23c16e",
+      "title": "OpenAI спросила пользователей, чего они хотят в 2027 году, и получила неудобный ответ",
+      "dzen_url": "https://dzen.ru/a/azTIE99wAQzKI8Fu",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-30T09:07:53+00:00",
+      "excerpt": "29 декабря руководитель команды Codex Тибо Соттио спросил в X, какие проблемы OpenAI стоит исправить в первую очередь в следующем году. К утру 30 декабря под его сообщением набралось более 11 тысяч ответов. Одни просили улучшить память нейросетей и исправить работу приложения. Другие напоминали, что для использования всех этих возможностей сначала нужно перестать упираться в счётчик. На следующий день Соттио объявил"
+    },
+    {
       "dzen_id": "6b342da515365648fa5b707b",
       "title": "ИИ-Деда Мороза попросили закрыть папину ипотеку",
       "dzen_url": "https://dzen.ru/a/azQtpRU2Vkj6W3B7",
@@ -8178,11 +8189,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 752,
-    "fully_titled_from_archived_public_feed": 697,
+    "total_cataloged_editorial_publications": 753,
+    "fully_titled_from_archived_public_feed": 698,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-30",
-  "coverage": "752 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "753 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
