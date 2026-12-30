@@ -3117,9 +3117,12 @@
       "id": "mistral-vibe-max-weekly-limits-20261223",
       "dzen_title": "Mistral запустила подписку за $75. Даже на ней есть недельный лимит",
       "x_text": "@MistralAI предложила Vibe Max за $74,99 в месяц (Pro — $14,99). В 5 раз больше использования Vibe и отдельной квоты API. Недельный лимит действует на обоих тарифах. После его исчерпания можно продолжить работу за платные кредиты.",
-      "status": "approved",
+      "status": "queued",
       "include_dzen_link": false,
-      "with_image": false
+      "with_image": true,
+      "dzen_id": "6b2f0e0e15365648fa3bc901",
+      "dzen_url": "https://dzen.ru/a/ay8ODhU2Vkj6O8kB",
+      "buffer_post_id": "6b344dc32a68e87cc698b8d9"
     },
     {
       "id": "mit-ai-risk-mitigation-2206-20261112",
