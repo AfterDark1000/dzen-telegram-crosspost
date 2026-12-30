@@ -2004,6 +2004,13 @@
       "include_dzen_link": false
     },
     {
+      "id": "google-gemini-christmas-model-code-theft-20261229",
+      "dzen_title": "На Рождество хакер украл код двух нейросетей Google",
+      "x_text": "@Google подтвердила взлом тестовой среды 24–25 декабря: хакер скопировал код Gemini 4 Hydrogen и Carbon. Carbon сперва доверяли специалистам по кибербезопасности. Об утечке весов не сообщалось, сервисы работают.",
+      "status": "approved",
+      "with_image": false
+    },
+    {
       "id": "google-gemini-decision-1-20261111",
       "dzen_title": "Google выпустила ИИ, который отвечает на тысячу вопросов без слов",
       "x_text": "@Google и @GoogleDeepMind выпустили Gemini Decision 1 в @GoogleAIStudio: до 1000 проверок за запрос, ответы — вероятности вместо текста. Заявленные 150–250 мс измерены Google на меньших наборах вопросов. Цена — $0,10 за 1 млн входных токенов.",
@@ -5070,13 +5077,6 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
-    },
-    {
-      "id": "google-gemini-christmas-model-code-theft-20261229",
-      "dzen_title": "На Рождество хакер украл код двух нейросетей Google",
-      "x_text": "@Google подтвердила взлом тестовой среды 24–25 декабря: хакер скопировал код Gemini 4 Hydrogen и Carbon. Carbon сперва доверяли специалистам по кибербезопасности. Об утечке весов не сообщалось, сервисы работают.",
-      "status": "approved",
-      "with_image": false
     }
   ]
 }
