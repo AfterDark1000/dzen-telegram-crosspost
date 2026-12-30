@@ -4289,8 +4289,11 @@
       "id": "nvidia-nano-code2video-rally-20261224",
       "dzen_title": "NVIDIA сняла 40 секунд кино с помощью ИИ и показала счёт",
       "threads_text": "ИИ снял КИНО на 40 секунд. За это КИНО насчитали $4519 только за работу нейросетей.\n\nNVIDIA повторила гоночный ролик GPT-Ada с помощью GPT-6.3 Astra. На создание сцены ушло 6,28 млрд токенов. По техническому журналу видно, что работу дважды прерывали для исправлений сцены.\n\nУ виртуальной съёмочной группы уже вполне голливудский аппетит.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b33c08bdf70010cca1cd751",
+      "dzen_url": "https://dzen.ru/a/azPAi99wAQzKHNdR",
+      "threads_post_id": "17960736723037714"
     },
     {
       "id": "nvidia-nemotron-35-retriever-20261022",
