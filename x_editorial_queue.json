@@ -11,13 +11,6 @@
   "buffer_last_api_ok_at": 1795997891,
   "items": [
     {
-      "id": "openai-holiday-resets-user-demands-20261230",
-      "dzen_title": "OpenAI спросила пользователей, чего они хотят в 2027 году, и получила неудобный ответ",
-      "x_text": "@thsottiaux спросил, что улучшить в 2027 году. Из 388 конкретных пожеланий в выборке @CodexUpdate 116 касались лимитов и тарифов. Пять праздничных сбросов @OpenAI подряд заканчиваются, общий лимит ChatGPT и Codex остаётся.",
-      "status": "approved",
-      "with_image": false
-    },
-    {
       "id": "8vc-safer-human-medicine-macaques-20261027",
       "dzen_title": "Макаки по $20 тысяч: фонд сооснователя Palantir вложил $20 млн в проект фермы",
       "x_text": "Фонд @8vc сооснователя Palantir Джо Лонсдейла вложил $20 млн в проект на 30 тысяч лабораторных макак. Комплекс в Джорджии пока не построен: протесты и суд. Тем временем FDA расширяет применение ИИ-моделей и других альтернатив опытам на животных.",
@@ -3821,6 +3814,13 @@
       "dzen_url": "https://dzen.ru/a/avAcBCzytQmkia_g",
       "buffer_post_id": "6af05a7e229bf05dafa950f9",
       "with_image": true
+    },
+    {
+      "id": "openai-holiday-resets-user-demands-20261230",
+      "dzen_title": "OpenAI спросила пользователей, чего они хотят в 2027 году, и получила неудобный ответ",
+      "x_text": "@thsottiaux спросил, что улучшить в 2027 году. Из 388 конкретных пожеланий в выборке @CodexUpdate 116 касались лимитов и тарифов. Пять праздничных сбросов @OpenAI подряд заканчиваются, общий лимит ChatGPT и Codex остаётся.",
+      "status": "approved",
+      "with_image": false
     },
     {
       "id": "openai-images-2-6-gif-20261104",
