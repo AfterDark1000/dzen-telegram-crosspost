@@ -474,6 +474,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/china-robot-human-data-workers-20261227/cover.jpg",
+      "sha256": "1908435fc13ed2a71bfdb602ac7d0f37d92c9048dcb0c5a0d21eeeb359f757ba",
+      "confirmed_at_utc": "2026-12-30T19:33:26Z",
+      "publication_url": "https://dzen.ru/a/azNTbM-rWCRY3-al",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b33536ccfab582458dfe6a5_6b33536cd48ca10b64a8d6e1/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/china-telecom-xing4-huawei-20261126/cover.jpg",
       "sha256": "54dfe90ae06de8a63f19baaa776cb8461fa57f745d7a2a68f4fc216d18b0a25d",
       "confirmed_at_utc": "2026-12-02T02:32:11Z",
@@ -1154,6 +1162,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/nvidia-nano-code2video-rally-20261224/cover.jpg",
+      "sha256": "3a2d6a600cfe492f2c2ed28963d656842f1d92ccf9811abfc97ffb6f577c4bb8",
+      "confirmed_at_utc": "2026-12-30T19:33:26Z",
+      "publication_url": "https://dzen.ru/a/azPAi99wAQzKHNdR",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b33c08bdf70010cca1cd751_6b33c08b20b7d6526f7f0c29/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/nvidia-spacex-kyber-galaxy-20261201/cover.jpg",
       "sha256": "19f8278c3b1e4ed3aaeebbbdda131d0522ed84df5a7a6b2675a7ffbb932c7d4e",
       "confirmed_at_utc": "2026-12-09T11:24:12Z",
@@ -1279,6 +1295,14 @@
       "confirmed_at_utc": "2026-12-25T13:48:56Z",
       "publication_url": "https://dzen.ru/a/aytVoN9wAQzK5qLs",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b2b55a0df70010ccae6a2ec_6b2b55a0d48ca10b64a78808/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/openai-holiday-resets-user-demands-20261230/cover.jpg",
+      "sha256": "d6eb9352ae35b71c4ef55673265443a1bf1db6171b1d8294582d6a76f9510943",
+      "confirmed_at_utc": "2026-12-30T19:33:26Z",
+      "publication_url": "https://dzen.ru/a/azTIE99wAQzKI8Fu",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b34c813df70010cca23c16e_6b34c8139450671536b93af4/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -1527,6 +1551,14 @@
       "confirmed_at_utc": "2026-12-15T13:58:03Z",
       "publication_url": "https://dzen.ru/a/ax7j_8d-fTJLJIMR",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b1ee3ffc77e7d324b248311_6b1ee400d48ca10b64a561e2/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/tbank-ai-father-frost-phone-20261223/cover.jpg",
+      "sha256": "caf4059c3bc289d8f41253de26721bd5e9a5bf4e1935b68bd28748f21a3046f1",
+      "confirmed_at_utc": "2026-12-30T19:33:26Z",
+      "publication_url": "https://dzen.ru/a/azQtpRU2Vkj6W3B7",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b342da515365648fa5b707b_6b342da59d327f0eb04dd040/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
