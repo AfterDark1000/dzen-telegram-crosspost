@@ -5098,6 +5098,13 @@
       "dzen_url": "https://dzen.ru/a/avaTGlALcjWVeERd",
       "buffer_post_id": "6af6abc5c1a0010a5b01a317",
       "with_image": true
+    },
+    {
+      "id": "trace-act-open-models-identity-coalition-20261223",
+      "dzen_title": "В США разгорелась борьба за право скачивать нейросети анонимно",
+      "x_text": "@huggingface и @mozilla участвуют в формировании коалиции против TRACE Act. Законопроект США предлагает регистрировать пользователей некоторых зарубежных моделей ИИ и сохранять сведения об их загрузках. Сторонники открытых моделей готовятся к работе с новым Конгрессом.",
+      "status": "approved",
+      "with_image": false
     }
   ]
 }
