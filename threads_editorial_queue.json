@@ -1603,8 +1603,11 @@
       "id": "claude-code-ai-fleet-root-servers-20261217",
       "dzen_title": "Администратор доверил Claude управление тремя сотнями рабочих серверов",
       "threads_text": "ИИ-АДМИН получил доступ к 300+ рабочим серверам.\n\nЧто случилось, когда ИИ-АДМИН перестал спрашивать разрешения на каждую команду?\n\nОднажды отключил себе VPN. Тоже хочет домой пораньше.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b34a8eedf70010cca22e5f7",
+      "dzen_url": "https://dzen.ru/a/azSo7t9wAQzKIuX3",
+      "threads_post_id": "18123315838796455"
     },
     {
       "id": "claude-code-email-user-agent-leak-20261105",
