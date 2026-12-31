@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1798633080
+    "verified_at": 1798719499
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -479,9 +479,12 @@
       "id": "amazon-artificial-altman-film-20261224",
       "dzen_title": "Amazon сняла фильм про Сэма Альтмана за $45 млн. А потом отказалась его выпускать",
       "x_text": "Amazon отказалась выпускать $45-миллионный фильм Artificial про Сэма Альтмана после просмотра главы компании, сообщает WSJ. У Amazon и @OpenAI уже было крупное партнёрство. Картину с Эндрю Гарфилдом и Юрой Борисовым выпускает @neonrated.",
-      "status": "approved",
+      "status": "queued",
       "include_dzen_link": false,
-      "with_image": false
+      "with_image": false,
+      "dzen_id": "6b3063be15365648fa438300",
+      "dzen_url": "https://dzen.ru/a/azBjvhU2Vkj6Q4MA",
+      "buffer_post_id": "6b3648120ddb17bb3e67d8ee"
     },
     {
       "id": "amazon-autocorrode-isabelle-20261118",
