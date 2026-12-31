@@ -21,6 +21,17 @@
       "excerpt": "29 декабря руководитель команды Codex Тибо Соттио спросил в X, какие проблемы OpenAI стоит исправить в первую очередь в следующем году. К утру 30 декабря под его сообщением набралось более 11 тысяч ответов. Одни просили улучшить память нейросетей и исправить работу приложения. Другие напоминали, что для использования всех этих возможностей сначала нужно перестать упираться в счётчик. На следующий день Соттио объявил"
     },
     {
+      "dzen_id": "6b3488ffcfab582458e4063a",
+      "title": "В приложении Claude обнаружили скрытую проверку компьютера",
+      "dzen_url": "https://dzen.ru/a/azSI_8-rWCRY5AY6",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-31T12:01:42+00:00",
+      "excerpt": "Разработчик китайского проекта LiteLoaderCC, известный под псевдонимом Wild Variable, изучил декабрьскую версию Claude Desktop для Windows. В установочном пакете он нашёл зашифрованный модуль Umber Finch размером около 250 КБ. Программа получала от серверов Anthropic разрешение на запуск и могла обследовать компьютер, на котором была установлена. В отчёте от 25 декабря исследователь описал, как ему удалось записать о"
+    },
+    {
       "dzen_id": "6b34691ecfab582458e39c85",
       "title": "Claude предсказала 18 событий 2027 года с точностью до дня",
       "dzen_url": "https://dzen.ru/a/azRpHs-rWCRY45yF",
@@ -8233,11 +8244,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 757,
-    "fully_titled_from_archived_public_feed": 702,
+    "total_cataloged_editorial_publications": 758,
+    "fully_titled_from_archived_public_feed": 703,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-31",
-  "coverage": "757 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "758 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
