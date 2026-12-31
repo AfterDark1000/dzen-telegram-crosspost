@@ -1586,6 +1586,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/tinyrink-ai-table-hockey-commentator-20261223/cover.jpg",
+      "sha256": "b90f3c65f72f952dc64497cb899a51785f8cb11f34bb1fe79e68e6ebca392a31",
+      "confirmed_at_utc": "2026-12-31T06:23:35Z",
+      "publication_url": "https://dzen.ru/a/azPc599wAQzKHbEA",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b33dce7df70010cca1db100_6b33dce7670c6f3420ce5a73/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/tracebit-ai-hackers-game-decoys-20261211/cover.jpg",
       "sha256": "7cbebafbe8cf4c35bb7b5ba4cddb3350e5cd475d252f74a46336a6d191aa1315",
       "confirmed_at_utc": "2026-12-19T17:06:47Z",
