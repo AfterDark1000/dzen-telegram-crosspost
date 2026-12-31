@@ -21,6 +21,17 @@
       "excerpt": "29 декабря руководитель команды Codex Тибо Соттио спросил в X, какие проблемы OpenAI стоит исправить в первую очередь в следующем году. К утру 30 декабря под его сообщением набралось более 11 тысяч ответов. Одни просили улучшить память нейросетей и исправить работу приложения. Другие напоминали, что для использования всех этих возможностей сначала нужно перестать упираться в счётчик. На следующий день Соттио объявил"
     },
     {
+      "dzen_id": "6b34691ecfab582458e39c85",
+      "title": "Claude предсказала 18 событий 2027 года с точностью до дня",
+      "dzen_url": "https://dzen.ru/a/azRpHs-rWCRY45yF",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-31T07:36:14+00:00",
+      "excerpt": "27 декабря Кевин Сюй, руководитель компании Alpha AI, выложил в X минутный ролик с новостями следующего года. Для каждой нейросеть Claude Opus 5.6 указала день и вероятность события. Сам Сюй утверждает, что на подготовку прогноза ушло семь часов. «Я попросил Opus 5.6 предсказать 2027 год», — написал Сюй. Ролик оформлен как дайджест будущих событий: на экране сменяются даты и заголовки, за кадром голос читает новости."
+    },
+    {
       "dzen_id": "6b3449f2df70010cca207552",
       "title": "Хакеры поручили нейросетям воровать деньги и не сразу поняли, что те натворили",
       "dzen_url": "https://dzen.ru/a/azRJ8t9wAQzKIHVS",
@@ -8222,11 +8233,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 756,
-    "fully_titled_from_archived_public_feed": 701,
+    "total_cataloged_editorial_publications": 757,
+    "fully_titled_from_archived_public_feed": 702,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2026-12-31",
-  "coverage": "756 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "757 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
