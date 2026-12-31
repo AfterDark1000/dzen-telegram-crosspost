@@ -1654,8 +1654,11 @@
       "id": "claude-kevin-xu-2027-predictions-20261227",
       "dzen_title": "Claude предсказала 18 событий 2027 года с точностью до дня",
       "threads_text": "ИИ составил НОВОСТИ из будущего 🔮\n\nКевин Сюй дал Claude семь часов на прогноз 2027 года. Нейросеть выдала 18 НОВОСТЕЙ с датами и процентами: от увольнений в Amazon до подтверждения существования инопланетян.\n\nИнопланетянам достался один процент и собственный выпуск новостей. 👽",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b34691ecfab582458e39c85",
+      "dzen_url": "https://dzen.ru/a/azRpHs-rWCRY45yF",
+      "threads_post_id": "18120565706522173"
     },
     {
       "id": "claude-opus-scientific-data-omission-20261225",
