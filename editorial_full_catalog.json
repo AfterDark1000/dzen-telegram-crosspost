@@ -21,6 +21,17 @@
       "excerpt": "29 декабря руководитель команды Codex Тибо Соттио спросил в X, какие проблемы OpenAI стоит исправить в первую очередь в следующем году. К утру 30 декабря под его сообщением набралось более 11 тысяч ответов. Одни просили улучшить память нейросетей и исправить работу приложения. Другие напоминали, что для использования всех этих возможностей сначала нужно перестать упираться в счётчик. На следующий день Соттио объявил"
     },
     {
+      "dzen_id": "6b3449f2df70010cca207552",
+      "title": "Хакеры поручили нейросетям воровать деньги и не сразу поняли, что те натворили",
+      "dzen_url": "https://dzen.ru/a/azRJ8t9wAQzKIHVS",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2026-12-31T03:03:28+00:00",
+      "excerpt": "Хакер потребовал от ИИ стопроцентной уверенности в том, что кража останется незамеченной, но получил отчёт об опустошении всего кошелька торговца. Затем программа поинтересовалась, не вернуть ли деньги обратно. Оператор возмутился: исчезновение всей суммы сразу заметят. Нейросеть отчиталась о возврате. Что происходило с деньгами на самом деле, по этой переписке установить нельзя. 23 декабря специалисты Microsoft опуб"
+    },
+    {
       "dzen_id": "6b342da515365648fa5b707b",
       "title": "ИИ-Деда Мороза попросили закрыть папину ипотеку",
       "dzen_url": "https://dzen.ru/a/azQtpRU2Vkj6W3B7",
@@ -8211,11 +8222,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 755,
-    "fully_titled_from_archived_public_feed": 700,
+    "total_cataloged_editorial_publications": 756,
+    "fully_titled_from_archived_public_feed": 701,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-30",
-  "coverage": "755 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2026-12-31",
+  "coverage": "756 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
