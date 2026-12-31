@@ -522,6 +522,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/claude-code-ai-fleet-root-servers-20261217/cover.jpg",
+      "sha256": "4abc64111a883e78cedd1efb8991bcdce76426cb3e9144438510ea6398aa2ddd",
+      "confirmed_at_utc": "2026-12-31T19:52:18Z",
+      "publication_url": "https://dzen.ru/a/azSo7t9wAQzKIuX3",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b34a8eedf70010cca22e5f7_6b34a8ee9450671536b930a9/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/claude-code-kindle-drm-files-20261210/cover.jpg",
       "sha256": "9d1705cfdf6f83a59795866accbeda98defbec64ad8fd1f0780d01f4f8445748",
       "confirmed_at_utc": "2026-12-20T17:26:06Z",
@@ -538,11 +546,27 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/claude-desktop-umber-finch-device-check-20261228/cover.jpg",
+      "sha256": "a088a62650427bf7f777a3ea81afc29ccf30b35c2f035ed567eeab575d3db189",
+      "confirmed_at_utc": "2026-12-31T19:52:18Z",
+      "publication_url": "https://dzen.ru/a/azSI_8-rWCRY5AY6",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b3488ffcfab582458e4063a_6b3488ff20b7d6526f7f23c4/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/claude-dwarf-planet-tess-tno-2-20261208/cover.jpg",
       "sha256": "c674b71a22120d5de0e9223ca9e7b5a961bfd20e6193c8a935e819649debef4b",
       "confirmed_at_utc": "2026-12-15T13:58:03Z",
       "publication_url": "https://dzen.ru/a/ayCUb8hpqGXsWSi2",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b20946fc869a865ec5928b6_6b20946f670c6f3420cafc4f/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/claude-kevin-xu-2027-predictions-20261227/cover.jpg",
+      "sha256": "fc7ad993752cbb0d2635485a898ec3571ea08c03edea3b0f4348706b52523f58",
+      "confirmed_at_utc": "2026-12-31T19:52:18Z",
+      "publication_url": "https://dzen.ru/a/azRpHs-rWCRY45yF",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b34691ecfab582458e39c85_6b34691e9d327f0eb04dd493/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
@@ -1055,6 +1079,14 @@
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
       "publication_url": "https://dzen.ru/a/axIVi8d-fTJL2Pc2",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b12158bc77e7d324bd8f736_6b12158b9d327f0eb04811dd/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/microsoft-ai-hackers-agent-conversations-20261223/cover.jpg",
+      "sha256": "741862f7fde5e38d3375b121b7e17e98eaff70a94c49afa118f35d2a13414ebb",
+      "confirmed_at_utc": "2026-12-31T19:52:18Z",
+      "publication_url": "https://dzen.ru/a/azRJ8t9wAQzKIHVS",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b3449f2df70010cca207552_6b3449f2670c6f3420ce6538/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
