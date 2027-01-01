@@ -778,6 +778,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/google-gemini-christmas-model-code-theft-20261229/cover.jpg",
+      "sha256": "85a3613979d05b8e9f3ea5e8ee2c36ca403813350487c06a33524887ce4bf02d",
+      "confirmed_at_utc": "2027-01-01T19:53:35Z",
+      "publication_url": "https://dzen.ru/a/azXMZt9wAQzKKn56",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b35cc66df70010cca2a7e7a_6b35cc66d48ca10b64a94da9/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/google-gemini-ftc-child-privacy-20261216/cover.jpg",
       "sha256": "08461900d846cb8ad5defad887792e5dc33422f07caddd2abbd6749e651f4550",
       "confirmed_at_utc": "2026-12-23T13:52:49Z",
@@ -898,6 +906,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/human-ai-collective-creativity-story-experiment-20261208/cover.jpg",
+      "sha256": "440064240d5466bd188449effe0bf4a37076a0aa2c3fc3902f257216235f1bf7",
+      "confirmed_at_utc": "2027-01-01T19:53:35Z",
+      "publication_url": "https://dzen.ru/a/azVjNCFpR2ZlvuRh",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b3563342169476665bee461_6b35633420b7d6526f7f5b81/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ibm-ai-peer-pressure-20261210/cover.jpg",
       "sha256": "a65c57e155b96b332e8fc8cbb03dfdabb5a4f2c560c53b023953cced0e2db80d",
       "confirmed_at_utc": "2026-12-18T05:24:57Z",
@@ -911,6 +927,14 @@
       "confirmed_at_utc": "2026-12-10T03:03:34Z",
       "publication_url": "https://dzen.ru/a/axivbDTgv3nku2-M",
       "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b18af6c34e0bf79e4bb6f8c_6b18af6c7b92a35b7f31d727/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
+      "path": "assets/dzen/irregular-ai-agents-monitoring-feedback-20261126/cover.jpg",
+      "sha256": "1b0182145322fd1d9743a35af399a8aff5380eeb90d1dca72b363126f46099ef",
+      "confirmed_at_utc": "2027-01-01T19:53:35Z",
+      "publication_url": "https://dzen.ru/a/azWNXM-rWCRY53s3",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b358d5ccfab582458e77b37_6b358d5c20b7d6526f7f5e73/scale_1200",
       "evidence": "automatic_verified_platform_copy"
     },
     {
