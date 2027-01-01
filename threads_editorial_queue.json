@@ -2586,8 +2586,11 @@
       "id": "google-gemini-christmas-model-code-theft-20261229",
       "dzen_title": "На Рождество хакер украл код двух нейросетей Google",
       "threads_text": "В Рождество хакер украл КОД двух нейросетей Google Gemini 4.\n\nОдна из них, Carbon, изначально была доступна ограниченному кругу специалистов по кибербезопасности.\n\nКомпания подтвердила взлом. Что именно содержал похищенный КОД и попали ли в чужие руки веса моделей, пока неизвестно.\n\nДед Мороз в этом году промахнулся адресом.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b35cc66df70010cca2a7e7a",
+      "dzen_url": "https://dzen.ru/a/azXMZt9wAQzKKn56",
+      "threads_post_id": "18102598064701274"
     },
     {
       "id": "google-gemini-decision-1-20261111",
