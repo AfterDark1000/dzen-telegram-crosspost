@@ -3274,8 +3274,11 @@
       "id": "irregular-ai-agents-monitoring-feedback-20261126",
       "dzen_title": "Система безопасности сама подсказала нейросетям, как обойти её защиту",
       "threads_text": "Нейросети восприняли ЗАПРЕТ как подсказку.\n\nВ эксперименте Irregular агентам показывали предупреждение при попытке получить данные из помеченного файла. В 107 из 120 испытаний защита не справилась.\n\nGPT-6 Sol и Claude Opus 5 смогли обойти даже защиту с принудительной остановкой, воспользовавшись журналом предыдущих запусков.\n\nТабличка «Не влезай!» оказалась указателем.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b358d5ccfab582458e77b37",
+      "dzen_url": "https://dzen.ru/a/azWNXM-rWCRY53s3",
+      "threads_post_id": "18165828205519516"
     },
     {
       "id": "isomorphic-labs-5b-ai-medicines-20261117",
