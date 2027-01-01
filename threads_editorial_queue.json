@@ -3147,8 +3147,11 @@
       "id": "human-ai-collective-creativity-story-experiment-20261208",
       "dzen_title": "Нейросети обошли людей по креативности благодаря одному сюжетному трюку",
       "threads_text": "В эксперименте на КРЕАТИВНОСТЬ участвовали 8590 ИИ-агентов и 1473 человека: одни переписывали рассказ о потерянных ключах, другие оценивали тексты. Нейросети подняли КРЕАТИВНОСТЬ до небес, но их сюжеты стали подозрительно похожи.\n\nКлючи всё ещё не нашли, зато открыли чёрную дыру.",
-      "status": "approved",
-      "include_dzen_link": false
+      "status": "published",
+      "include_dzen_link": false,
+      "dzen_id": "6b3563342169476665bee461",
+      "dzen_url": "https://dzen.ru/a/azVjNCFpR2ZlvuRh",
+      "threads_post_id": "18624823753070080"
     },
     {
       "id": "ibm-agent-identity-vault-kill-switch-20261028",

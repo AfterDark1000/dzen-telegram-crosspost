@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1798719499
+    "verified_at": 1798805892
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -2804,9 +2804,12 @@
       "id": "martin-casado-grokbot-smart-home-20261220",
       "dzen_title": "Инвестор дал нейросети $20 тысяч на создание собственного тела",
       "x_text": "Инвестор @martin_casado из @a16z выделил Grok Bot $20 тыс. на физическое воплощение ИИ. Агент заказывает детали умного дома, а Касадо устанавливает их по инструкциям. Пока система периодически сбоит. Второй проект — игра с самостоятельно живущими ИИ-персонажами.",
-      "status": "approved",
+      "status": "queued",
       "include_dzen_link": false,
-      "with_image": false
+      "with_image": false,
+      "dzen_id": "6b3139adcfab582458d90c14",
+      "dzen_url": "https://dzen.ru/a/azE5rc-rWCRY2QwU",
+      "buffer_post_id": "6b37998a5491fab3501f55e5"
     },
     {
       "id": "maryland-ai-cyberattacks-emergency-20261211",
