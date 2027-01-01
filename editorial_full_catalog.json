@@ -21,6 +21,17 @@
       "excerpt": "29 декабря Google сообщила о взломе собственной облачной инфраструктуры. Пока в США праздновали Рождество, злоумышленник проник в отдельную среду, где компания тестировала нейросети, и скопировал код двух моделей семейства Gemini 4: Hydrogen и Carbon..."
     },
     {
+      "dzen_id": "6b358d5ccfab582458e77b37",
+      "title": "Система безопасности сама подсказала нейросетям, как обойти её защиту",
+      "dzen_url": "https://dzen.ru/a/azWNXM-rWCRY53s3",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2027-01-01T15:48:35+00:00",
+      "excerpt": "Две нейросети добрались до данных, которые от них пытались скрыть, во всех 30 испытаниях. 26 ноября специалисты лаборатории кибербезопасности Irregular опубликовали результаты любопытного эксперимента..."
+    },
+    {
       "dzen_id": "6b3563342169476665bee461",
       "title": "Нейросети обошли людей по креативности благодаря одному сюжетному трюку",
       "dzen_url": "https://dzen.ru/a/azVjNCFpR2ZlvuRh",
@@ -8277,11 +8288,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 761,
-    "fully_titled_from_archived_public_feed": 706,
+    "total_cataloged_editorial_publications": 762,
+    "fully_titled_from_archived_public_feed": 707,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2027-01-01",
-  "coverage": "761 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "762 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
