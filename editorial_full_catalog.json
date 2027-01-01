@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b3563342169476665bee461",
+      "title": "Нейросети обошли людей по креативности благодаря одному сюжетному трюку",
+      "dzen_url": "https://dzen.ru/a/azVjNCFpR2ZlvuRh",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2027-01-01T11:39:10+00:00",
+      "excerpt": "Джон никак не мог найти ключи от дома. Выяснилось, что с ними играл его кот. С этой незамысловатой истории начался научный эксперимент, результаты которого 8 декабря опубликовал журнал PNAS. Исследователи..."
+    },
+    {
       "dzen_id": "6b34c813df70010cca23c16e",
       "title": "OpenAI спросила пользователей, чего они хотят в 2027 году, и получила неудобный ответ",
       "dzen_url": "https://dzen.ru/a/azTIE99wAQzKI8Fu",
@@ -8255,11 +8266,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 759,
-    "fully_titled_from_archived_public_feed": 704,
+    "total_cataloged_editorial_publications": 760,
+    "fully_titled_from_archived_public_feed": 705,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
-  "generated_date": "2026-12-31",
-  "coverage": "759 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "generated_date": "2027-01-01",
+  "coverage": "760 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
