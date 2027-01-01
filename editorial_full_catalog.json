@@ -10,6 +10,17 @@
   ],
   "entries": [
     {
+      "dzen_id": "6b35cc66df70010cca2a7e7a",
+      "title": "На Рождество хакер украл код двух нейросетей Google",
+      "dzen_url": "https://dzen.ru/a/azXMZt9wAQzKKn56",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2027-01-01T14:51:34+00:00",
+      "excerpt": "29 декабря Google сообщила о взломе собственной облачной инфраструктуры. Пока в США праздновали Рождество, злоумышленник проник в отдельную среду, где компания тестировала нейросети, и скопировал код двух моделей семейства Gemini 4: Hydrogen и Carbon..."
+    },
+    {
       "dzen_id": "6b3563342169476665bee461",
       "title": "Нейросети обошли людей по креативности благодаря одному сюжетному трюку",
       "dzen_url": "https://dzen.ru/a/azVjNCFpR2ZlvuRh",
@@ -8266,11 +8277,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 760,
-    "fully_titled_from_archived_public_feed": 705,
+    "total_cataloged_editorial_publications": 761,
+    "fully_titled_from_archived_public_feed": 706,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2027-01-01",
-  "coverage": "760 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "761 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
