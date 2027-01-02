@@ -1514,6 +1514,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/sam-altman-federal-ai-agency-intelligence-limits-20261223/cover.jpg",
+      "sha256": "c16920a0069f205fa2f116127c0ac1f0994a90fd537fc5ec04682e0cc16f9ee5",
+      "confirmed_at_utc": "2027-01-02T13:52:00Z",
+      "publication_url": "https://dzen.ru/a/azWtORU2Vkj6ZPWb",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b35ad3915365648fa64f59b_6b35ad3a20b7d6526f7f6016/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/sam-altman-singularity-ai-limits-20261206/cover.jpg",
       "sha256": "c8dc184d337ca212c9553f8753f15b4b6369a19759c5283c5425018a10d5f2c1",
       "confirmed_at_utc": "2026-12-10T03:03:34Z",
