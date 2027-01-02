@@ -130,6 +130,14 @@
       "evidence": "automatic_verified_platform_copy"
     },
     {
+      "path": "assets/dzen/ai-models-day-20261231/cover.jpg",
+      "sha256": "6f6426417374a88c7c14f3614bf9dc89946a329a470fcfeabb307e5a7336f3f5",
+      "confirmed_at_utc": "2027-01-02T06:17:48Z",
+      "publication_url": "https://dzen.ru/a/azf_et9wAQzKNsdz",
+      "platform_image_url": "https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_6b37ff7adf70010cca36c773_6b37ff7aa0e9c15ea2795b58/scale_1200",
+      "evidence": "automatic_verified_platform_copy"
+    },
+    {
       "path": "assets/dzen/ai-models-of-day-20261201-03/cover.jpg",
       "sha256": "36734383cd5f15b3369005678a3006fea3a11a9d15f54970c8ca8e41f9c30f4b",
       "confirmed_at_utc": "2026-12-05T20:31:06Z",
