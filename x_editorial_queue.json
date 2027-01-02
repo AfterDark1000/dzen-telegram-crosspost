@@ -6,7 +6,7 @@
   "buffer_channel_cache": {
     "id": "6ae430e82f1f5ed6481bba57",
     "org_id": "6ae430a739600737c5e127ad",
-    "verified_at": 1798805892
+    "verified_at": 1798849109
   },
   "buffer_last_api_ok_at": 1795997891,
   "items": [
@@ -1891,9 +1891,12 @@
       "id": "friend-ai-pendant-999-subscription-20261224",
       "dzen_title": "За дружбу с нейросетью теперь просят $999 в месяц",
       "x_text": "Основатель Friend @AviSchiffmann объявил подписку за $999 в месяц на ИИ-кулон вместо разовой покупки за $249. По его словам, вычисления обходятся в $500–900 на активного пользователя. Кулон слушает разговоры, распознаёт голоса и может оформлять покупки с согласия хозяина.",
-      "status": "approved",
+      "status": "queued",
       "include_dzen_link": false,
-      "with_image": false
+      "with_image": true,
+      "dzen_id": "6b31562115365648fa490274",
+      "dzen_url": "https://dzen.ru/a/azFWIRU2Vkj6SQJ0",
+      "buffer_post_id": "6b38425f7dc5efb27384e677"
     },
     {
       "id": "frontiercs-2-ai-research-code-20261202",
