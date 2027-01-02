@@ -21,6 +21,17 @@
       "excerpt": "В этот выпуск «Нейросетей дня» вошли три крупных обновления инструментов для работы с изображениями и видео. На одном конце спектра — модель, для которой разработчики рекомендуют восемь дорогих серверных видеокарт..."
     },
     {
+      "dzen_id": "6b35ec442169476665c0844e",
+      "title": "В США уже четвёртый штат объявил ЧП из-за хакеров с нейросетями",
+      "dzen_url": "https://dzen.ru/a/azXsRCFpR2ZlwIRO",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2027-01-02T07:15:19+00:00",
+      "excerpt": "Власти штата Вайоминг теперь принимают часть государственных документов по электронной почте и на бумаге. Даже официальный сайт губернатора пришлось отключить. 28 декабря губернатор Марк Гордон подписал указ о чрезвычайном положении № 2026-0013..."
+    },
+    {
       "dzen_id": "6b35cc66df70010cca2a7e7a",
       "title": "На Рождество хакер украл код двух нейросетей Google",
       "dzen_url": "https://dzen.ru/a/azXMZt9wAQzKKn56",
@@ -8310,11 +8321,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 764,
-    "fully_titled_from_archived_public_feed": 709,
+    "total_cataloged_editorial_publications": 765,
+    "fully_titled_from_archived_public_feed": 710,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2027-01-02",
-  "coverage": "764 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "765 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
