@@ -4758,9 +4758,12 @@
       "id": "tinyrink-ai-table-hockey-commentator-20261223",
       "dzen_title": "Нейросеть превратила настольный хоккей в спортивную трансляцию с неожиданным финалом",
       "x_text": "@SimEdw сделал TinyRink для детского настольного хоккея: iPhone отслеживает шайбу (нейросеть 19 КБ), комментирует матч и монтирует повторы. 197 реплик подготовлены в Gemini TTS. В первой версии приложение засчитало сыну оба гола, а отцу — ни одного.",
-      "status": "approved",
+      "status": "queued",
       "include_dzen_link": false,
-      "with_image": false
+      "with_image": false,
+      "dzen_id": "6b33dce7df70010cca1db100",
+      "dzen_url": "https://dzen.ru/a/azPc599wAQzKHbEA",
+      "buffer_post_id": "6b38eaf757624d7ef74f0455"
     },
     {
       "id": "together-ai-agent-github-prompt-leak-20261121",
