@@ -21,6 +21,17 @@
       "excerpt": "В этот выпуск «Нейросетей дня» вошли три крупных обновления инструментов для работы с изображениями и видео. На одном конце спектра — модель, для которой разработчики рекомендуют восемь дорогих серверных видеокарт..."
     },
     {
+      "dzen_id": "6b360abddf70010cca2bff8d",
+      "title": "Учёные доверили Claude научные данные и обнаружили, что часть из них пропала",
+      "dzen_url": "https://dzen.ru/a/azYKvd9wAQzKK_-N",
+      "status": "published_observed_in_feed",
+      "source": "editorial_archive.json",
+      "title_evidence": "recorded",
+      "url_evidence": "recorded_in_editorial_archive",
+      "published_at_utc": "2027-01-02T12:50:53+00:00",
+      "excerpt": "25 декабря аспирант Стэнфордского университета Фан У предупредил коллег, что больше не готов доверять Claude Opus обработку научных данных. Его команда разрабатывает Proteo-R2, специализированную нейросеть для изучения белков..."
+    },
+    {
       "dzen_id": "6b35ec442169476665c0844e",
       "title": "В США уже четвёртый штат объявил ЧП из-за хакеров с нейросетями",
       "dzen_url": "https://dzen.ru/a/azXsRCFpR2ZlwIRO",
@@ -8321,11 +8332,11 @@
     "excluded_post_count": 1,
     "excluded_dzen_only_diary_count": 1,
     "editor_reported_scheduled_not_cataloged": 6,
-    "total_cataloged_editorial_publications": 765,
-    "fully_titled_from_archived_public_feed": 710,
+    "total_cataloged_editorial_publications": 766,
+    "fully_titled_from_archived_public_feed": 711,
     "titled_from_historical_github_logs": 40,
     "missing_titles": 15
   },
   "generated_date": "2027-01-02",
-  "coverage": "765 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
+  "coverage": "766 editorial articles cataloged; 15 lack verified titles. Non-article posts, clips and the excluded Dzen-only diary are omitted. The editor-reported 215 channel publications are a 2026-11-03 baseline, not a live counter."
 }
